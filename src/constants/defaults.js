@@ -15,7 +15,7 @@ export const TRIPS = {
     label: 'Chile',
     emoji: '🇨🇱',
     title: 'Chile 2027 — Torres del Paine, Mármol, Rafting y San Rafael',
-    route: 'Medellín → Santiago → Puerto Natales → Torres del Paine → Santiago → Balmaceda → Río Tranquilo → Santiago → Medellín',
+    route: 'Medellín → Santiago → Puerto Natales → Torres del Paine → Puerto Natales → Punta Arenas → Balmaceda → Puerto Río Tranquilo → Balmaceda → Santiago → Medellín',
     dateLabel: '8–16 enero 2027',
     daysLabel: '9 días',
     gradient: 'from-amber-600 via-rose-600 to-teal-700',
