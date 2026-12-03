@@ -1,5 +1,5 @@
 {
-  "version": "4.7-confirmed-international-flights",
+  "version": "5.0-torres-dap-aysen",
   "meta": {
     "currency": "COP",
     "intl_flight_estimate": 900,
@@ -11,9 +11,9 @@
     "flight_status": "Vuelo internacional confirmado para 2 pasajeros; vuelos internos pendientes",
     "group_size_planned": 6,
     "pricing_note": "Vuelo internacional JetSMART confirmado para 2 pasajeros. Presupuesto general sigue calculado para 6 y proyecta provisionalmente el mismo precio por persona para los 4 restantes.",
-    "route": "Medellín → Santiago → Puerto Natales → Torres del Paine → Puerto Río Tranquilo → Santiago → Medellín",
+    "route": "Medellín → Santiago → Puerto Natales → Torres del Paine → Puerto Natales → Punta Arenas → Balmaceda → Puerto Río Tranquilo → Balmaceda → Santiago → Medellín",
     "daily_budget_fx_clp_cop": 3.38,
-    "daily_budget_updated": "2026-11-09",
+    "daily_budget_updated": "2026-12-02",
     "daily_budget_note": "Todos los presupuestos visibles se muestran en COP. Para cotizaciones originalmente en CLP se usa 1 CLP ≈ 3,38 COP (referencia de mercado del 9 nov 2026).",
     "start_date": "2027-01-08",
     "price_display": "COP por persona como principal; total para 6 como referencia secundaria.",
@@ -71,28 +71,28 @@
   },
   "recommendations": [
     {
-      "type": "Cambio principal",
-      "title": "Día 3: Full Day Torres del Paine",
-      "description": "El domingo 10 es el día completo de Torres del Paine. Al terminar comenzamos la conexión hacia Aysén; Santiago aparece solo como escala técnica nocturna.",
-      "link": "https://chile.travel/atractivos/parque-nacional-torres-del-paine/"
+      "type": "Vuelo regional",
+      "title": "Martes 12 · Punta Arenas a Balmaceda",
+      "description": "DAP publica un vuelo directo a las 13:30 los martes y jueves en verano. El lunes 11 queda libre en Natales. Cotizar seis plazas y equipaje.",
+      "link": "https://dapairline.com/vuelos-punta-arenas-balmaceda/"
     },
     {
-      "type": "Conexión clave",
-      "title": "Día 4: Torres del Paine → Puerto Río Tranquilo",
-      "description": "Ruta completa: Puerto Natales/Torres → PNT → SCL (escala técnica) → BBA → Puerto Río Tranquilo. El lunes 11 DAP no opera PUQ→BBA; en verano 2026–27 esa ruta directa funciona martes y jueves.",
-      "link": "https://aviability.com/es/vuelo/la45-latam-airlines-group/pnt-scl"
+      "type": "Traslado",
+      "title": "De Puerto Natales al aeropuerto de Punta Arenas",
+      "description": "Bus-Sur publica una salida a las 07:00 con parada en el aeropuerto. Con el vuelo de la tarde hay margen para el embarque.",
+      "link": "https://www.bussur.com/destinos/"
     },
     {
       "type": "Aysén",
-      "title": "11 ene: SCL→BBA 09:00–12:40 vía PMC",
-      "description": "Mantiene las actividades principales con Viajero Austral. Mármol + rafting para 6 ≈ COP $2.149.680; San Rafael ≈ COP $3.954.600–COP $4.258.800 para 6.",
-      "link": "https://www.visitchile.com/es/tours/carretera-austral-sur-8-dias-7-noches/"
+      "title": "Miércoles 13 y jueves 14 · actividades desde Río Tranquilo",
+      "description": "Coordinar el pago de Full Mármol antes de la llegada del martes y el registro para San Rafael entre el rafting y el cierre de la oficina.",
+      "link": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas.%20Llegamos%20a%20Balmaceda%20el%20martes%2012%20de%20enero%20de%202027%20por%20la%20tarde%20y%20volamos%20a%20Santiago%20el%20viernes%2015%20a%20las%2015%3A25%20(horarios%20por%20confirmar).%20%C2%BFNos%20cotizan%20la%20van%20ida%20y%20vuelta%20a%20Puerto%20R%C3%ADo%20Tranquilo%2C%20tres%20noches%20de%20alojamiento%20con%20fotos%2C%20Full%20M%C3%A1rmol%20y%20rafting%20el%20mi%C3%A9rcoles%2013%2C%20y%20Laguna%20San%20Rafael%20Premium%20el%20jueves%2014%3F%20%C2%BFC%C3%B3mo%20coordinamos%20el%20pago%20de%20M%C3%A1rmol%20antes%20de%20llegar%20y%20el%20registro%20del%20glaciar%20despu%C3%A9s%20del%20rafting%3F%20Agradecemos%20el%20precio%20por%20persona%20y%20para%20seis%2C%20y%20los%20contactos%20de%20los%20traslados."
     },
     {
-      "type": "Día libre",
-      "title": "15 enero libre en Santiago",
-      "description": "Regresamos desde Balmaceda el jueves 14 (LATAM LA274 14:00–16:20), dormimos en Santiago y dejamos el viernes entero libre antes del vuelo de las 02:00.",
-      "link": "https://www.google.com/travel/flights"
+      "type": "Regreso",
+      "title": "Viernes 15 · Balmaceda a Santiago",
+      "description": "LA76 figura de 15:25 a 17:45. Noche en Santiago antes de regresar el sábado 16 a las 06:07.",
+      "link": "https://zbordirect.com/es/tools/schedule/BBA/SCL"
     }
   ],
   "days": [
@@ -238,7 +238,7 @@
       "date": "2027-01-09",
       "city": "Santiago → Puerto Natales",
       "country": "Chile",
-      "cityCode": "PNT-TDP",
+      "cityCode": "SCL-PNT",
       "currencyLocal": "CLP",
       "stayArea": "Puerto Natales",
       "heroImageQuery": "Santiago → Puerto Natales",
@@ -258,13 +258,13 @@
       },
       "mainActivities": [
         {
-          "name": "LATAM LA251 Santiago → Puerto Natales",
-          "start": "08:50",
+          "name": "LATAM LA1 · Santiago → Puerto Natales",
+          "start": "05:03",
           "durationMin": 198,
-          "notes": "Horario publicado 08:50–12:08 para 9 de enero de 2027; no es reserva.",
-          "link": "https://www.latamairlines.com/co/es/destinos/chile/vuelos-desde-santiago-a-puerto-natales",
+          "notes": "Horario publicado para el sábado 9: 05:03–08:21. Entre la llegada internacional y la salida hay 3 h 50 min. Confirmar margen, equipaje y tarifa para seis. Alternativa publicada: SKY 09:00–12:17.",
+          "link": "https://zbordirect.com/es/tools/schedule/SCL/PNT",
           "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
-          "imageQuery": "LATAM LA251 Santiago → Puerto Natales"
+          "imageQuery": "Santiago Puerto Natales"
         },
         {
           "name": "Check-in, almuerzo y costanera de Puerto Natales",
@@ -291,9 +291,9 @@
         "totalReal": 0
       },
       "mapPoints": [
-        "Salto Grande Torres del Paine",
-        "Mirador Cuernos",
-        "Lago Pehoé"
+        "Aeropuerto Arturo Merino Benítez Santiago",
+        "Aeropuerto Puerto Natales",
+        "Costanera Puerto Natales"
       ],
       "notes": "Horarios locales orientativos, sujetos a reservas y condiciones meteorológicas.",
       "weather": {
@@ -323,11 +323,11 @@
           "to": "Puerto Natales (PNT)",
           "mode": "flight",
           "duration": "3 h 18 min",
-          "operator": "LATAM LA251",
-          "notes": "Horario publicado para sábado 9: 08:50 → 12:08. PNT está operativo del 1 al 10 de enero de 2027. Confirmar 6 cupos y tarifa final.",
+          "operator": "LATAM LA1",
+          "notes": "Horario publicado para el sábado 9: 05:03–08:21. Entre la llegada internacional y la salida hay 3 h 50 min. Confirmar margen, equipaje y tarifa para seis. Alternativa publicada: SKY 09:00–12:17.",
           "status": "por confirmar",
-          "departure": "08:50 publicado",
-          "bookingUrl": "https://www.latamairlines.com/co/es/destinos/chile/vuelos-desde-santiago-a-puerto-natales",
+          "departure": "05:03",
+          "bookingUrl": "https://zbordirect.com/es/tools/schedule/SCL/PNT",
           "originCoords": [
             -33.393,
             -70.786
@@ -336,7 +336,7 @@
             -51.6715,
             -72.5284
           ],
-          "price": "Google Flights: COP $476.637 por persona · COP $2.859.822 para 6."
+          "price": "Referencia histórica del 8 de noviembre: COP $476.637 pp · COP $2.859.822 para 6, sujeto a disponibilidad."
         },
         {
           "from": "Aeródromo Puerto Natales (PNT)",
@@ -429,7 +429,7 @@
     {
       "day": 3,
       "date": "2027-01-10",
-      "city": "Torres del Paine — Full Day panorámico",
+      "city": "Torres del Paine — full day panorámico",
       "country": "Chile",
       "cityCode": "PNT-TDP",
       "currencyLocal": "CLP",
@@ -440,9 +440,8 @@
         "Torres del Paine — full day panorámico"
       ],
       "perks": [
-        "Día completo dedicado a Torres del Paine: Lago Pehoé, Salto Grande, Mirador Cuernos, Laguna Amarga y los mejores miradores.",
-        "Quitamos Base Las Torres como trekking independiente; este es el único día completo dentro del parque.",
-        "Al terminar, comenzamos la conexión hacia Aysén. El vuelo nocturno PNT→SCL es solo una escala técnica para poder continuar a Balmaceda al día siguiente."
+        "Día completo en el parque con regreso al mismo alojamiento en Puerto Natales.",
+        "Lago Pehoé, Salto Grande, Laguna Amarga y caminata al mirador Cuernos según accesos, clima y operador."
       ],
       "accommodation": {
         "name": "Mismo alojamiento en Puerto Natales",
@@ -453,21 +452,12 @@
       "mainActivities": [
         {
           "name": "Full Day Torres del Paine",
-          "start": "06:30",
-          "durationMin": 510,
-          "notes": "Día panorámico completo con los puntos que más valen la pena: Lago Pehoé, Salto Grande, Mirador Cuernos, Laguna Amarga y miradores principales. El regreso debe coordinarse para enlazar con la salida nocturna desde PNT.",
+          "start": "08:00",
+          "durationMin": 540,
+          "notes": "Día completo en el parque con regreso al mismo alojamiento en Puerto Natales. Lago Pehoé, Salto Grande, Laguna Amarga y caminata al mirador Cuernos según accesos, clima y operador.",
           "link": "https://www.nomades.com/puerto-natales/full-day-torres-del-paine-id273",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg/1280px-Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg",
-          "imageQuery": "Torres del Paine Lago Pehoe Cuernos Salto Grande"
-        },
-        {
-          "name": "Conexión nocturna hacia Aysén · PNT → SCL",
-          "start": "19:00",
-          "durationMin": 186,
-          "notes": "Este vuelo NO convierte Santiago en destino del viaje. Es únicamente una escala técnica nocturna para continuar al día siguiente SCL→BBA→Puerto Río Tranquilo.",
-          "link": "https://aviability.com/es/vuelo/la45-latam-airlines-group/pnt-scl",
-          "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
-          "imageQuery": "Puerto Natales Santiago flight"
+          "imageQuery": "Full Day Torres del Paine"
         }
       ],
       "secondaryActivities": [],
@@ -502,61 +492,53 @@
         ]
       },
       "nightStay": {
-        "city": "Santiago / aeropuerto",
+        "city": "Puerto Natales",
         "dateLabel": "Noche domingo 10 → lunes 11",
-        "name": "Hotel cerca de SCL — por reservar",
+        "name": "Mismo alojamiento en Puerto Natales",
         "status": "por confirmar",
-        "notes": "Después del recorrido panorámico regresamos temprano a Puerto Natales para tomar el vuelo LATAM LA45 PNT→SCL de las 19:00. Hay que usar transporte privado/recorrido optimizado; un full day estándar que termine tarde no sirve.",
-        "airbnbUrl": "https://www.airbnb.com/s/Santiago--Chile/homes?checkin=2027-01-10&checkout=2027-01-11&adults=6",
-        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Aeropuerto+Santiago+Chile&checkin=2027-01-10&checkout=2027-01-11&group_adults=6",
-        "referencePrice": "≈ COP $101.400 por persona · total grupo COP $608.400."
+        "notes": "Segunda noche; no cambiar de hotel.",
+        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Natales--Chile/homes?checkin=2027-01-09&checkout=2027-01-12&adults=6",
+        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-09&checkout=2027-01-12&group_adults=6",
+        "referencePrice": "Estimación para 6: CLP $150.000–$300.000 por noche según apartamento/3 dobles. No reservado."
       },
       "transportLegs": [
         {
           "from": "Puerto Natales",
-          "to": "Torres del Paine / principales miradores",
+          "to": "Torres del Paine / Laguna Amarga",
           "mode": "transfer",
-          "duration": "~1 h 45 min–2 h 15 min por tramo",
-          "operator": "Van privada / recorrido panorámico optimizado",
-          "departure": "06:30–07:00 objetivo",
+          "duration": "~1 h 45 min–2 h 15 min",
+          "operator": "Tour compartido / van",
+          "notes": "Full day con recogida en alojamiento. La ruta exacta cambia por operador y paradas.",
           "status": "por confirmar",
-          "notes": "Recorrido temprano enfocado en Lago Pehoé, Salto Grande, Mirador Cuernos, Laguna Amarga y miradores. Debe terminar a tiempo para volver a PNT.",
+          "departure": "07:00–08:00 según operador",
           "bookingUrl": "https://www.nomades.com/puerto-natales/full-day-torres-del-paine-id273",
-          "price": "Referencia tour estándar: COP $185.900 por persona · COP $1.115.400 para 6. Servicio privado con retorno temprano puede costar más."
-        },
-        {
-          "from": "Puerto Natales / parque",
-          "to": "Aeródromo Puerto Natales (PNT)",
-          "mode": "transfer",
-          "duration": "~2 h desde el parque / 15–25 min desde Natales",
-          "operator": "Transfer privado",
-          "departure": "Salida del parque ~15:00–15:30",
-          "status": "por confirmar",
-          "notes": "Objetivo: estar en PNT aproximadamente 17:00–17:30 para el vuelo de las 19:00.",
-          "destinationCoords": [
-            -51.6715,
-            -72.5284
-          ]
-        },
-        {
-          "from": "Puerto Natales (PNT)",
-          "to": "Santiago (SCL)",
-          "mode": "flight",
-          "duration": "3 h 06 min",
-          "operator": "LATAM LA45",
-          "departure": "19:00 publicado · llegada 22:06",
-          "status": "horario publicado",
-          "notes": "Escala técnica nocturna. La ruta que estamos haciendo es Torres del Paine / Puerto Natales → Puerto Río Tranquilo; Santiago solo sirve para conectar con Balmaceda porque el lunes 11 no hay DAP directo PUQ→BBA.",
-          "bookingUrl": "https://www.google.com/travel/flights",
           "originCoords": [
-            -51.6715,
-            -72.5284
+            -51.73,
+            -72.506
           ],
           "destinationCoords": [
-            -33.393,
-            -70.786
+            -51.068,
+            -73.096
           ],
-          "price": "Tarifa exacta para 6 pendiente de cotizar."
+          "price": "Referencia: CLP $55.000 pp en Nomades o CLP $65.000 pp en TorresdelPaine.com; para 6, CLP $330.000–$390.000, sin entradas."
+        },
+        {
+          "from": "Torres del Paine",
+          "to": "Puerto Natales",
+          "mode": "transfer",
+          "duration": "~2 h",
+          "operator": "Mismo tour",
+          "notes": "Regreso al alojamiento al final de la tarde.",
+          "status": "por confirmar",
+          "departure": "~17:00",
+          "originCoords": [
+            -51.068,
+            -73.096
+          ],
+          "destinationCoords": [
+            -51.73,
+            -72.506
+          ]
         }
       ],
       "toursToBook": [
@@ -567,10 +549,10 @@
           "priceLabel": "COP $185.900 por persona",
           "groupSize": 6,
           "groupPriceLabel": "COP $1.115.400 para 6",
-          "details": "Tour compartido de ~11 h con recogida urbana y guía. Alternativa publicada: CLP $65.000 pp sin almuerzo en TorresdelPaine.com. Para este itinerario el retorno debe ser anticipado para llegar al vuelo PNT→SCL 19:00; confirmar servicio privado o adaptado.",
-          "checkin": "Entrada al parque NO incluida. Tarifas 2027 aún no publicadas; Pases Parques habilitará venta 2027 desde diciembre 2026.",
+          "details": "Panorámico compartido con guía y traslado ida y vuelta desde Natales. Cotizar seis plazas y confirmar paradas.",
+          "checkin": "Entrada al parque por cotizar por separado en Pases Parques.",
           "url": "https://www.nomades.com/puerto-natales/full-day-torres-del-paine-id273",
-          "status": "por confirmar horario especial",
+          "status": "por reservar",
           "priceCopPerPerson": 185900,
           "priceCopGroup": 1115400
         }
@@ -580,82 +562,71 @@
         "exchangeRateClpToCop": 3.38,
         "categories": {
           "lodging": {
-            "clp": 180000,
-            "cop": 608400
+            "clp": 210000,
+            "cop": 709800
           },
           "food": {
-            "clp": 180000,
-            "cop": 608400
+            "clp": 210000,
+            "cop": 709800
           },
           "transport": {
-            "clp": 30000,
-            "cop": 101400
+            "clp": 0,
+            "cop": 0
           },
           "activities": {
             "clp": 330000,
             "cop": 1115400
           },
           "flights": {
-            "cop": 1328877
+            "cop": 0
           },
           "other": {
             "cop": 0
           }
         },
         "totals": {
-          "clp": 720000,
-          "cop": 3762477,
-          "perPersonCop": 627080
+          "clp": 750000,
+          "cop": 2535000,
+          "perPersonCop": 422500
         },
         "notes": [
-          "Panorámico calculado con referencia mínima CLP $55.000 pp; servicio privado/retorno temprano puede costar más.",
-          "PNT→SCL usa una referencia provisional equivalente a ~CLP $67.000 pp; cotizar fecha exacta.",
-          "Hotel SCL estimado CLP $180.000 grupo."
-        ]
+          "Referencia histórica del panorámico: CLP $55.000 por persona. Entrada al parque por cotizar aparte.",
+          "Hospedaje y comidas estimados para seis."
+        ],
+        "sources": []
       }
     },
     {
       "day": 4,
       "date": "2027-01-11",
-      "city": "Torres del Paine / Puerto Natales → Puerto Río Tranquilo",
+      "city": "Puerto Natales · día libre",
       "country": "Chile",
-      "cityCode": "RTR-BBA-PUQ-PNT",
+      "cityCode": "PNT",
       "currencyLocal": "CLP",
       "stayArea": "Puerto Natales",
-      "heroImageQuery": "Puerto Natales → Punta Arenas → Balmaceda → Río Tranquilo",
+      "heroImageQuery": "Puerto Natales costanera",
       "heroImageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
       "imageHints": [
-        "Puerto Natales → Punta Arenas → Balmaceda → Río Tranquilo"
+        "Costanera de Puerto Natales"
       ],
       "perks": [
-        "La ruta completa de este día es continuación de Torres del Paine hacia Aysén.",
-        "Santiago aparece únicamente como escala técnica de la noche anterior; NO es el origen real del trayecto ni un destino turístico.",
-        "El lunes 11 no hay vuelo directo DAP Punta Arenas→Balmaceda: DAP publica esa ruta solo martes y jueves en verano 2026–27. Por eso la conexión vía SCL es la forma práctica de conservar Puerto Río Tranquilo el 11."
+        "Día libre en Puerto Natales. Opción de intercambiar el panorámico con el domingo si el operador lo permite.",
+        "Preparar el equipaje para el bus del martes a las 07:00."
       ],
       "accommodation": {
-        "name": "Habitaciones JC / cabaña / Airbnb — por reservar",
-        "neighborhood": "Puerto Río Tranquilo",
-        "link": "https://www.viajeroaustral.com/hostales-en-puerto-rio-tranquilo",
-        "notes": "Primera de 3 noches. Elegir cerca de la costanera para coordinar Viajero Austral."
+        "name": "Mismo alojamiento en Puerto Natales",
+        "neighborhood": "Puerto Natales",
+        "link": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-09&checkout=2027-01-12&group_adults=6",
+        "notes": "Tercera noche en Natales."
       },
       "mainActivities": [
         {
-          "name": "Continuación hacia Aysén · escala SCL → Balmaceda",
-          "start": "09:00",
-          "durationMin": 220,
-          "notes": "Venimos desde Torres del Paine/Puerto Natales. Santiago es solo la escala técnica nocturna; este tramo continúa hacia Balmaceda y luego Puerto Río Tranquilo.",
-          "link": "https://www.visitchile.com/es/tours/carretera-austral-sur-8-dias-7-noches/",
+          "name": "Día libre en Puerto Natales",
+          "notes": "Costanera y centro por cuenta propia, con la misma base de alojamiento.",
+          "link": "https://www.google.com/maps/search/Costanera+Puerto+Natales",
           "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
-          "imageQuery": "Santiago Balmaceda flight"
-        },
-        {
-          "name": "Balmaceda → Puerto Río Tranquilo",
-          "start": "13:15",
-          "durationMin": 240,
-          "notes": "190 km; Google Maps 3 h 33 min, usar margen cercano a 4 h.",
-          "link": "https://www.discovercars.com/chile/balmaceda/balmaceda-airport",
-          "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1",
-          "imageQuery": "Carretera Austral Puerto Rio Tranquilo"
+          "start": "09:00",
+          "durationMin": 0
         }
       ],
       "secondaryActivities": [],
@@ -673,9 +644,143 @@
         "totalReal": 0
       },
       "mapPoints": [
-        "Aeropuerto Balmaceda",
-        "Aeropuerto Punta Arenas",
+        "Costanera de Puerto Natales",
         "Puerto Natales"
+      ],
+      "notes": "Horarios locales orientativos, sujetos a reservas y condiciones meteorológicas.",
+      "weather": {
+        "tempHighC": 16,
+        "tempLowC": 5,
+        "conditions": "Referencia estacional de Magallanes, no pronóstico.",
+        "rainChance": "Variable",
+        "clothingTips": [
+          "Capas, impermeable y cortavientos",
+          "Bastones, agua y snacks para trekking",
+          "Gorro, guantes y protección solar"
+        ]
+      },
+      "nightStay": {
+        "city": "Puerto Natales",
+        "dateLabel": "Noche lunes 11 → martes 12",
+        "name": "Mismo alojamiento en Puerto Natales",
+        "status": "por confirmar",
+        "notes": "Tercera noche en el mismo alojamiento. Salida temprana al terminal de buses.",
+        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Natales--Chile/homes?checkin=2027-01-09&checkout=2027-01-12&adults=6",
+        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-09&checkout=2027-01-12&group_adults=6",
+        "referencePrice": "Estimación para 6: CLP $150.000–$300.000 por noche según apartamento/3 dobles. No reservado."
+      },
+      "transportLegs": [],
+      "toursToBook": [],
+      "dailyBudget": {
+        "groupSize": 6,
+        "exchangeRateClpToCop": 3.38,
+        "categories": {
+          "lodging": {
+            "clp": 210000,
+            "cop": 709800
+          },
+          "food": {
+            "clp": 210000,
+            "cop": 709800
+          },
+          "transport": {
+            "clp": 0,
+            "cop": 0
+          },
+          "activities": {
+            "clp": 0,
+            "cop": 0
+          },
+          "flights": {
+            "cop": 0
+          },
+          "other": {
+            "cop": 0
+          }
+        },
+        "totals": {
+          "clp": 420000,
+          "cop": 1419600,
+          "perPersonCop": 236600
+        },
+        "notes": [
+          "Alojamiento y comidas estimados. Día libre sin excursión contratada."
+        ],
+        "sources": []
+      }
+    },
+    {
+      "day": 5,
+      "date": "2027-01-12",
+      "city": "Puerto Natales → Punta Arenas → Balmaceda → Río Tranquilo",
+      "country": "Chile",
+      "cityCode": "PNT-PUQ-BBA-RTR",
+      "currencyLocal": "CLP",
+      "stayArea": "Puerto Río Tranquilo",
+      "heroImageQuery": "Puerto Natales → Punta Arenas → Balmaceda → Río Tranquilo",
+      "heroImageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
+      "imageHints": [
+        "Puerto Natales → Punta Arenas → Balmaceda → Río Tranquilo"
+      ],
+      "perks": [
+        "Bus de las 07:00 propuesto desde Natales. Confirmar parada y llegada al aeropuerto PUQ.",
+        "Vuelo DAP de las 13:30, llegada estimada alrededor de las 15:00. Seis cupos por confirmar.",
+        "Desde BBA, 190 km hasta Río Tranquilo. Llegada objetivo 19:30–20:30. Coordinar con antelación la recepción del hospedaje y el pago de Full Mármol."
+      ],
+      "accommodation": {
+        "name": "Habitaciones JC / cabaña / Airbnb — por reservar",
+        "neighborhood": "Puerto Río Tranquilo",
+        "link": "https://www.viajeroaustral.com/hostales-en-puerto-rio-tranquilo",
+        "notes": "Primera de 3 noches. Elegir cerca de la costanera para coordinar Viajero Austral."
+      },
+      "mainActivities": [
+        {
+          "name": "Bus Puerto Natales → Aeropuerto Punta Arenas",
+          "start": "07:00",
+          "durationMin": 195,
+          "notes": "Bus-Sur: 3 h 15 min, desde CLP $11.000 pp, con conexión al aeropuerto.",
+          "link": "https://www.bussur.com/destinos/",
+          "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
+          "imageQuery": "Bus Puerto Natales → Aeropuerto Punta Arenas"
+        },
+        {
+          "name": "DAP Punta Arenas → Balmaceda",
+          "start": "13:30",
+          "durationMin": 90,
+          "notes": "Frecuencia oficial de verano: martes y jueves, salida PUQ 13:30. Confirmar 6 cupos.",
+          "link": "https://dapairline.com/vuelos-punta-arenas-balmaceda/",
+          "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
+          "imageQuery": "DAP Punta Arenas → Balmaceda"
+        },
+        {
+          "name": "Balmaceda → Puerto Río Tranquilo",
+          "start": "15:30",
+          "durationMin": 240,
+          "notes": "190 km. Google Maps mostrado por el usuario: 3 h 33 min; para planificación usar hasta 4 h 20 min por ripio, carga y paradas.",
+          "link": "https://www.discovercars.com/chile/balmaceda/balmaceda-airport",
+          "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1",
+          "imageQuery": "Balmaceda → Puerto Río Tranquilo"
+        }
+      ],
+      "secondaryActivities": [],
+      "transportToNext": null,
+      "costs": {
+        "lodgingBase": 0,
+        "foodBase": 0,
+        "transportBase": 0,
+        "activitiesBase": 0,
+        "lodgingReal": 0,
+        "foodReal": 0
+      },
+      "totals": {
+        "totalBase": 0,
+        "totalReal": 0
+      },
+      "mapPoints": [
+        "Puerto Natales",
+        "Aeropuerto Punta Arenas",
+        "Aeropuerto Balmaceda",
+        "Puerto Río Tranquilo"
       ],
       "notes": "Horarios locales orientativos, sujetos a reservas y condiciones meteorológicas.",
       "weather": {
@@ -691,56 +796,65 @@
       },
       "nightStay": {
         "city": "Puerto Río Tranquilo",
-        "dateLabel": "Noche lunes 11 → jueves 14",
-        "name": "Habitaciones JC / Airbnb o cabaña por elegir",
+        "dateLabel": "Noche martes 12 → miércoles 13",
+        "name": "Habitaciones JC / cabaña / Airbnb — por reservar",
         "status": "por confirmar",
-        "notes": "Primera de 3 noches. Llegamos a Balmaceda al mediodía y seguimos por carretera a Puerto Río Tranquilo.",
-        "referencePrice": "≈ COP $84.500 por persona · total grupo COP $507.000.",
-        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Rio-Tranquilo--Chile/homes?checkin=2027-01-11&checkout=2027-01-14&adults=6",
+        "notes": "Primera de 3 noches. Elegir cerca de la costanera para coordinar Viajero Austral.",
+        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Rio-Tranquilo--Chile/homes?checkin=2027-01-12&checkout=2027-01-15&adults=6",
         "hotelUrl": "https://www.viajeroaustral.com/hostales-en-puerto-rio-tranquilo",
-        "contactUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas%20y%20planeamos%20llegar%20a%20Balmaceda%20el%20s%C3%A1bado%209%20de%20enero%20de%202027.%20%C2%BFNos%20pueden%20cotizar%20transfer%20Balmaceda%20%E2%86%94%20Puerto%20R%C3%ADo%20Tranquilo%20para%206%20con%20equipaje%3F%20Queremos%20rafting%20r%C3%ADo%20Baker%20el%20domingo%2010%20y%20Laguna%20San%20Rafael%20Premium%20el%20lunes%2011.%20%C2%BFEs%20posible%20hacer%20Capillas%20de%20M%C3%A1rmol%20despu%C3%A9s%20del%20rafting%20el%20domingo%20y%20pasar%20antes%20por%20el%20check-in%20de%20San%20Rafael%3F%20%C2%BFHay%20cupos%20y%20cu%C3%A1les%20ser%C3%ADan%20las%20condiciones%20de%20reserva%3F%20Gracias."
+        "contactUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas.%20Llegamos%20a%20Balmaceda%20el%20martes%2012%20de%20enero%20de%202027%20por%20la%20tarde%20y%20volamos%20a%20Santiago%20el%20viernes%2015%20a%20las%2015%3A25%20(horarios%20por%20confirmar).%20%C2%BFNos%20cotizan%20la%20van%20ida%20y%20vuelta%20a%20Puerto%20R%C3%ADo%20Tranquilo%2C%20tres%20noches%20de%20alojamiento%20con%20fotos%2C%20Full%20M%C3%A1rmol%20y%20rafting%20el%20mi%C3%A9rcoles%2013%2C%20y%20Laguna%20San%20Rafael%20Premium%20el%20jueves%2014%3F%20%C2%BFC%C3%B3mo%20coordinamos%20el%20pago%20de%20M%C3%A1rmol%20antes%20de%20llegar%20y%20el%20registro%20del%20glaciar%20despu%C3%A9s%20del%20rafting%3F%20Agradecemos%20el%20precio%20por%20persona%20y%20para%20seis%2C%20y%20los%20contactos%20de%20los%20traslados.",
+        "referencePrice": "Habitaciones JC publicadas desde CLP $50.000 por habitación doble; 3 dobles = CLP $150.000 por noche para 6, sujeto a cupo."
       },
       "transportLegs": [
         {
-          "from": "Torres del Paine / Puerto Natales",
-          "to": "Puerto Río Tranquilo",
-          "mode": "connection",
-          "duration": "Conexión en 2 etapas · noche 10 + día 11",
-          "operator": "LATAM/SKY + transfer terrestre",
-          "departure": "Comienza al terminar el Full Day del 10",
+          "from": "Puerto Natales",
+          "to": "Aeropuerto Punta Arenas (PUQ)",
+          "mode": "bus",
+          "duration": "Hasta 3 h 15 min entre terminales; confirmar hora en PUQ",
+          "operator": "Bus-Sur",
+          "notes": "Salida 07:00 recomendada. Bus-Sur publica servicio diario, conexión con aeropuerto y tarifa desde CLP $11.000 pp.",
           "status": "por confirmar",
-          "notes": "Ruta completa: Torres del Paine → PNT → SCL (escala técnica nocturna) → BBA → Puerto Río Tranquilo. No existe un vuelo directo PNT→BBA y DAP PUQ→BBA no opera el lunes 11.",
-          "bookingUrl": "https://www.google.com/travel/flights"
+          "departure": "07:00",
+          "bookingUrl": "https://www.bussur.com/destinos/",
+          "originCoords": [
+            -51.73,
+            -72.506
+          ],
+          "destinationCoords": [
+            -53.003,
+            -70.855
+          ],
+          "price": "Desde COP $37.180 pp · COP $223.080 para seis (CLP $11.000 pp)."
         },
         {
-          "from": "Santiago (SCL)",
+          "from": "Punta Arenas (PUQ)",
           "to": "Balmaceda (BBA)",
           "mode": "flight",
-          "duration": "~3 h 40 min con escala corta en Puerto Montt",
-          "operator": "SKY H2 1621",
-          "departure": "09:00 publicado · llegada ~12:40",
-          "status": "horario publicado",
-          "notes": "SKY publica para el 11 de enero la ruta SCL→PMC→BBA: 09:00 SCL, escala en Puerto Montt y llegada a Balmaceda ~12:40.",
-          "bookingUrl": "https://www.visitchile.com/es/tours/carretera-austral-sur-8-dias-7-noches/",
+          "duration": "~1 h 30 min",
+          "operator": "DAP Airlines",
+          "notes": "DAP publica salida PUQ 13:30 los martes y jueves entre diciembre 2026 y febrero 2027. Reservar 6 cupos antes de servicios no reembolsables.",
+          "status": "por confirmar",
+          "departure": "13:30 publicado",
+          "bookingUrl": "https://dapairline.com/vuelos-punta-arenas-balmaceda/",
           "originCoords": [
-            -33.393,
-            -70.786
+            -53.003,
+            -70.855
           ],
           "destinationCoords": [
             -45.916,
             -71.69
           ],
-          "price": "Referencia de planificación del vuelo: ~COP $288.800 por persona · ~COP $1.732.800 para 6; tarifa exacta pendiente."
+          "price": "Provisión histórica COP $179.942 pp · COP $1.079.652 para seis. Tarifa del 12 y disponibilidad por cotizar."
         },
         {
           "from": "Aeropuerto Balmaceda",
           "to": "Puerto Río Tranquilo",
           "mode": "car",
-          "duration": "3 h 33 min Google Maps · planificar ~4 h",
-          "operator": "Van / transfer para 6",
-          "departure": "~13:15–13:45",
+          "duration": "3 h 33 min en Google Maps · margen 4 h 20 min",
+          "operator": "Van arrendada o transfer privado para 6",
+          "notes": "Llegada estimada a BBA ~15:00. Google Maps de referencia: 190 km / 3 h 33 min; operador recomienda considerar ~4 h 20 min. Conducir de día si es posible.",
           "status": "por confirmar",
-          "notes": "190 km. Llegada estimada a Río Tranquilo ~17:30–18:00.",
+          "departure": "~15:30–16:00",
           "bookingUrl": "https://www.discovercars.com/chile/balmaceda/balmaceda-airport",
           "originCoords": [
             -45.916,
@@ -770,34 +884,35 @@
             "cop": 608400
           },
           "transport": {
-            "clp": 325000,
-            "cop": 1098500
+            "clp": 391000,
+            "cop": 1321580
           },
           "activities": {
             "clp": 0,
             "cop": 0
           },
           "flights": {
-            "cop": 1732800
+            "cop": 1079652
           },
           "other": {
             "cop": 0
           }
         },
         "totals": {
-          "clp": 655000,
-          "cop": 3946700,
-          "perPersonCop": 657783
+          "clp": 721000,
+          "cop": 3516632,
+          "perPersonCop": 586105
         },
         "notes": [
-          "SCL→BBA mantiene referencia provisional ~COP $288.800 pp hasta cotizar SKY para 6.",
-          "Mitad del vehículo/transfer BBA↔Río Tranquilo imputada hoy."
-        ]
+          "Bus-Sur desde CLP $11.000 pp. DAP: provisión histórica COP $179.942 pp, pendiente cotización del 12.",
+          "Van BBA ↔ Río Tranquilo: estimación CLP $650.000 para el grupo; se reparte entre el 12 y el 15."
+        ],
+        "sources": []
       }
     },
     {
-      "day": 5,
-      "date": "2027-01-12",
+      "day": 6,
+      "date": "2027-01-13",
       "city": "Capillas de Mármol + rafting Río Baker",
       "country": "Chile",
       "cityCode": "RTR-PBR",
@@ -825,7 +940,7 @@
           "start": "08:20",
           "durationMin": 150,
           "notes": "Opción 2 normal: CLP $32.000 por persona (≈ COP $108.160), salida 08:20 y duración 2,5 h. Incluye Santuario Capillas/Catedral/Cavernas + sector adicional cercano a Puerto Sánchez con más formaciones y vista del pueblo. Con combo + rafting reservado ≥15 días antes, Viajero Austral ofreció CLP $26.000 pp (≈ COP $87.880).",
-          "link": "https://www.viajeroaustral.com/tour-capillas-de-m%C3%A1rmol-fullday-coyhaique",
+          "link": "https://www.viajeroaustral.com/tours/navegacion-full-marmol",
           "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1",
           "imageQuery": "Navegación Full Mármol"
         },
@@ -882,14 +997,14 @@
       },
       "nightStay": {
         "city": "Puerto Río Tranquilo",
-        "dateLabel": "Noche martes 12 → miércoles 13",
+        "dateLabel": "Noche miércoles 13 → jueves 14",
         "name": "Habitaciones JC / Airbnb o cabaña por elegir",
         "status": "por confirmar",
         "notes": "Segunda noche en Puerto Río Tranquilo.",
         "referencePrice": "≈ COP $84.500 por persona · total grupo COP $507.000.",
-        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Rio-Tranquilo--Chile/homes?checkin=2027-01-11&checkout=2027-01-14&adults=6",
+        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Rio-Tranquilo--Chile/homes?checkin=2027-01-12&checkout=2027-01-15&adults=6",
         "hotelUrl": "https://www.viajeroaustral.com/hostales-en-puerto-rio-tranquilo",
-        "contactUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas%20y%20planeamos%20llegar%20a%20Balmaceda%20el%20s%C3%A1bado%209%20de%20enero%20de%202027.%20%C2%BFNos%20pueden%20cotizar%20transfer%20Balmaceda%20%E2%86%94%20Puerto%20R%C3%ADo%20Tranquilo%20para%206%20con%20equipaje%3F%20Queremos%20rafting%20r%C3%ADo%20Baker%20el%20domingo%2010%20y%20Laguna%20San%20Rafael%20Premium%20el%20lunes%2011.%20%C2%BFEs%20posible%20hacer%20Capillas%20de%20M%C3%A1rmol%20despu%C3%A9s%20del%20rafting%20el%20domingo%20y%20pasar%20antes%20por%20el%20check-in%20de%20San%20Rafael%3F%20%C2%BFHay%20cupos%20y%20cu%C3%A1les%20ser%C3%ADan%20las%20condiciones%20de%20reserva%3F%20Gracias."
+        "contactUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas.%20Llegamos%20a%20Balmaceda%20el%20martes%2012%20de%20enero%20de%202027%20por%20la%20tarde%20y%20volamos%20a%20Santiago%20el%20viernes%2015%20a%20las%2015%3A25%20(horarios%20por%20confirmar).%20%C2%BFNos%20cotizan%20la%20van%20ida%20y%20vuelta%20a%20Puerto%20R%C3%ADo%20Tranquilo%2C%20tres%20noches%20de%20alojamiento%20con%20fotos%2C%20Full%20M%C3%A1rmol%20y%20rafting%20el%20mi%C3%A9rcoles%2013%2C%20y%20Laguna%20San%20Rafael%20Premium%20el%20jueves%2014%3F%20%C2%BFC%C3%B3mo%20coordinamos%20el%20pago%20de%20M%C3%A1rmol%20antes%20de%20llegar%20y%20el%20registro%20del%20glaciar%20despu%C3%A9s%20del%20rafting%3F%20Agradecemos%20el%20precio%20por%20persona%20y%20para%20seis%2C%20y%20los%20contactos%20de%20los%20traslados."
       },
       "transportLegs": [
         {
@@ -901,7 +1016,7 @@
           "notes": "Salida publicada 08:20; el operador confirmó que Full Mármol en bote + rafting pueden hacerse el mismo día.",
           "status": "por confirmar",
           "departure": "08:20",
-          "bookingUrl": "https://www.viajeroaustral.com/tour-capillas-de-m%C3%A1rmol-fullday-coyhaique",
+          "bookingUrl": "https://www.viajeroaustral.com/tours/navegacion-full-marmol",
           "price": "Combo: COP $87.880 pp si se reserva con rafting ≥15 días antes · COP $527.280 para 6. Normal: COP $108.160 pp."
         },
         {
@@ -953,8 +1068,8 @@
           "groupPriceLabel": "COP $527.280 para 6 con combo · Opción 2 normal COP $648.960 para 6",
           "details": "Full Mármol en bote. Salida 08:20, duración aproximada 2,5 h. Incluye todo el sector del Santuario de la Naturaleza Capillas de Mármol (Capillas, Catedral y Cavernas) y además otro sector cercano a Puerto Sánchez con formaciones adicionales y vista de Puerto Sánchez, al norte del lago. Precio normal informado: CLP $32.000 por persona; con combo junto al rafting y reserva anticipada se mantiene la referencia promocional de CLP $26.000 por persona.",
           "checkin": "El operador confirmó por WhatsApp que Full Mármol en bote y rafting Río Baker se pueden hacer el mismo día. Confirmar el horario combinado exacto antes de pagar.",
-          "url": "https://www.viajeroaustral.com/tour-capillas-de-m%C3%A1rmol-fullday-coyhaique",
-          "whatsappUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas%20y%20planeamos%20llegar%20a%20Balmaceda%20el%20s%C3%A1bado%209%20de%20enero%20de%202027.%20%C2%BFNos%20pueden%20cotizar%20transfer%20Balmaceda%20%E2%86%94%20Puerto%20R%C3%ADo%20Tranquilo%20para%206%20con%20equipaje%3F%20Queremos%20rafting%20r%C3%ADo%20Baker%20el%20domingo%2010%20y%20Laguna%20San%20Rafael%20Premium%20el%20lunes%2011.%20%C2%BFEs%20posible%20hacer%20Capillas%20de%20M%C3%A1rmol%20despu%C3%A9s%20del%20rafting%20el%20domingo%20y%20pasar%20antes%20por%20el%20check-in%20de%20San%20Rafael%3F%20%C2%BFHay%20cupos%20y%20cu%C3%A1les%20ser%C3%ADan%20las%20condiciones%20de%20reserva%3F%20Gracias.",
+          "url": "https://www.viajeroaustral.com/tours/navegacion-full-marmol",
+          "whatsappUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas.%20Llegamos%20a%20Balmaceda%20el%20martes%2012%20de%20enero%20de%202027%20por%20la%20tarde%20y%20volamos%20a%20Santiago%20el%20viernes%2015%20a%20las%2015%3A25%20(horarios%20por%20confirmar).%20%C2%BFNos%20cotizan%20la%20van%20ida%20y%20vuelta%20a%20Puerto%20R%C3%ADo%20Tranquilo%2C%20tres%20noches%20de%20alojamiento%20con%20fotos%2C%20Full%20M%C3%A1rmol%20y%20rafting%20el%20mi%C3%A9rcoles%2013%2C%20y%20Laguna%20San%20Rafael%20Premium%20el%20jueves%2014%3F%20%C2%BFC%C3%B3mo%20coordinamos%20el%20pago%20de%20M%C3%A1rmol%20antes%20de%20llegar%20y%20el%20registro%20del%20glaciar%20despu%C3%A9s%20del%20rafting%3F%20Agradecemos%20el%20precio%20por%20persona%20y%20para%20seis%2C%20y%20los%20contactos%20de%20los%20traslados.",
           "status": "por confirmar",
           "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1",
           "alternatives": [
@@ -992,7 +1107,7 @@
           "details": "Incluye traslado Puerto Río Tranquilo ↔ Puerto Bertrand, equipo y guía. Viajero Austral confirmó que puede combinarse el mismo día con Full Mármol en bote.",
           "checkin": "Solicitar a Jorge/Viajero Austral el horario exacto del rafting cuando se reserve el combo, para garantizar tiempo suficiente para el check-in de San Rafael.",
           "url": "https://www.viajeroaustral.com/tours/rafting-rio-baker-huente-co-137786",
-          "whatsappUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas%20y%20planeamos%20llegar%20a%20Balmaceda%20el%20s%C3%A1bado%209%20de%20enero%20de%202027.%20%C2%BFNos%20pueden%20cotizar%20transfer%20Balmaceda%20%E2%86%94%20Puerto%20R%C3%ADo%20Tranquilo%20para%206%20con%20equipaje%3F%20Queremos%20rafting%20r%C3%ADo%20Baker%20el%20domingo%2010%20y%20Laguna%20San%20Rafael%20Premium%20el%20lunes%2011.%20%C2%BFEs%20posible%20hacer%20Capillas%20de%20M%C3%A1rmol%20despu%C3%A9s%20del%20rafting%20el%20domingo%20y%20pasar%20antes%20por%20el%20check-in%20de%20San%20Rafael%3F%20%C2%BFHay%20cupos%20y%20cu%C3%A1les%20ser%C3%ADan%20las%20condiciones%20de%20reserva%3F%20Gracias.",
+          "whatsappUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas.%20Llegamos%20a%20Balmaceda%20el%20martes%2012%20de%20enero%20de%202027%20por%20la%20tarde%20y%20volamos%20a%20Santiago%20el%20viernes%2015%20a%20las%2015%3A25%20(horarios%20por%20confirmar).%20%C2%BFNos%20cotizan%20la%20van%20ida%20y%20vuelta%20a%20Puerto%20R%C3%ADo%20Tranquilo%2C%20tres%20noches%20de%20alojamiento%20con%20fotos%2C%20Full%20M%C3%A1rmol%20y%20rafting%20el%20mi%C3%A9rcoles%2013%2C%20y%20Laguna%20San%20Rafael%20Premium%20el%20jueves%2014%3F%20%C2%BFC%C3%B3mo%20coordinamos%20el%20pago%20de%20M%C3%A1rmol%20antes%20de%20llegar%20y%20el%20registro%20del%20glaciar%20despu%C3%A9s%20del%20rafting%3F%20Agradecemos%20el%20precio%20por%20persona%20y%20para%20seis%2C%20y%20los%20contactos%20de%20los%20traslados.",
           "status": "por confirmar",
           "imageUrl": "https://vl-prod-static.b-cdn.net/system/images/000/746/072/fc5b0cf6d681c63244e8e772113e4033/1200gt/Imagen_de_WhatsApp_2023-10-16_a_las_17_50_08_b8ef2fd2.jpg",
           "priceCopPerPerson": 270400,
@@ -1039,8 +1154,8 @@
       }
     },
     {
-      "day": 6,
-      "date": "2027-01-13",
+      "day": 7,
+      "date": "2027-01-14",
       "city": "Laguna y Glaciar San Rafael Premium",
       "country": "Chile",
       "cityCode": "RTR-SRF",
@@ -1076,7 +1191,7 @@
           "name": "Cena y preparar salida a Balmaceda",
           "start": "19:30",
           "durationMin": 60,
-          "notes": "No añadir otra excursión. Confirmar ruta y equipaje para el vuelo regional del martes.",
+          "notes": "Preparar equipaje y confirmar el traslado temprano a Balmaceda para el viernes 15.",
           "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1",
           "imageQuery": "Cena y preparar salida a Balmaceda",
           "link": ""
@@ -1114,14 +1229,14 @@
       },
       "nightStay": {
         "city": "Puerto Río Tranquilo",
-        "dateLabel": "Noche miércoles 13 → jueves 14",
+        "dateLabel": "Noche jueves 14 → viernes 15",
         "name": "Habitaciones JC / Airbnb o cabaña por elegir",
         "status": "por confirmar",
         "notes": "Tercera y última noche en Puerto Río Tranquilo.",
         "referencePrice": "≈ COP $84.500 por persona · total grupo COP $507.000.",
-        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Rio-Tranquilo--Chile/homes?checkin=2027-01-11&checkout=2027-01-14&adults=6",
+        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Rio-Tranquilo--Chile/homes?checkin=2027-01-12&checkout=2027-01-15&adults=6",
         "hotelUrl": "https://www.viajeroaustral.com/hostales-en-puerto-rio-tranquilo",
-        "contactUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas%20y%20planeamos%20llegar%20a%20Balmaceda%20el%20s%C3%A1bado%209%20de%20enero%20de%202027.%20%C2%BFNos%20pueden%20cotizar%20transfer%20Balmaceda%20%E2%86%94%20Puerto%20R%C3%ADo%20Tranquilo%20para%206%20con%20equipaje%3F%20Queremos%20rafting%20r%C3%ADo%20Baker%20el%20domingo%2010%20y%20Laguna%20San%20Rafael%20Premium%20el%20lunes%2011.%20%C2%BFEs%20posible%20hacer%20Capillas%20de%20M%C3%A1rmol%20despu%C3%A9s%20del%20rafting%20el%20domingo%20y%20pasar%20antes%20por%20el%20check-in%20de%20San%20Rafael%3F%20%C2%BFHay%20cupos%20y%20cu%C3%A1les%20ser%C3%ADan%20las%20condiciones%20de%20reserva%3F%20Gracias."
+        "contactUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas.%20Llegamos%20a%20Balmaceda%20el%20martes%2012%20de%20enero%20de%202027%20por%20la%20tarde%20y%20volamos%20a%20Santiago%20el%20viernes%2015%20a%20las%2015%3A25%20(horarios%20por%20confirmar).%20%C2%BFNos%20cotizan%20la%20van%20ida%20y%20vuelta%20a%20Puerto%20R%C3%ADo%20Tranquilo%2C%20tres%20noches%20de%20alojamiento%20con%20fotos%2C%20Full%20M%C3%A1rmol%20y%20rafting%20el%20mi%C3%A9rcoles%2013%2C%20y%20Laguna%20San%20Rafael%20Premium%20el%20jueves%2014%3F%20%C2%BFC%C3%B3mo%20coordinamos%20el%20pago%20de%20M%C3%A1rmol%20antes%20de%20llegar%20y%20el%20registro%20del%20glaciar%20despu%C3%A9s%20del%20rafting%3F%20Agradecemos%20el%20precio%20por%20persona%20y%20para%20seis%2C%20y%20los%20contactos%20de%20los%20traslados."
       },
       "transportLegs": [
         {
@@ -1176,7 +1291,7 @@
           "details": "Incluye traslado terrestre desde Puerto Río Tranquilo, desayuno y almuerzo (sin bebestibles), guía, navegación en lancha premium de 20 plazas, doble calefacción, brindis con whisky/hielo milenario y aproximadamente 1 h frente al Glaciar San Rafael, según condiciones. Desde Muelle Grosse el rango informado es COP $608.400–COP $659.100 pp.",
           "checkin": "Reserva con abono de COP $101.400 por persona (COP $608.400 para 6). Check-in presencial el día anterior entre 15:00 y 18:20; saldo máximo 18:30 y hora de presentación 05:30–07:30 confirmada en oficina.",
           "url": "https://www.viajeroaustral.com/tour-laguna-san-rafael-premium",
-          "whatsappUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas%20y%20planeamos%20llegar%20a%20Balmaceda%20el%20s%C3%A1bado%209%20de%20enero%20de%202027.%20%C2%BFNos%20pueden%20cotizar%20transfer%20Balmaceda%20%E2%86%94%20Puerto%20R%C3%ADo%20Tranquilo%20para%206%20con%20equipaje%3F%20Queremos%20rafting%20r%C3%ADo%20Baker%20el%20domingo%2010%20y%20Laguna%20San%20Rafael%20Premium%20el%20lunes%2011.%20%C2%BFEs%20posible%20hacer%20Capillas%20de%20M%C3%A1rmol%20despu%C3%A9s%20del%20rafting%20el%20domingo%20y%20pasar%20antes%20por%20el%20check-in%20de%20San%20Rafael%3F%20%C2%BFHay%20cupos%20y%20cu%C3%A1les%20ser%C3%ADan%20las%20condiciones%20de%20reserva%3F%20Gracias.",
+          "whatsappUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas.%20Llegamos%20a%20Balmaceda%20el%20martes%2012%20de%20enero%20de%202027%20por%20la%20tarde%20y%20volamos%20a%20Santiago%20el%20viernes%2015%20a%20las%2015%3A25%20(horarios%20por%20confirmar).%20%C2%BFNos%20cotizan%20la%20van%20ida%20y%20vuelta%20a%20Puerto%20R%C3%ADo%20Tranquilo%2C%20tres%20noches%20de%20alojamiento%20con%20fotos%2C%20Full%20M%C3%A1rmol%20y%20rafting%20el%20mi%C3%A9rcoles%2013%2C%20y%20Laguna%20San%20Rafael%20Premium%20el%20jueves%2014%3F%20%C2%BFC%C3%B3mo%20coordinamos%20el%20pago%20de%20M%C3%A1rmol%20antes%20de%20llegar%20y%20el%20registro%20del%20glaciar%20despu%C3%A9s%20del%20rafting%3F%20Agradecemos%20el%20precio%20por%20persona%20y%20para%20seis%2C%20y%20los%20contactos%20de%20los%20traslados.",
           "status": "por confirmar",
           "imageUrl": "https://vl-prod-static.b-cdn.net/system/images/000/877/749/df442dd27d9611006688a661381c330a/original/15_glaciar_san_rafael.jpg",
           "priceCopPerPersonMin": 659100,
@@ -1224,220 +1339,21 @@
       }
     },
     {
-      "day": 7,
-      "date": "2027-01-14",
-      "city": "Puerto Río Tranquilo → Balmaceda → Santiago",
-      "country": "Chile",
-      "cityCode": "PNT-PUQ-SCL",
-      "currencyLocal": "CLP",
-      "stayArea": "Aeropuerto de Santiago",
-      "heroImageQuery": "Puerto Río Tranquilo → Balmaceda → Santiago",
-      "heroImageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
-      "imageHints": [
-        "Puerto Río Tranquilo → Balmaceda → Santiago"
-      ],
-      "perks": [
-        "Volvemos a Santiago un día antes.",
-        "Esto libera completamente el viernes 15."
-      ],
-      "accommodation": {
-        "name": "Sin noche de hotel prevista — vuelo internacional 02:00",
-        "neighborhood": "Santiago / Aeropuerto SCL",
-        "link": "",
-        "notes": "Llegada prevista a Santiago por la tarde; permanecer cerca del aeropuerto y hacer check-in internacional el viernes ~22:30–23:00."
-      },
-      "mainActivities": [
-        {
-          "name": "Salida temprana Río Tranquilo → Balmaceda",
-          "start": "06:30",
-          "durationMin": 240,
-          "notes": "Salir con margen para carretera, equipaje y check-in.",
-          "link": "https://www.discovercars.com/chile/balmaceda/balmaceda-airport",
-          "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1",
-          "imageQuery": "Carretera Austral"
-        },
-        {
-          "name": "LATAM LA274 Balmaceda → Santiago",
-          "start": "14:00",
-          "durationMin": 140,
-          "notes": "Horario publicado 14:00–16:20 el jueves 14.",
-          "link": "https://www.google.com/travel/flights",
-          "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
-          "imageQuery": "Balmaceda Santiago flight"
-        }
-      ],
-      "secondaryActivities": [],
-      "transportToNext": null,
-      "costs": {
-        "lodgingBase": 0,
-        "foodBase": 0,
-        "transportBase": 0,
-        "activitiesBase": 0,
-        "lodgingReal": 0,
-        "foodReal": 0
-      },
-      "totals": {
-        "totalBase": 0,
-        "totalReal": 0
-      },
-      "mapPoints": [
-        "Puerto Natales",
-        "Aeropuerto Punta Arenas",
-        "Aeropuerto Arturo Merino Benítez Santiago"
-      ],
-      "notes": "Horarios locales orientativos, sujetos a reservas y condiciones meteorológicas.",
-      "weather": {
-        "tempHighC": 19,
-        "tempLowC": 7,
-        "conditions": "Referencia estacional de Aysén, no pronóstico.",
-        "rainChance": "Variable",
-        "clothingTips": [
-          "Ropa térmica y chaqueta impermeable",
-          "Calzado cómodo y protección solar",
-          "Consultar viento y navegación con el operador"
-        ]
-      },
-      "nightStay": {
-        "city": "Santiago",
-        "dateLabel": "Noche jueves 14 → viernes 15",
-        "name": "Hotel / Airbnb en Santiago — por reservar",
-        "status": "por confirmar",
-        "notes": "Dormimos en Santiago para que el viernes 15 quede completamente libre. Ideal alojarse con buena conexión al centro y al aeropuerto.",
-        "airbnbUrl": "https://www.airbnb.com/s/Santiago--Chile/homes?checkin=2027-01-14&checkout=2027-01-15&adults=6",
-        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Santiago+Chile&checkin=2027-01-14&checkout=2027-01-15&group_adults=6",
-        "referencePrice": "≈ COP $101.400–COP $135.200 por persona · total grupo COP $608.400–COP $811.200."
-      },
-      "transportLegs": [
-        {
-          "from": "Puerto Río Tranquilo",
-          "to": "Aeropuerto Balmaceda (BBA)",
-          "mode": "car",
-          "duration": "3 h 33 min Google Maps · planificar ~4 h",
-          "operator": "Van / transfer para 6",
-          "departure": "06:30–07:00 recomendado",
-          "status": "por confirmar",
-          "notes": "Salir temprano para estar en BBA con margen suficiente.",
-          "bookingUrl": "https://www.discovercars.com/chile/balmaceda/balmaceda-airport",
-          "originCoords": [
-            -46.632,
-            -72.673
-          ],
-          "destinationCoords": [
-            -45.916,
-            -71.69
-          ],
-          "distanceKm": 190,
-          "mapDuration": "3 h 33 min",
-          "distanceSource": "Google Maps · captura aportada"
-        },
-        {
-          "from": "Balmaceda (BBA)",
-          "to": "Santiago (SCL)",
-          "mode": "flight",
-          "duration": "2 h 20 min",
-          "operator": "LATAM LA274",
-          "departure": "14:00 publicado · llegada 16:20",
-          "status": "horario publicado",
-          "notes": "Horario publicado específicamente para el jueves 14 de enero.",
-          "bookingUrl": "https://www.google.com/travel/flights",
-          "originCoords": [
-            -45.916,
-            -71.69
-          ],
-          "destinationCoords": [
-            -33.393,
-            -70.786
-          ],
-          "price": "Estimación: COP $200.000 por persona · COP $1.200.000 para 6; tarifa exacta pendiente."
-        }
-      ],
-      "toursToBook": [],
-      "flightPriceReferences": [
-        {
-          "title": "Balmaceda (BBA) → Santiago (SCL) · viernes 15 de enero",
-          "observedAt": "8 de noviembre de 2026",
-          "source": "Horarios publicados / buscadores",
-          "link": "https://www.google.com/travel/flights",
-          "note": "Horario publicado; precio exacto para el 15 y 6 pasajeros debe cotizarse.",
-          "options": [
-            {
-              "airline": "LATAM LA76",
-              "departure": "15:25",
-              "arrival": "17:45",
-              "duration": "2 h 20 min",
-              "stops": "Directo",
-              "priceCop": 0,
-              "recommended": true
-            },
-            {
-              "airline": "LATAM LA190",
-              "departure": "17:05",
-              "arrival": "19:25",
-              "duration": "2 h 20 min",
-              "stops": "Directo",
-              "priceCop": 0,
-              "recommended": false
-            }
-          ],
-          "monitoring": "Preferir LA76 por mayor colchón antes del vuelo internacional de las 02:00."
-        }
-      ],
-      "dailyBudget": {
-        "groupSize": 6,
-        "exchangeRateClpToCop": 3.38,
-        "categories": {
-          "lodging": {
-            "clp": 210000,
-            "cop": 709800
-          },
-          "food": {
-            "clp": 150000,
-            "cop": 507000
-          },
-          "transport": {
-            "clp": 325000,
-            "cop": 1098500
-          },
-          "activities": {
-            "clp": 0,
-            "cop": 0
-          },
-          "flights": {
-            "cop": 1200000
-          },
-          "other": {
-            "cop": 0
-          }
-        },
-        "totals": {
-          "clp": 685000,
-          "cop": 3515300,
-          "perPersonCop": 585883
-        },
-        "notes": [
-          "BBA→SCL se mantiene con estimación COP $200.000 pp hasta cotizar.",
-          "Hotel Santiago estimado CLP $210.000 grupo.",
-          "Segunda mitad del vehículo/transfer BBA↔Río Tranquilo."
-        ]
-      }
-    },
-    {
       "day": 8,
       "date": "2027-01-15",
-      "city": "Santiago — día libre",
+      "city": "Puerto Río Tranquilo → Balmaceda → Santiago",
       "country": "Chile",
-      "cityCode": "PNT-PUQ-SCL",
+      "cityCode": "RTR-BBA-SCL",
       "currencyLocal": "CLP",
-      "stayArea": "Aeropuerto de Santiago",
+      "stayArea": "Santiago, cerca del aeropuerto",
       "heroImageQuery": "Puerto Río Tranquilo → Balmaceda → Santiago",
       "heroImageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
       "imageHints": [
         "Puerto Río Tranquilo → Balmaceda → Santiago"
       ],
       "perks": [
-        "Día libre completo en Santiago.",
-        "Ahora sí conviene dormir la noche del 15: el vuelo internacional sale a las 06:07 del sábado 16.",
-        "Salir hacia SCL alrededor de las 02:30–03:00 para tener margen."
+        "Salir de Río Tranquilo hacia las 07:30 para llegar a BBA antes de las 13:00.",
+        "Llegada prevista a Santiago a las 17:45. Entre el aterrizaje previsto y la salida internacional hay 12 h 22 min."
       ],
       "accommodation": {
         "name": "Hotel / Airbnb en Santiago — por reservar",
@@ -1447,13 +1363,22 @@
       },
       "mainActivities": [
         {
-          "name": "Día libre en Santiago",
-          "start": "09:00",
-          "durationMin": 720,
-          "notes": "Nada obligatorio. Paseo, compras, descanso y comida.",
-          "link": "https://www.google.com/maps/search/Santiago+Chile",
+          "name": "Salida temprano Puerto Río Tranquilo → Balmaceda",
+          "start": "07:30",
+          "durationMin": 260,
+          "notes": "Con margen para ripio y entrega del vehículo/transfer.",
+          "link": "https://www.discovercars.com/chile/balmaceda/balmaceda-airport",
+          "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1",
+          "imageQuery": "Salida temprano Puerto Río Tranquilo → Balmaceda"
+        },
+        {
+          "name": "LATAM LA76 Balmaceda → Santiago",
+          "start": "15:25",
+          "durationMin": 140,
+          "notes": "Horario publicado para viernes 15: 15:25–17:45. Confirmar disponibilidad para 6 y equipaje.",
+          "link": "https://zbordirect.com/es/tools/schedule/BBA/SCL",
           "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
-          "imageQuery": "Santiago Chile skyline"
+          "imageQuery": "LATAM LA76 Balmaceda → Santiago"
         },
         {
           "name": "Dormir y salir a SCL de madrugada",
@@ -1480,20 +1405,20 @@
         "totalReal": 0
       },
       "mapPoints": [
-        "Puerto Natales",
-        "Aeropuerto Punta Arenas",
+        "Puerto Río Tranquilo",
+        "Aeropuerto Balmaceda",
         "Aeropuerto Arturo Merino Benítez Santiago"
       ],
       "notes": "Horarios locales orientativos, sujetos a reservas y condiciones meteorológicas.",
       "weather": {
-        "tempHighC": 16,
-        "tempLowC": 5,
-        "conditions": "Referencia estacional de Magallanes, no pronóstico.",
+        "tempHighC": 19,
+        "tempLowC": 7,
+        "conditions": "Referencia estacional de Aysén, no pronóstico.",
         "rainChance": "Variable",
         "clothingTips": [
-          "Capas, impermeable y cortavientos",
-          "Bastones, agua y snacks para trekking",
-          "Gorro, guantes y protección solar"
+          "Ropa térmica y chaqueta impermeable",
+          "Calzado cómodo y protección solar",
+          "Consultar viento y navegación con el operador"
         ]
       },
       "nightStay": {
@@ -1508,22 +1433,70 @@
       },
       "transportLegs": [
         {
-          "from": "Santiago",
-          "to": "Aeropuerto SCL",
-          "mode": "transfer",
-          "duration": "~30–60 min según tráfico",
-          "operator": "Uber / transfer / taxi",
-          "departure": "~02:30–03:00 del sábado 16",
+          "from": "Puerto Río Tranquilo",
+          "to": "Aeropuerto Balmaceda (BBA)",
+          "mode": "car",
+          "duration": "3 h 33 min en Google Maps · planificar 4 h 20 min",
+          "operator": "Van / transfer para 6",
+          "notes": "Salir muy temprano. Para vuelo LATAM 15:25, apuntar a estar en BBA antes de 13:00.",
           "status": "por confirmar",
-          "notes": "Traslado de madrugada para vuelo internacional confirmado 06:07.",
+          "departure": "07:30",
+          "bookingUrl": "https://www.discovercars.com/chile/balmaceda/balmaceda-airport",
+          "originCoords": [
+            -46.632,
+            -72.673
+          ],
+          "destinationCoords": [
+            -45.916,
+            -71.69
+          ],
+          "distanceKm": 190,
+          "mapDuration": "3 h 33 min",
+          "distanceSource": "Google Maps · captura aportada"
+        },
+        {
+          "from": "Balmaceda (BBA)",
+          "to": "Santiago (SCL)",
+          "mode": "flight",
+          "duration": "2 h 20 min",
+          "operator": "LATAM",
+          "notes": "Directo LA76 de 15:25 a 17:45 en el horario publicado para los viernes. Confirmar para seis.",
+          "status": "por confirmar",
+          "departure": "15:25 publicado",
+          "bookingUrl": "https://zbordirect.com/es/tools/schedule/BBA/SCL",
+          "originCoords": [
+            -45.916,
+            -71.69
+          ],
           "destinationCoords": [
             -33.393,
             -70.786
           ],
-          "price": "≈ COP $14.100–COP $22.500 por persona si se divide entre 6 · total grupo COP $84.500–COP $135.200."
+          "price": "Precio exacto del 15 pendiente. Referencias de mercado BBA↔SCL enero ~COP $200.000–$330.000 por tramo/itinerario según buscador y tarifa."
         }
       ],
       "toursToBook": [],
+      "flightPriceReferences": [
+        {
+          "title": "Balmaceda (BBA) → Santiago (SCL) · viernes 15 de enero",
+          "observedAt": "8 de noviembre de 2026",
+          "source": "Horario publicado · precio de planificación",
+          "link": "https://zbordirect.com/es/tools/schedule/BBA/SCL",
+          "note": "COP $200.000 pp es una estimación de presupuesto. El horario y la tarifa para seis deben confirmarse.",
+          "options": [
+            {
+              "airline": "LATAM LA76",
+              "departure": "15:25",
+              "arrival": "17:45",
+              "duration": "2 h 20 min",
+              "stops": "Directo",
+              "priceCop": 200000,
+              "recommended": true
+            }
+          ],
+          "monitoring": "Buscar el viernes 15 de enero, con margen para el regreso internacional a las 06:07 del sábado."
+        }
+      ],
       "dailyBudget": {
         "groupSize": 6,
         "exchangeRateClpToCop": 3.38,
@@ -1533,36 +1506,35 @@
             "cop": 608400
           },
           "food": {
-            "clp": 210000,
-            "cop": 709800
+            "clp": 150000,
+            "cop": 507000
           },
           "transport": {
-            "clp": 35000,
-            "cop": 118300
+            "clp": 360000,
+            "cop": 1216800
           },
           "activities": {
             "clp": 0,
             "cop": 0
           },
           "flights": {
-            "cop": 0
+            "cop": 1200000
           },
           "other": {
             "cop": 0
           }
         },
         "totals": {
-          "clp": 425000,
-          "cop": 1436500,
-          "perPersonCop": 239417
+          "clp": 690000,
+          "cop": 3532200,
+          "perPersonCop": 588700
         },
         "notes": [
-          "Día libre + noche de hotel antes del vuelo 06:07.",
-          "Alojamiento estimado; falta reservar.",
-          "Traslado al aeropuerto de madrugada incluido como estimación."
-        ]
-      },
-      "freeDay": true
+          "BBA → SCL: COP $200.000 pp como provisión de planificación. Verificar el precio final para seis.",
+          "Van a Balmaceda: segunda mitad de la estimación ida y vuelta. Se incluyen hotel en Santiago y una provisión de CLP $35.000 para traslado local del grupo."
+        ],
+        "sources": []
+      }
     },
     {
       "day": 9,
@@ -1572,10 +1544,10 @@
       "cityCode": "SCL-MDE",
       "currencyLocal": "CLP",
       "stayArea": "Regreso internacional confirmado",
-      "heroImageQuery": "Santiago → Medellín (02:00)",
+      "heroImageQuery": "Santiago → Lima → Medellín",
       "heroImageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
       "imageHints": [
-        "Santiago → Medellín (02:00)"
+        "Santiago → Lima → Medellín"
       ],
       "perks": [
         "Vuelo internacional confirmado para 2 pasajeros.",
@@ -1614,8 +1586,9 @@
         "totalReal": 0
       },
       "mapPoints": [
-        "Aeropuerto Arturo Merino Benítez Santiago",
-        "Aeropuerto José María Córdova Medellín"
+        "Aeropuerto de Santiago",
+        "Aeropuerto de Lima",
+        "Aeropuerto José María Córdova"
       ],
       "notes": "Horarios locales orientativos, sujetos a reservas y condiciones meteorológicas.",
       "weather": {
@@ -1637,6 +1610,21 @@
         "notes": "Vuelo confirmado: salida SCL 06:07 y llegada MDE 16:46."
       },
       "transportLegs": [
+        {
+          "from": "Santiago",
+          "to": "Aeropuerto SCL",
+          "mode": "transfer",
+          "duration": "~30–60 min según tráfico",
+          "operator": "Uber / transfer / taxi",
+          "departure": "~02:30–03:00 del sábado 16",
+          "status": "por confirmar",
+          "notes": "Traslado de madrugada para vuelo internacional confirmado 06:07.",
+          "destinationCoords": [
+            -33.393,
+            -70.786
+          ],
+          "price": "≈ COP $14.100–COP $22.500 por persona si se divide entre 6 · total grupo COP $84.500–COP $135.200."
+        },
         {
           "from": "Santiago (SCL)",
           "to": "Medellín (MDE) vía Lima (LIM)",
@@ -1704,27 +1692,17 @@
     "groupSize": 6,
     "stays": [
       {
-        "dates": "8 ene",
-        "city": "Santiago / SCL",
-        "nights": 1
-      },
-      {
-        "dates": "9 ene",
+        "dates": "9–11 ene",
         "city": "Puerto Natales",
-        "nights": 1
+        "nights": 3
       },
       {
-        "dates": "10 ene",
-        "city": "Santiago / SCL",
-        "nights": 1
-      },
-      {
-        "dates": "11–13 ene",
+        "dates": "12–14 ene",
         "city": "Puerto Río Tranquilo",
         "nights": 3
       },
       {
-        "dates": "14 ene",
+        "dates": "15 ene",
         "city": "Santiago",
         "nights": 1
       }
@@ -1732,11 +1710,11 @@
     "operator": {
       "name": "Viajero Austral / Huente-Co",
       "phone": "+56 9 343 41 909",
-      "whatsappUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas%20y%20planeamos%20llegar%20a%20Balmaceda%20el%20s%C3%A1bado%209%20de%20enero%20de%202027.%20%C2%BFNos%20pueden%20cotizar%20transfer%20Balmaceda%20%E2%86%94%20Puerto%20R%C3%ADo%20Tranquilo%20para%206%20con%20equipaje%3F%20Queremos%20rafting%20r%C3%ADo%20Baker%20el%20domingo%2010%20y%20Laguna%20San%20Rafael%20Premium%20el%20lunes%2011.%20%C2%BFEs%20posible%20hacer%20Capillas%20de%20M%C3%A1rmol%20despu%C3%A9s%20del%20rafting%20el%20domingo%20y%20pasar%20antes%20por%20el%20check-in%20de%20San%20Rafael%3F%20%C2%BFHay%20cupos%20y%20cu%C3%A1les%20ser%C3%ADan%20las%20condiciones%20de%20reserva%3F%20Gracias.",
+      "whatsappUrl": "https://wa.me/56934341909?text=Hola%2C%20somos%206%20personas.%20Llegamos%20a%20Balmaceda%20el%20martes%2012%20de%20enero%20de%202027%20por%20la%20tarde%20y%20volamos%20a%20Santiago%20el%20viernes%2015%20a%20las%2015%3A25%20(horarios%20por%20confirmar).%20%C2%BFNos%20cotizan%20la%20van%20ida%20y%20vuelta%20a%20Puerto%20R%C3%ADo%20Tranquilo%2C%20tres%20noches%20de%20alojamiento%20con%20fotos%2C%20Full%20M%C3%A1rmol%20y%20rafting%20el%20mi%C3%A9rcoles%2013%2C%20y%20Laguna%20San%20Rafael%20Premium%20el%20jueves%2014%3F%20%C2%BFC%C3%B3mo%20coordinamos%20el%20pago%20de%20M%C3%A1rmol%20antes%20de%20llegar%20y%20el%20registro%20del%20glaciar%20despu%C3%A9s%20del%20rafting%3F%20Agradecemos%20el%20precio%20por%20persona%20y%20para%20seis%2C%20y%20los%20contactos%20de%20los%20traslados.",
       "sanRafaelUrl": "https://www.viajeroaustral.com/tour-laguna-san-rafael-premium",
       "raftingUrl": "https://www.viajeroaustral.com/tours/rafting-rio-baker-huente-co-137786",
       "notes": "Para 6 personas: Full Mármol COP $108.160 pp normal o COP $87.880 pp reservando junto con rafting con ≥15 días; rafting COP $270.400 pp con traslado Río Tranquilo↔Puerto Bertrand; San Rafael Premium COP $659.100–COP $709.800 pp con traslado desde Puerto Río Tranquilo. Viajero Austral confirmó que Full Mármol en bote + rafting pueden hacerse el mismo día. Valores convertidos desde la cotización original en CLP usando 1 CLP ≈ 3,38 COP.",
-      "marbleUrl": "https://www.viajeroaustral.com/tour-capillas-de-m%C3%A1rmol-fullday-coyhaique",
+      "marbleUrl": "https://www.viajeroaustral.com/tours/navegacion-full-marmol",
       "bundle": {
         "marbleDiscountPerPerson": 26000,
         "marbleNormalPerPerson": 32000,
@@ -1770,23 +1748,19 @@
         "29–31"
       ],
       "explanation": "El aeródromo PNT está abierto el 9 de enero, por eso ahora entramos primero por Puerto Natales. Cierra del 11 al 14, pero Puerto Natales y Torres del Paine siguen operando normalmente.",
-      "plan": "Entramos a PNT el sábado 9 con el aeródromo abierto y salimos el domingo 10 a las 19:00, antes del cierre del 11–14. El cierre ya no afecta el resto del viaje.",
+      "plan": "Llegada a Puerto Natales el sábado 9. El 12 salimos por carretera hacia Punta Arenas para volar a Balmaceda.",
       "sourceUrl": "https://chile.travel/blog/aerodromo-de-natales-tendra-cierres-parciales-entre-enero-y-marzo-de-2027/"
     },
     "transportWarning": "Cada traslado muestra mapa, kilómetros y tiempo cuando hay datos disponibles. En trayectos por carretera, el recorrido se consulta con OSRM/OpenStreetMap al visualizar la tarjeta; si falla, se muestra línea orientativa y un enlace a Google Maps. Los vuelos, senderos y navegaciones no se representan como carreteras. El tramo Balmaceda–Río Tranquilo usa la captura compartida: 190 km y 3 h 33 min, con margen recomendado hasta 4 h 30 min.",
     "openItems": [
       "Vuelo internacional MDE↔SCL confirmado para 2; faltan los otros 4 si el grupo final sigue siendo de 6",
-      "Confirmar SCL→PNT sábado 9 para 6",
-      "Reservar alojamiento Puerto Natales noche del 9",
-      "Confirmar panorámico Torres del Paine con retorno anticipado el 10 (salir parque ~15:00–15:30)",
-      "Confirmar conexión del 10 al 11: PNT→SCL nocturno + SCL→BBA temprano, para que el Día 4 sea Torres/Puerto Natales→Puerto Río Tranquilo",
-      "Confirmar SKY H2 1621 SCL→PMC→BBA lunes 11 09:00–12:40 para 6",
-      "Cerrar van/transfer BBA↔Puerto Río Tranquilo para 6",
-      "Confirmar Full Mármol + rafting martes 12",
-      "Confirmar San Rafael Premium miércoles 13",
-      "Confirmar LATAM LA274 BBA→SCL jueves 14 14:00–16:20",
-      "Reservar hotel Santiago noche del 14",
-      "Reservar hotel Santiago noche del 15 y traslado de madrugada a SCL (~02:30–03:00)"
+      "Confirmar seis plazas y equipaje en SCL → PNT (9), DAP PUQ → BBA (12) y BBA → SCL (15).",
+      "Reservar tres noches en Natales y el panorámico del domingo 10 con entrada.",
+      "Reservar bus o van Natales → aeropuerto de Punta Arenas el martes 12.",
+      "Coordinar van BBA ↔ Río Tranquilo (12 y 15), y alojamiento las noches del 12, 13 y 14.",
+      "Confirmar Full Mármol + rafting el 13 y check-in de San Rafael esa tarde. Coordinar el pago de Mármol antes de llegar el martes por la noche.",
+      "Confirmar navegación San Rafael el jueves 14 y alternativa por clima.",
+      "Reservar hotel en Santiago el 15 y traslado a SCL en la madrugada del 16."
     ],
     "budget": {
       "groupSize": 6,
@@ -1806,14 +1780,6 @@
           "status": "referencia publicada",
           "groupCop": 1115400,
           "perPersonCop": 185900
-        },
-        {
-          "label": "Base Torres guiada",
-          "perPerson": 80000,
-          "group": 480000,
-          "status": "referencia publicada",
-          "groupCop": 1622400,
-          "perPersonCop": 270400
         },
         {
           "label": "Full Mármol con descuento combo",
@@ -1865,7 +1831,7 @@
           "label": "SCL→PNT 9 enero · Google Flights",
           "perPerson": 476637,
           "group": 2859822,
-          "status": "captura actual · precio estándar"
+          "status": "captura histórica para un adulto, 8 de noviembre"
         }
       ],
       "pending": [
@@ -1874,13 +1840,13 @@
         "Precio exacto BBA→SCL 15 enero",
         "Alojamiento Puerto Natales 3 noches",
         "Van/transfer BBA↔Río Tranquilo",
-        "Entradas Torres del Paine 2027 (tarifas aún no publicadas)",
+        "Entrada a Torres del Paine para el 10 de enero, por cotizar",
         "Hotel Santiago noche del 15 antes del vuelo 06:07"
       ],
-      "summary": "Vuelo internacional confirmado para 2 pasajeros: COP $2.412.905 total, COP $1.206.453 por persona ida y vuelta. El presupuesto de 6 proyecta temporalmente el mismo precio por persona para los 4 restantes.",
+      "summary": "Vuelo internacional confirmado para 2 pasajeros: COP $2.412.905 total, COP $1.206.453 por persona ida y vuelta. El presupuesto de 6 proyecta temporalmente el mismo precio por persona para los 4 restantes. DAP y el regreso desde Balmaceda usan provisiones históricas; el total no incluye entrada al parque ni extras de equipaje.",
       "dailyEstimatedTotals": {
-        "totalCop": 33038097,
-        "totalPerPersonCop": 5506350,
+        "totalCop": 31380552,
+        "totalPerPersonCop": 5230092,
         "includes": [
           "tours y actividades",
           "comidas",
