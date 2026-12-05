@@ -267,8 +267,8 @@ export function TripLogisticsOverview({ itineraryData }) {
         </div>
       </div>}
       <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-        <h3 className="text-lg font-bold text-slate-900">🚐 ¿Van o transfer privado para seis?</h3>
-        <p className="mt-2 text-sm text-slate-700">La consulta a Viajero Austral para recogida en Balmaceda sigue pendiente. Comparar con una van de 7–9 plazas y espacio real para seis maletas; confirmar seguros, ripio, kilometraje y devolución en el mismo aeropuerto.</p>
+        <h3 className="text-lg font-bold text-slate-900">🚐 Traslado entre Balmaceda y Puerto Río Tranquilo</h3>
+        <p className="mt-2 text-sm text-slate-700">La tarifa cotizada es de un transfer compartido, no de una van privada. Confirmar con el transportista cupos, equipaje y horarios compatibles con los vuelos del 12 y del 15. Si cotizan una alternativa privada, comparar el precio total de ambos tramos.</p>
         <div className="mt-3 flex flex-wrap gap-2">
           <a className={linkClass} href="https://www.discovercars.com/chile/balmaceda/balmaceda-airport" target="_blank" rel="noopener noreferrer">Comparar autos en DiscoverCars ↗</a>
           <a className={linkClass} href="https://www.latamairlines.com/cl/es/autos/#/results?ptid=130.10" target="_blank" rel="noopener noreferrer">Autos LATAM ↗</a>
