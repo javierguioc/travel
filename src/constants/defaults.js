@@ -6,7 +6,7 @@ export const DEFAULT_SHOW_COP_CONVERSION = true;
 export const DEFAULT_USE_REALISTIC_COSTS = true;
 
 // Viajes disponibles. Cada uno apunta a su propio JSON en /public/data.
-// Chile enero 2027: Torres del Paine primero, Aysén después, sin Atacama.
+// Chile enero 2027: Viña del Mar, Torres del Paine y Aysén.
 // (El JSON de Europa se conserva en /public/data/itinerary-data.json, solo
 //  se quitó del selector.)
 export const TRIPS = {
@@ -14,8 +14,8 @@ export const TRIPS = {
     id: 'chile',
     label: 'Chile',
     emoji: '🇨🇱',
-    title: 'Chile 2027 — Torres del Paine, Mármol, Rafting y San Rafael',
-    route: 'Medellín → Santiago → Puerto Natales → Torres del Paine → Puerto Natales → Punta Arenas → Balmaceda → Puerto Río Tranquilo → Balmaceda → Santiago → Medellín',
+    title: 'Chile 2027 — Viña del Mar, Torres del Paine y Aysén',
+    route: 'Medellín → Santiago → Viña del Mar → Santiago → Puerto Natales → Torres del Paine → Puerto Natales → Punta Arenas → Balmaceda → Puerto Río Tranquilo → Balmaceda → Santiago → Medellín',
     dateLabel: '8–16 enero 2027',
     daysLabel: '9 días',
     gradient: 'from-amber-600 via-rose-600 to-teal-700',

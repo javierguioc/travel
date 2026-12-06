@@ -1,19 +1,19 @@
 {
-  "version": "5.1-aysen-cotizacion-diciembre",
+  "version": "5.2-vina-natales-aysen",
   "meta": {
     "currency": "COP",
     "intl_flight_estimate": 900,
     "group_sizes": [
       6
     ],
-    "region": "Patagonia: Torres del Paine panorámico + Aysén",
+    "region": "Viña del Mar + Patagonia: Torres del Paine panorámico y Aysén",
     "return_local": "2027-01-16T06:07:00",
     "flight_status": "Vuelo internacional confirmado para 2 pasajeros; vuelos internos pendientes",
     "group_size_planned": 6,
     "pricing_note": "Vuelo internacional JetSMART confirmado para 2 pasajeros. Presupuesto general sigue calculado para 6 y proyecta provisionalmente el mismo precio por persona para los 4 restantes.",
-    "route": "Medellín → Santiago → Puerto Natales → Torres del Paine → Puerto Natales → Punta Arenas → Balmaceda → Puerto Río Tranquilo → Balmaceda → Santiago → Medellín",
+    "route": "Medellín → Santiago → Viña del Mar → Santiago → Puerto Natales → Torres del Paine → Puerto Natales → Punta Arenas → Balmaceda → Puerto Río Tranquilo → Balmaceda → Santiago → Medellín",
     "daily_budget_fx_clp_cop": 3.38,
-    "daily_budget_updated": "2026-12-05",
+    "daily_budget_updated": "2026-12-06",
     "daily_budget_note": "Presupuesto principal en COP. Para cotizaciones en CLP se conserva 1 CLP ≈ 3,38 COP como referencia del 9 de noviembre de 2026, no como tasa de pago.",
     "start_date": "2027-01-08",
     "price_display": "COP por persona como principal; total para 6 como referencia secundaria.",
@@ -71,9 +71,15 @@
   },
   "recommendations": [
     {
+      "type": "Viña del Mar",
+      "title": "Sábado 9 · Viña del Mar desde Santiago",
+      "description": "Ida y vuelta en el día. Dormir en Santiago cerca de SCL y confirmar el vuelo del domingo 10 antes de reservar hotel.",
+      "link": "https://www.flixbus.cl/rutas-bus/santiago-vina-del-mar"
+    },
+    {
       "type": "Vuelo regional",
       "title": "Martes 12 · Punta Arenas a Balmaceda",
-      "description": "DAP publica un vuelo directo a las 13:30 los martes y jueves en verano. El lunes 11 queda libre en Natales. Cotizar seis plazas y equipaje.",
+      "description": "DAP publica un vuelo directo a las 13:30 los martes y jueves en verano. El martes 12 salimos por carretera de Natales a Punta Arenas. Cotizar seis plazas y equipaje.",
       "link": "https://dapairline.com/vuelos-punta-arenas-balmaceda/"
     },
     {
@@ -103,7 +109,7 @@
       "country": "Colombia / Chile",
       "cityCode": "MDE-SCL",
       "currencyLocal": "CLP",
-      "stayArea": "Conexión internacional",
+      "stayArea": "En vuelo hacia Santiago",
       "heroImageQuery": "Medellín → Santiago",
       "heroImageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
       "imageHints": [
@@ -111,14 +117,14 @@
       ],
       "perks": [
         "Vuelo internacional confirmado para 2 pasajeros.",
-        "Llegada a Santiago a la 01:13 del sábado 9: no tiene sentido pagar hotel si tomamos SCL→PNT esa misma madrugada.",
+        "Llegada a Santiago a la 01:13 del sábado 9. El vuelo a Puerto Natales pasa al domingo 10.",
         "El equipaje incluido es solo una maleta pequeña de 25 × 35 × 45 cm bajo el asiento."
       ],
       "accommodation": {
-        "name": "Sin hotel previsto",
+        "name": "Noche en tránsito; descanso al llegar por coordinar",
         "neighborhood": "Aeropuerto SCL",
-        "link": "",
-        "notes": "Llegamos 01:13 y continuamos hacia Puerto Natales el mismo sábado."
+        "link": "https://www.booking.com/searchresults.es.html?ss=Santiago+Aeropuerto+Chile&checkin=2027-01-09&checkout=2027-01-10&group_adults=6",
+        "notes": "Si quieren entrar a una habitación de madrugada, confirmen recepción y costo adicional con el alojamiento. No está incluido en el estimado."
       },
       "mainActivities": [
         {
@@ -162,12 +168,12 @@
         ]
       },
       "nightStay": {
-        "city": "Aeropuerto de Santiago (SCL)",
-        "dateLabel": "Madrugada viernes 8 → sábado 9",
-        "name": "Conexión en aeropuerto — sin hotel previsto",
+        "city": "En tránsito hacia Santiago",
+        "dateLabel": "Noche viernes 8 → sábado 9",
+        "name": "Llegada a Santiago a la 01:13",
         "noNight": true,
-        "status": "confirmado",
-        "notes": "Llegada 01:13. La idea es permanecer en SCL y conectar con el vuelo a Puerto Natales esa misma madrugada/mañana."
+        "status": "vuelo confirmado para dos",
+        "notes": "Si quieren entrar a una habitación de madrugada, confirmen recepción y costo adicional con el alojamiento. No está incluido en el estimado."
       },
       "transportLegs": [
         {
@@ -228,7 +234,7 @@
           "Vuelo internacional confirmado para 2: COP $2.412.905 total / COP $1.206.453 por persona ida y vuelta.",
           "Para mantener el presupuesto de 6, se proyecta provisionalmente COP $7.238.718 si los otros 4 consiguen el mismo precio por persona.",
           "La mitad del costo internacional proyectado se imputa a la ida.",
-          "Sin hotel en Santiago: llegada 01:13 y conexión hacia Puerto Natales."
+          "Sin hospedaje imputado al día 8. Si necesitan habitación disponible desde la 01:13, cotizar entrada anticipada o noche adicional."
         ],
         "sources": []
       }
@@ -236,6 +242,158 @@
     {
       "day": 2,
       "date": "2027-01-09",
+      "city": "Santiago → Viña del Mar → Santiago",
+      "country": "Chile",
+      "cityCode": "SCL-VIN-SCL",
+      "currencyLocal": "CLP",
+      "stayArea": "Santiago, preferiblemente cerca de SCL",
+      "heroImageQuery": "Viña del Mar costa Chile",
+      "heroImageUrl": "",
+      "imageHints": [
+        "Viña del Mar costa Chile"
+      ],
+      "perks": [
+        "Excursión de ida y vuelta sin cambiar de alojamiento.",
+        "Regresar a Santiago con margen y dormir cerca de SCL para el vuelo del domingo."
+      ],
+      "accommodation": {
+        "name": "Hotel en Santiago — por reservar",
+        "neighborhood": "Santiago, preferiblemente cerca del aeropuerto",
+        "link": "https://www.booking.com/searchresults.es.html?ss=Santiago+Aeropuerto+Chile&checkin=2027-01-09&checkout=2027-01-10&group_adults=6",
+        "notes": "Una noche, del 9 al 10. Coordinar dónde dejar el equipaje antes de viajar a Viña del Mar."
+      },
+      "mainActivities": [
+        {
+          "name": "Descanso y traslado a Terminal Pajaritos",
+          "notes": "Después de llegar a la 01:13, dejar tiempo para descansar y coordinar guardado de equipaje.",
+          "link": ""
+        },
+        {
+          "name": "Paseo en Viña del Mar",
+          "notes": "Recorrer la costa y almorzar. Mantener el día flexible y volver a Santiago esa misma tarde o noche.",
+          "link": "https://www.google.com/maps/search/?api=1&query=Reloj+de+Flores+Vi%C3%B1a+del+Mar"
+        },
+        {
+          "name": "Regreso a Santiago",
+          "notes": "Tomar el bus de regreso con margen para el tráfico y dormir cerca de SCL si el vuelo sale temprano.",
+          "link": "https://www.flixbus.cl/rutas-bus/santiago-vina-del-mar"
+        }
+      ],
+      "secondaryActivities": [],
+      "transportToNext": null,
+      "costs": {
+        "lodgingBase": 0,
+        "foodBase": 0,
+        "transportBase": 0,
+        "activitiesBase": 0,
+        "lodgingReal": 0,
+        "foodReal": 0
+      },
+      "totals": {
+        "totalBase": 0,
+        "totalReal": 0
+      },
+      "mapPoints": [
+        "Terminal Pajaritos Santiago",
+        "Terminal de Buses Viña del Mar",
+        "Reloj de Flores Viña del Mar"
+      ],
+      "notes": "Horarios locales orientativos, sujetos a reservas y condiciones meteorológicas.",
+      "weather": null,
+      "nightStay": {
+        "city": "Santiago",
+        "dateLabel": "Noche sábado 9 → domingo 10",
+        "name": "Hotel en Santiago — por reservar",
+        "status": "por confirmar",
+        "notes": "Una noche, antes del vuelo a Puerto Natales. La entrada de madrugada del día 9 requiere confirmación aparte.",
+        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Santiago+Aeropuerto+Chile&checkin=2027-01-09&checkout=2027-01-10&group_adults=6",
+        "referencePrice": "Provisión de planificación: CLP $210.000 para seis. No es una cotización."
+      },
+      "transportLegs": [
+        {
+          "from": "Terminal Pajaritos, Santiago",
+          "to": "Terminal de buses, Viña del Mar",
+          "mode": "bus",
+          "duration": "Desde 1 h 24 min; planificar unas 2 h",
+          "operator": "FlixBus / alternativas",
+          "departure": "Por elegir en la mañana",
+          "status": "por confirmar",
+          "bookingUrl": "https://www.flixbus.cl/rutas-bus/santiago-vina-del-mar",
+          "originCoords": [
+            -33.457,
+            -70.722
+          ],
+          "destinationCoords": [
+            -33.024,
+            -71.546
+          ],
+          "notes": "Confirmar el punto de salida y el horario para seis."
+        },
+        {
+          "from": "Viña del Mar",
+          "to": "Santiago",
+          "mode": "bus",
+          "duration": "Planificar unas 2 h, más margen por tráfico",
+          "operator": "FlixBus / alternativas",
+          "departure": "Regreso por la tarde",
+          "status": "por confirmar",
+          "bookingUrl": "https://www.flixbus.cl/rutas-bus/santiago-vina-del-mar",
+          "originCoords": [
+            -33.024,
+            -71.546
+          ],
+          "destinationCoords": [
+            -33.457,
+            -70.722
+          ],
+          "notes": "Regresar el mismo sábado; el vuelo a Natales sale el domingo."
+        }
+      ],
+      "toursToBook": [],
+      "dailyBudget": {
+        "groupSize": 6,
+        "exchangeRateClpToCop": 3.38,
+        "categories": {
+          "lodging": {
+            "clp": 210000,
+            "cop": 709800
+          },
+          "food": {
+            "clp": 210000,
+            "cop": 709800
+          },
+          "transport": {
+            "clp": 95000,
+            "cop": 321100
+          },
+          "activities": {
+            "clp": 0,
+            "cop": 0
+          },
+          "flights": {
+            "cop": 0
+          },
+          "other": {
+            "cop": 0
+          }
+        },
+        "totals": {
+          "clp": 515000,
+          "cop": 1740700,
+          "perPersonCop": 290117
+        },
+        "notes": [
+          "Provisión para seis: CLP $210.000 de hospedaje en Santiago, CLP $60.000 de bus ida y vuelta a Viña y CLP $35.000 de traslados locales. No son cotizaciones.",
+          "No incluye una habitación adicional para acceder al hotel en la madrugada del sábado 9. Consultar guardado de equipaje."
+        ],
+        "sources": [
+          "https://www.flixbus.cl/rutas-bus/santiago-vina-del-mar"
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "date": "2027-01-10",
       "city": "Santiago → Puerto Natales",
       "country": "Chile",
       "cityCode": "SCL-PNT",
@@ -247,22 +405,22 @@
         "Santiago → Puerto Natales"
       ],
       "perks": [
-        "Esta inversión del viaje aprovecha PNT abierto antes del cierre del 11–14.",
-        "Llegamos directo a Puerto Natales y eliminamos ~3 h de carretera desde Punta Arenas al inicio."
+        "El domingo 10 es el último día de operación regular en Puerto Natales antes de la primera restricción del 11 al 14.",
+        "Confirmar un vuelo directo para seis. Si hay una salida más tarde, deja más margen para descansar tras Viña."
       ],
       "accommodation": {
         "name": "Hostal / Airbnb para 6 — por reservar",
         "neighborhood": "Puerto Natales",
-        "link": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-09&checkout=2027-01-12&group_adults=6",
-        "notes": "Primera de 3 noches en Puerto Natales. Conviene zona centro/costanera o cerca del terminal para tours y salida del martes."
+        "link": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-10&checkout=2027-01-12&group_adults=6",
+        "notes": "Primera de dos noches en Puerto Natales (10 y 11)."
       },
       "mainActivities": [
         {
-          "name": "LATAM LA1 · Santiago → Puerto Natales",
-          "start": "05:03",
+          "name": "Santiago → Puerto Natales · vuelo por elegir",
+          "start": null,
           "durationMin": 198,
-          "notes": "Horario publicado para el sábado 9: 05:03–08:21. Entre la llegada internacional y la salida hay 3 h 50 min. Confirmar margen, equipaje y tarifa para seis. Alternativa publicada: SKY 09:00–12:17.",
-          "link": "https://zbordirect.com/es/tools/schedule/SCL/PNT",
+          "notes": "El directo LATAM de las 05:48 aparece publicado para el domingo 10 en un buscador. Horario, tarifa y seis cupos pendientes de confirmar con la aerolínea.",
+          "link": "https://www.latamairlines.com/co/es/destinos/chile/vuelos-desde-santiago-a-puerto-natales",
           "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
           "imageQuery": "Santiago Puerto Natales"
         },
@@ -270,7 +428,7 @@
           "name": "Check-in, almuerzo y costanera de Puerto Natales",
           "start": "13:00",
           "durationMin": 180,
-          "notes": "Tarde tranquila para instalarse, comprar snacks/agua y preparar el full day del domingo.",
+          "notes": "Instalarse, pasear por la costanera y preparar el panorámico del lunes.",
           "link": "https://www.google.com/maps/search/Costanera+Puerto+Natales",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg/1280px-Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg",
           "imageQuery": "Check-in, almuerzo y costanera de Puerto Natales"
@@ -309,12 +467,12 @@
       },
       "nightStay": {
         "city": "Puerto Natales",
-        "dateLabel": "Noche sábado 9 → domingo 10",
+        "dateLabel": "Noche domingo 10 → lunes 11",
         "name": "Hostal / Airbnb para 6 — por reservar",
         "status": "por confirmar",
-        "notes": "Primera de 3 noches en Puerto Natales. Conviene zona centro/costanera o cerca del terminal para tours y salida del martes.",
-        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Natales--Chile/homes?checkin=2027-01-09&checkout=2027-01-12&adults=6",
-        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-09&checkout=2027-01-12&group_adults=6",
+        "notes": "Primera de dos noches en Puerto Natales (10 y 11).",
+        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Natales--Chile/homes?checkin=2027-01-10&checkout=2027-01-12&adults=6",
+        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-10&checkout=2027-01-12&group_adults=6",
         "referencePrice": "≈ COP $84.500–COP $169.000 por persona · total grupo COP $507.000–COP $1.014.000."
       },
       "transportLegs": [
@@ -323,11 +481,11 @@
           "to": "Puerto Natales (PNT)",
           "mode": "flight",
           "duration": "3 h 18 min",
-          "operator": "LATAM LA1",
-          "notes": "Horario publicado para el sábado 9: 05:03–08:21. Entre la llegada internacional y la salida hay 3 h 50 min. Confirmar margen, equipaje y tarifa para seis. Alternativa publicada: SKY 09:00–12:17.",
+          "operator": "LATAM · horario por confirmar",
+          "notes": "El directo LATAM de las 05:48 aparece publicado para el domingo 10 en un buscador. Horario, tarifa y seis cupos pendientes de confirmar con la aerolínea.",
           "status": "por confirmar",
-          "departure": "05:03",
-          "bookingUrl": "https://zbordirect.com/es/tools/schedule/SCL/PNT",
+          "departure": "05:48 como referencia; vuelo por elegir",
+          "bookingUrl": "https://www.latamairlines.com/co/es/destinos/chile/vuelos-desde-santiago-a-puerto-natales",
           "originCoords": [
             -33.393,
             -70.786
@@ -336,7 +494,7 @@
             -51.6715,
             -72.5284
           ],
-          "price": "Referencia histórica del 8 de noviembre: COP $476.637 pp · COP $2.859.822 para 6, sujeto a disponibilidad."
+          "price": "Provisión COP $476.637 por persona, tomada de una búsqueda anterior para el día 9; no es tarifa del día 10."
         },
         {
           "from": "Aeródromo Puerto Natales (PNT)",
@@ -358,34 +516,6 @@
         }
       ],
       "toursToBook": [],
-      "flightPriceReferences": [
-        {
-          "title": "Santiago (SCL) → Puerto Natales (PNT) · sábado 9 de enero",
-          "observedAt": "8 de noviembre de 2026",
-          "source": "Google Flights · captura compartida",
-          "link": "https://www.google.com/travel/flights/search?tfs=CBwQAhopEgoyMDI3LTAxLTA5agwIAxIIL20vMGRscXZyDQgDEgkvbS8wYmIxNHFAAUgBcAGCAQsI____________AZgBAg&hl=es-419&gl=CO",
-          "note": "Captura para 1 adulto. Google Flights muestra este precio como estándar; para el grupo hay que verificar tarifa y 6 cupos al comprar.",
-          "options": [
-            {
-              "airline": "LATAM",
-              "departure": "05:03",
-              "arrival": "08:21",
-              "duration": "3 h 18 min",
-              "stops": "Directo",
-              "priceCop": 476637,
-              "recommended": true
-            }
-          ],
-          "monitoring": "Monitoreo activo 2 veces al día hasta el 8 de enero; alertar si baja a COP $400.000 o menos, cambia mucho el horario, desaparece el directo, se limita para 6 o sube >10%.",
-          "imageUrl": "${import.meta.env.BASE_URL}",
-          "cheapestTabCop": 476637,
-          "priceRangeCop": {
-            "min": 345000,
-            "max": 570000
-          },
-          "visualAsset": "assets/flights/scl-pnt-2027-01-09-reference.svg"
-        }
-      ],
       "dailyBudget": {
         "groupSize": 6,
         "exchangeRateClpToCop": 3.38,
@@ -419,16 +549,20 @@
           "perPersonCop": 707604
         },
         "notes": [
-          "SCL→PNT usa la captura más reciente: COP $476.637 pp.",
-          "Traslado PNT→centro estimado CLP $20.000 grupo.",
-          "Alojamiento Natales estimado en punto medio del rango."
+          "SCL → PNT: se conserva COP $476.637 por persona como provisión histórica. Horario, tarifa y seis cupos del domingo 10 por confirmar.",
+          "Traslado PNT → centro estimado: CLP $20.000 para el grupo.",
+          "Primera de dos noches en Natales; alojamiento estimado."
         ],
-        "sources": []
+        "sources": [
+          "https://www.latamairlines.com/co/es/destinos/chile/vuelos-desde-santiago-a-puerto-natales",
+          "https://reservan.do/vuelos/vuelos-a-puerto-natales",
+          "https://chile.travel/blog/aerodromo-de-natales-tendra-cierres-parciales-entre-enero-y-marzo-de-2027/"
+        ]
       }
     },
     {
-      "day": 3,
-      "date": "2027-01-10",
+      "day": 4,
+      "date": "2027-01-11",
       "city": "Torres del Paine — full day panorámico",
       "country": "Chile",
       "cityCode": "PNT-TDP",
@@ -441,20 +575,21 @@
       ],
       "perks": [
         "Día completo en el parque con regreso al mismo alojamiento en Puerto Natales.",
-        "Lago Pehoé, Salto Grande, Laguna Amarga y caminata al mirador Cuernos según accesos, clima y operador."
+        "Lago Pehoé, Salto Grande, Laguna Amarga y caminata al mirador Cuernos según accesos, clima y operador.",
+        "Ya no queda un día de respaldo por clima antes de salir a Aysén."
       ],
       "accommodation": {
         "name": "Mismo alojamiento en Puerto Natales",
         "neighborhood": "Puerto Natales",
-        "link": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-09&checkout=2027-01-12&group_adults=6",
-        "notes": "Segunda noche; no cambiar de hotel."
+        "link": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-10&checkout=2027-01-12&group_adults=6",
+        "notes": "Segunda y última noche en Puerto Natales; salida temprano el martes."
       },
       "mainActivities": [
         {
           "name": "Full Day Torres del Paine",
-          "start": "08:00",
-          "durationMin": 540,
-          "notes": "Día completo en el parque con regreso al mismo alojamiento en Puerto Natales. Lago Pehoé, Salto Grande, Laguna Amarga y caminata al mirador Cuernos según accesos, clima y operador.",
+          "start": "07:00",
+          "durationMin": 660,
+          "notes": "Salida temprana publicada, sujeta a seis cupos. Panorámico con regreso a Natales; paradas según accesos, clima y operador.",
           "link": "https://www.nomades.com/puerto-natales/full-day-torres-del-paine-id273",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg/1280px-Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg",
           "imageQuery": "Full Day Torres del Paine"
@@ -493,12 +628,12 @@
       },
       "nightStay": {
         "city": "Puerto Natales",
-        "dateLabel": "Noche domingo 10 → lunes 11",
+        "dateLabel": "Noche lunes 11 → martes 12",
         "name": "Mismo alojamiento en Puerto Natales",
         "status": "por confirmar",
-        "notes": "Segunda noche; no cambiar de hotel.",
-        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Natales--Chile/homes?checkin=2027-01-09&checkout=2027-01-12&adults=6",
-        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-09&checkout=2027-01-12&group_adults=6",
+        "notes": "Segunda y última noche en Puerto Natales; salida temprano el martes.",
+        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Natales--Chile/homes?checkin=2027-01-10&checkout=2027-01-12&adults=6",
+        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-10&checkout=2027-01-12&group_adults=6",
         "referencePrice": "Estimación para 6: CLP $150.000–$300.000 por noche según apartamento/3 dobles. No reservado."
       },
       "transportLegs": [
@@ -510,7 +645,7 @@
           "operator": "Tour compartido / van",
           "notes": "Full day con recogida en alojamiento. La ruta exacta cambia por operador y paradas.",
           "status": "por confirmar",
-          "departure": "07:00–08:00 según operador",
+          "departure": "07:00 preferido · por confirmar",
           "bookingUrl": "https://www.nomades.com/puerto-natales/full-day-torres-del-paine-id273",
           "originCoords": [
             -51.73,
@@ -530,7 +665,7 @@
           "operator": "Mismo tour",
           "notes": "Regreso al alojamiento al final de la tarde.",
           "status": "por confirmar",
-          "departure": "~17:00",
+          "departure": "Regreso estimado 18:00 si el tour sale a las 07:00",
           "originCoords": [
             -51.068,
             -73.096
@@ -550,7 +685,7 @@
           "groupSize": 6,
           "groupPriceLabel": "COP $1.115.400 para 6",
           "details": "Panorámico compartido con guía y traslado ida y vuelta desde Natales. Cotizar seis plazas y confirmar paradas.",
-          "checkin": "Entrada al parque por cotizar por separado en Pases Parques.",
+          "checkin": "Confirmar seis plazas. Si el operador incluye Cueva del Milodón en el recorrido, cotizar ambas entradas aparte: Torres del Paine y Cueva del Milodón.",
           "url": "https://www.nomades.com/puerto-natales/full-day-torres-del-paine-id273",
           "status": "por reservar",
           "priceCopPerPerson": 185900,
@@ -590,121 +725,8 @@
           "perPersonCop": 422500
         },
         "notes": [
-          "Referencia histórica del panorámico: CLP $55.000 por persona. Entrada al parque por cotizar aparte.",
+          "Se conserva CLP $55.000 por persona como provisión del panorámico; confirmar tarifa y seis cupos para el lunes 11. Entradas aparte.",
           "Hospedaje y comidas estimados para seis."
-        ],
-        "sources": []
-      }
-    },
-    {
-      "day": 4,
-      "date": "2027-01-11",
-      "city": "Puerto Natales · día libre",
-      "country": "Chile",
-      "cityCode": "PNT",
-      "currencyLocal": "CLP",
-      "stayArea": "Puerto Natales",
-      "heroImageQuery": "Puerto Natales costanera",
-      "heroImageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
-      "imageHints": [
-        "Costanera de Puerto Natales"
-      ],
-      "perks": [
-        "Día libre en Puerto Natales. Opción de intercambiar el panorámico con el domingo si el operador lo permite.",
-        "Preparar el equipaje para el bus del martes a las 07:00."
-      ],
-      "accommodation": {
-        "name": "Mismo alojamiento en Puerto Natales",
-        "neighborhood": "Puerto Natales",
-        "link": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-09&checkout=2027-01-12&group_adults=6",
-        "notes": "Tercera noche en Natales."
-      },
-      "mainActivities": [
-        {
-          "name": "Día libre en Puerto Natales",
-          "notes": "Costanera y centro por cuenta propia, con la misma base de alojamiento.",
-          "link": "https://www.google.com/maps/search/Costanera+Puerto+Natales",
-          "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
-          "start": "09:00",
-          "durationMin": 0
-        }
-      ],
-      "secondaryActivities": [],
-      "transportToNext": null,
-      "costs": {
-        "lodgingBase": 0,
-        "foodBase": 0,
-        "transportBase": 0,
-        "activitiesBase": 0,
-        "lodgingReal": 0,
-        "foodReal": 0
-      },
-      "totals": {
-        "totalBase": 0,
-        "totalReal": 0
-      },
-      "mapPoints": [
-        "Costanera de Puerto Natales",
-        "Puerto Natales"
-      ],
-      "notes": "Horarios locales orientativos, sujetos a reservas y condiciones meteorológicas.",
-      "weather": {
-        "tempHighC": 16,
-        "tempLowC": 5,
-        "conditions": "Referencia estacional de Magallanes, no pronóstico.",
-        "rainChance": "Variable",
-        "clothingTips": [
-          "Capas, impermeable y cortavientos",
-          "Bastones, agua y snacks para trekking",
-          "Gorro, guantes y protección solar"
-        ]
-      },
-      "nightStay": {
-        "city": "Puerto Natales",
-        "dateLabel": "Noche lunes 11 → martes 12",
-        "name": "Mismo alojamiento en Puerto Natales",
-        "status": "por confirmar",
-        "notes": "Tercera noche en el mismo alojamiento. Salida temprana al terminal de buses.",
-        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Natales--Chile/homes?checkin=2027-01-09&checkout=2027-01-12&adults=6",
-        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-09&checkout=2027-01-12&group_adults=6",
-        "referencePrice": "Estimación para 6: CLP $150.000–$300.000 por noche según apartamento/3 dobles. No reservado."
-      },
-      "transportLegs": [],
-      "toursToBook": [],
-      "dailyBudget": {
-        "groupSize": 6,
-        "exchangeRateClpToCop": 3.38,
-        "categories": {
-          "lodging": {
-            "clp": 210000,
-            "cop": 709800
-          },
-          "food": {
-            "clp": 210000,
-            "cop": 709800
-          },
-          "transport": {
-            "clp": 0,
-            "cop": 0
-          },
-          "activities": {
-            "clp": 0,
-            "cop": 0
-          },
-          "flights": {
-            "cop": 0
-          },
-          "other": {
-            "cop": 0
-          }
-        },
-        "totals": {
-          "clp": 420000,
-          "cop": 1419600,
-          "perPersonCop": 236600
-        },
-        "notes": [
-          "Alojamiento y comidas estimados. Día libre sin excursión contratada."
         ],
         "sources": []
       }
@@ -1633,9 +1655,14 @@
     "groupSize": 6,
     "stays": [
       {
-        "dates": "9–11 ene",
+        "dates": "9 ene",
+        "city": "Santiago",
+        "nights": 1
+      },
+      {
+        "dates": "10–11 ene",
         "city": "Puerto Natales",
-        "nights": 3
+        "nights": 2
       },
       {
         "dates": "12–14 ene",
@@ -1669,15 +1696,15 @@
         "22–24",
         "29–31"
       ],
-      "explanation": "El aeródromo PNT está abierto el 9 de enero, por eso ahora entramos primero por Puerto Natales. Cierra del 11 al 14, pero Puerto Natales y Torres del Paine siguen operando normalmente.",
-      "plan": "Llegada a Puerto Natales el sábado 9. El 12 salimos por carretera hacia Punta Arenas para volar a Balmaceda.",
+      "explanation": "El domingo 10 de enero es el último día de operación comercial regular antes de la primera ventana de obras del 11 al 14. La restricción de la pista no impide visitar Torres del Paine por tierra.",
+      "plan": "Llegada a Puerto Natales el domingo 10. Panorámico el lunes 11. El martes 12 salimos por carretera hacia Punta Arenas para volar a Balmaceda.",
       "sourceUrl": "https://chile.travel/blog/aerodromo-de-natales-tendra-cierres-parciales-entre-enero-y-marzo-de-2027/"
     },
     "transportWarning": "Cada traslado muestra mapa, kilómetros y tiempo cuando hay datos disponibles. En trayectos por carretera, el recorrido se consulta con OSRM/OpenStreetMap al visualizar la tarjeta; si falla, se muestra línea orientativa y un enlace a Google Maps. Los vuelos, senderos y navegaciones no se representan como carreteras. El tramo Balmaceda–Río Tranquilo usa la captura compartida: 190 km y 3 h 33 min, con margen recomendado hasta 4 h 30 min.",
     "openItems": [
       "Vuelo internacional MDE↔SCL confirmado para 2; faltan los otros 4 si el grupo final sigue siendo de 6",
-      "Confirmar seis plazas y equipaje en SCL → PNT (9), DAP PUQ → BBA (12) y BBA → SCL (15).",
-      "Reservar tres noches en Natales y el panorámico del domingo 10 con entrada.",
+      "Confirmar seis plazas y equipaje en SCL → PNT (10), DAP PUQ → BBA (12) y BBA → SCL (15).",
+      "Confirmar bus a Viña y hotel en Santiago el 9, dos noches en Natales y seis cupos para el panorámico del lunes 11.",
       "Reservar bus o van Natales → aeropuerto de Punta Arenas el martes 12.",
       "Confirmar seis cupos y horarios del transfer compartido BBA ↔ Río Tranquilo (12 y 15) y reservar Habitaciones JC.",
       "Confirmar abono y horario de Full Mármol. Si se suma rafting, cotizar por separado y coordinar sin perder el check-in de San Rafael.",
@@ -1696,10 +1723,10 @@
           "perPersonCop": 37180
         },
         {
-          "label": "Full Day Torres del Paine",
+          "label": "Full Day Torres del Paine · 11 de enero",
           "perPerson": 55000,
           "group": 330000,
-          "status": "referencia publicada",
+          "status": "provisión; confirmar tarifa y cupos del lunes",
           "groupCop": 1115400,
           "perPersonCop": 185900
         },
@@ -1748,33 +1775,34 @@
           "groupLabel": "2 pasajeros confirmados"
         },
         {
-          "label": "SCL→PNT 9 enero · Google Flights",
+          "label": "SCL → PNT 10 de enero · provisión",
           "perPerson": 476637,
           "group": 2859822,
-          "status": "captura histórica para un adulto, 8 de noviembre"
+          "status": "referencia de otra fecha; no es tarifa confirmada para el 10"
         }
       ],
       "pending": [
         "Comprar/confirmar MDE↔SCL para los 4 pasajeros restantes, si siguen viajando los 6",
+        "Tarifa y seis cupos del vuelo Santiago → Puerto Natales del 10",
         "Precio exacto DAP PUQ→BBA",
         "Precio exacto BBA→SCL 15 enero",
-        "Alojamiento Puerto Natales 3 noches",
+        "Hotel en Santiago el 9, bus a Viña y dos noches en Natales",
         "Horarios y cupos del transfer compartido BBA ↔ Río Tranquilo",
-        "Entrada a Torres del Paine para el 10 de enero, por cotizar",
+        "Entradas a Torres del Paine y, según el tour del 11, Cueva del Milodón",
         "Hotel Santiago noche del 15 antes del vuelo 06:07",
         "Rafting opcional: confirmar operador, traslados y tarifa de enero; no incluido en el total"
       ],
-      "summary": "Vuelo internacional confirmado para 2 pasajeros: COP $2.412.905 total, COP $1.206.453 por persona ida y vuelta. El presupuesto de 6 proyecta temporalmente el mismo precio por persona para los 4 restantes. DAP y el regreso desde Balmaceda usan provisiones históricas; el total no incluye entrada al parque ni extras de equipaje. El tramo cotizado de Aysén cuesta CLP $2.355.000 para seis, antes de rafting, vuelos y comidas adicionales; los servicios no están reservados.",
+      "summary": "Vuelo internacional confirmado para 2 pasajeros: COP $2.412.905 total, COP $1.206.453 por persona ida y vuelta. El presupuesto de 6 proyecta temporalmente el mismo precio por persona para los 4 restantes. DAP y el regreso desde Balmaceda usan provisiones históricas; el total no incluye entrada al parque ni extras de equipaje. El tramo cotizado de Aysén cuesta CLP $2.355.000 para seis, antes de rafting, vuelos y comidas adicionales; los servicios no están reservados. La visita a Viña y la noche del 9 en Santiago usan provisiones; no hay reservas nuevas.",
       "dailyEstimatedTotals": {
-        "totalCop": 29366072,
-        "totalPerPersonCop": 4894345,
+        "totalCop": 29687172,
+        "totalPerPersonCop": 4947862,
         "includes": [
           "tours y actividades",
           "comidas",
           "vuelos y traslados",
           "hospedaje"
         ],
-        "note": "Estimado para seis. Vuelo internacional confirmado solo para dos. Excluye rafting, entrada a Torres del Paine y extras de equipaje."
+        "note": "Estimado para seis. Internacional confirmado solo para dos. No incluye rafting, entradas del panorámico, equipaje extra ni habitación disponible desde la madrugada del 9."
       },
       "fxClpToCop": 3.38
     }
