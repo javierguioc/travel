@@ -349,7 +349,22 @@
           "notes": "Regresar el mismo sábado; el vuelo a Natales sale el domingo."
         }
       ],
-      "toursToBook": [],
+      "toursToBook": [
+        {
+          "name": "Plan 2 · Pingüinos en Isla Magdalena (sábado 9)",
+          "operator": "Fiordos del Sur",
+          "pricePerPerson": 100000,
+          "priceLabel": "CLP $100.000 por adulto · cabina Turista",
+          "groupSize": 6,
+          "groupPriceLabel": "CLP $600.000 para 6 adultos",
+          "details": "Alternativa a Viña del Mar si el grupo vuela a Punta Arenas esa mañana. Incluye tasas portuarias y entrada. El barco zarpa a las 13:30, llega a la isla a las 15:00 y sale a las 16:00. Regreso al muelle entre las 17:30 y las 18:00.",
+          "checkin": "Registro presencial a las 12:30 en la entrada principal del Muelle Arturo Prat, Av. Costanera del Estrecho de Magallanes 1398, Punta Arenas. En la reserva, elegir el 9 de enero de 2027, salida PM y cabina Turista. Confirmar seis cupos.",
+          "url": "https://fds.zaiper.net/es/clientes/reserva",
+          "status": "alternativa por reservar",
+          "priceCopPerPerson": 338000,
+          "priceCopGroup": 2028000
+        }
+      ],
       "dailyBudget": {
         "groupSize": 6,
         "exchangeRateClpToCop": 3.38,
