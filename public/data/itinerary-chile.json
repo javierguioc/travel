@@ -362,7 +362,18 @@
           "url": "https://fds.zaiper.net/es/clientes/reserva",
           "status": "alternativa por reservar",
           "priceCopPerPerson": 338000,
-          "priceCopGroup": 2028000
+          "priceCopGroup": 2028000,
+          "photoSourceUrl": "https://www.fiordosdelsur.com/isla-magdalena/",
+          "photos": [
+            {
+              "url": "https://www.fiordosdelsur.com/wp-content/uploads/2022/07/magdalena2.jpg",
+              "alt": "Isla Magdalena durante la excursión de Fiordos del Sur"
+            },
+            {
+              "url": "https://www.fiordosdelsur.com/wp-content/uploads/2022/07/bajohero1magdalena.jpg",
+              "alt": "Vista del recorrido a las pingüineras de Isla Magdalena"
+            }
+          ]
         }
       ],
       "dailyBudget": {
