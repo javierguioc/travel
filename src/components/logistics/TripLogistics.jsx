@@ -156,7 +156,21 @@ export function TourOperatorCard({ tours }) {
             </div>
             <span className={`rounded-full px-3 py-1 text-xs font-bold ${tag(tour.status || 'por confirmar')}`}>{tour.status || 'Por confirmar'}</span>
           </div>
-          {tour.imageUrl && (
+          {tour.photos?.length > 0 ? (
+            <figure className="mt-3">
+              <div className="grid gap-2 sm:grid-cols-2">
+                {tour.photos.map((photo) => (
+                  <img key={photo.url} src={photo.url} alt={photo.alt} loading="lazy"
+                    className="aspect-video w-full rounded-xl object-cover" />
+                ))}
+              </div>
+              {tour.photoSourceUrl && (
+                <figcaption className="mt-1 text-xs text-slate-600">
+                  Fotos de <a href={tour.photoSourceUrl} className="underline" target="_blank" rel="noopener noreferrer">{tour.operator}</a>
+                </figcaption>
+              )}
+            </figure>
+          ) : tour.imageUrl && (
             <img src={tour.imageUrl} alt={tour.name} loading="lazy"
               className="mt-3 h-40 w-full rounded-xl bg-teal-100 object-cover"
               onError={(event) => { event.currentTarget.style.display = 'none'; }}
