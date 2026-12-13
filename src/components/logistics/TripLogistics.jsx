@@ -1,3 +1,4 @@
+import { useTripMoney } from '../../hooks/useTripMoney';
 // Logística Chile: alojamiento por noche, traslados tramo a tramo y reservas.
 // Los mapas de fondo usan OpenStreetMap (sin claves privadas); el botón abre
 // las indicaciones de Google Maps para consultar el trayecto vial real.
@@ -6,16 +7,8 @@ import RoutePreview from './RoutePreview';
 const linkClass = 'inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-blue-700 hover:bg-blue-50 focus-visible:ring-2 focus-visible:ring-blue-500';
 const tag = (kind) => kind === 'confirmado' ? 'bg-emerald-100 text-emerald-800' : kind === 'por confirmar' ? 'bg-amber-100 text-amber-800' : 'bg-slate-100 text-slate-700';
 const icons = { car: '🚗', bus: '🚌', flight: '✈️', boat: '🛥️', walk: '🥾', transfer: '🚐', tour: '🧭' };
-const clp = (value) => new Intl.NumberFormat('es-CL', { style: 'currency', currency: 'CLP', maximumFractionDigits: 0 }).format(value);
-const DEFAULT_CLP_COP = 3.38;
-const clpToCop = (value, rate = DEFAULT_CLP_COP) => Math.round(value * rate);
-
-
-function cop(value) {
-  return new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(value);
-}
-
 export function FlightPriceReferenceCard({ references }) {
+  const { formatMoney, formatPriceText } = useTripMoney();
   if (!references?.length) return null;
   return (
     <section className="mb-6 space-y-4">
@@ -28,7 +21,7 @@ export function FlightPriceReferenceCard({ references }) {
                 <h3 className="mt-1 text-lg font-bold">{ref.title}</h3>
                 <p className="mt-1 text-xs text-slate-400">{ref.source} · referencia vista {ref.observedAt}</p>
               </div>
-              {ref.cheapestTabCop && <span className="rounded-full bg-emerald-400/15 px-3 py-1 text-xs font-bold text-emerald-300">Más económicos desde {cop(ref.cheapestTabCop)}</span>}
+              {ref.cheapestTabCop && <span className="rounded-full bg-emerald-400/15 px-3 py-1 text-xs font-bold text-emerald-300">Más económicos desde {formatMoney(ref.cheapestTabCop)}</span>}
             </div>
           </div>
           <div className="divide-y divide-slate-800">
@@ -45,7 +38,7 @@ export function FlightPriceReferenceCard({ references }) {
                   <p>{flight.duration}</p>
                   <p className="text-xs text-slate-500">{flight.stops}</p>
                 </div>
-                <p className="text-right text-lg font-extrabold text-emerald-300">{cop(flight.priceCop)}</p>
+                <p className="text-right text-lg font-extrabold text-emerald-300">{formatMoney(flight.priceCop)}</p>
               </div>
             ))}
           </div>
@@ -60,7 +53,7 @@ export function FlightPriceReferenceCard({ references }) {
             </div>
           )}
           <div className="space-y-2 border-t border-slate-800 p-4">
-            <p className="text-xs leading-relaxed text-slate-400">{ref.note}</p>
+            <p className="text-xs leading-relaxed text-slate-400">{formatPriceText(ref.note)}</p>
             {ref.monitoring && <p className="rounded-lg bg-amber-400/10 p-3 text-xs font-semibold text-amber-200">🔔 {ref.monitoring}</p>}
             <a href={ref.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-4 py-2 text-sm font-bold text-white hover:bg-blue-500">
               Abrir esta búsqueda en Google Flights ↗
@@ -73,6 +66,7 @@ export function FlightPriceReferenceCard({ references }) {
 }
 
 export function NightStayCard({ stay }) {
+  const { formatPriceText } = useTripMoney();
   if (!stay) return null;
   const noNight = stay.noNight;
   return (
@@ -92,10 +86,10 @@ export function NightStayCard({ stay }) {
         <div>
           <p className="text-xs font-bold uppercase tracking-wide text-indigo-700">{noNight ? 'Plan' : 'Hospedaje propuesto'}</p>
           <p className="mt-1 font-semibold text-slate-900">{stay.name || 'Sin reservar — elegir Airbnb, hostal o cabaña'}</p>
-          {stay.referencePrice && <p className="text-sm text-slate-600">{stay.referencePrice}</p>}
+          {stay.referencePrice && <p className="text-sm text-slate-600">{formatPriceText(stay.referencePrice)}</p>}
         </div>
       </div>
-      {stay.notes && <p className="mt-3 text-sm leading-relaxed text-slate-700">{stay.notes}</p>}
+      {stay.notes && <p className="mt-3 text-sm leading-relaxed text-slate-700">{formatPriceText(stay.notes)}</p>}
       {!noNight && (
         <div className="mt-4 flex flex-wrap gap-2">
           {stay.airbnbUrl && <a className={linkClass} href={stay.airbnbUrl} target="_blank" rel="noopener noreferrer">🏡 Buscar Airbnb</a>}
@@ -109,6 +103,7 @@ export function NightStayCard({ stay }) {
 }
 
 export function DayTransportCards({ legs }) {
+  const { formatPriceText } = useTripMoney();
   if (!legs?.length) return null;
   return (
     <section className="mb-6">
@@ -136,8 +131,8 @@ export function DayTransportCards({ legs }) {
             {leg.attachment && (
               <a className={`${linkClass} mt-3`} href={leg.attachment.url} target="_blank" rel="noopener noreferrer">Abrir adjunto · {leg.attachment.label} ↗</a>
             )}
-            {leg.notes && <p className="mt-3 text-sm leading-relaxed text-slate-600">{leg.notes}</p>}
-            {leg.price && <p className="mt-2 text-sm font-semibold text-slate-800">💰 {leg.price}</p>}
+            {leg.notes && <p className="mt-3 text-sm leading-relaxed text-slate-600">{formatPriceText(leg.notes)}</p>}
+            {leg.price && <p className="mt-2 text-sm font-semibold text-slate-800">💰 {formatPriceText(leg.price)}</p>}
             <RoutePreview leg={leg} />
             {leg.bookingUrl && <a className={`${linkClass} mt-3 w-full`} href={leg.bookingUrl} target="_blank" rel="noopener noreferrer">Consultar / reservar transporte ↗</a>}
           </article>
@@ -148,6 +143,7 @@ export function DayTransportCards({ legs }) {
 }
 
 export function TourOperatorCard({ tours }) {
+  const { formatMoney, formatPriceText } = useTripMoney();
   if (!tours?.length) return null;
   return (
     <section className="mb-6 space-y-3">
@@ -181,19 +177,19 @@ export function TourOperatorCard({ tours }) {
               onError={(event) => { event.currentTarget.style.display = 'none'; }}
             />
           )}
-          {(tour.priceLabel || tour.pricePerPerson) && <p className="mt-2 text-sm text-slate-800"><strong>{tour.priceLabel || `${cop(clpToCop(tour.pricePerPerson))} por persona`}</strong>{tour.groupPriceLabel ? ` · ${tour.groupPriceLabel}` : (tour.groupSize && tour.pricePerPerson ? ` · ${cop(clpToCop(tour.pricePerPerson * tour.groupSize))} para ${tour.groupSize}` : '')}</p>}
+          {(tour.priceLabel || tour.pricePerPerson) && <p className="mt-2 text-sm text-slate-800"><strong>{formatPriceText(tour.priceLabel) || `${formatMoney(tour.pricePerPerson, 'CLP')} por persona`}</strong>{tour.groupPriceLabel ? ` · ${formatPriceText(tour.groupPriceLabel)}` : (tour.groupSize && tour.pricePerPerson ? ` · ${formatMoney(tour.pricePerPerson * tour.groupSize, 'CLP')} para ${tour.groupSize}` : '')}</p>}
           {tour.alternatives?.length > 0 && (
             <div className="mt-2 rounded-lg border border-teal-200 bg-white/70 p-3">
               <p className="text-xs font-bold uppercase tracking-wide text-teal-800">Alternativa</p>
               {tour.alternatives.map((alt, altIndex) => (
                 <p key={altIndex} className="mt-1 text-sm text-slate-700">
-                  <strong>{alt.name}:</strong> {cop(alt.priceCopPerPerson || clpToCop(alt.pricePerPerson))} pp · {cop(alt.groupPriceCop || clpToCop(alt.groupPrice))} para 6 · {alt.schedule} · {alt.duration}
+                  <strong>{alt.name}:</strong> {alt.pricePerPerson != null ? formatMoney(alt.pricePerPerson, 'CLP') : formatMoney(alt.priceCopPerPerson)} pp · {alt.groupPrice != null ? formatMoney(alt.groupPrice, 'CLP') : formatMoney(alt.groupPriceCop)} para 6 · {alt.schedule} · {alt.duration}
                 </p>
               ))}
             </div>
           )}
-          {tour.details && <p className="mt-2 text-sm leading-relaxed text-slate-700">{tour.details}</p>}
-          {tour.checkin && <p className="mt-2 rounded-lg bg-white/70 p-3 text-sm font-semibold text-teal-900">⚠️ {tour.checkin}</p>}
+          {tour.details && <p className="mt-2 text-sm leading-relaxed text-slate-700">{formatPriceText(tour.details)}</p>}
+          {tour.checkin && <p className="mt-2 rounded-lg bg-white/70 p-3 text-sm font-semibold text-teal-900">⚠️ {formatPriceText(tour.checkin)}</p>}
           <div className="mt-3 flex flex-wrap gap-2">
             {tour.url && <a className={linkClass} href={tour.url} target="_blank" rel="noopener noreferrer">Ver tour oficial ↗</a>}
             {tour.whatsappUrl && <a className={linkClass} href={tour.whatsappUrl} target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>}
@@ -217,13 +213,14 @@ export function DayLogistics({ day }) {
 }
 
 export function TripLogisticsOverview({ itineraryData }) {
+  const { currency, formatMoney, formatPriceText } = useTripMoney();
   if (!itineraryData?.tripLogistics) return null;
   const { groupSize, operator, airport, stays, openItems, transportWarning, budget } = itineraryData.tripLogistics;
   return (
     <section className="space-y-4">
       <div className="rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 to-white p-5 shadow-sm">
         <h2 className="text-xl font-bold text-slate-900">🧳 Logística de las {groupSize} personas</h2>
-        <p className="mt-2 text-sm text-slate-700">Hospedajes, transporte, vuelos y actividades están en cada día. Todos los precios visibles están expresados en pesos colombianos (COP). Las cotizaciones originales en CLP se convierten con la tasa de referencia indicada.</p>
+        <p className="mt-2 text-sm text-slate-700">Hospedajes, transporte, vuelos y actividades están en cada día. Los precios se muestran en {currency} con la tasa de referencia del itinerario.</p>
         {transportWarning && <p className="mt-2 text-xs font-medium text-sky-800">🗺️ {transportWarning}</p>}
         <div className="mt-4 grid gap-3 sm:grid-cols-3">
           {stays?.map((s, i) => <div key={i} className="rounded-xl border border-sky-100 bg-white p-3">
@@ -235,7 +232,7 @@ export function TripLogisticsOverview({ itineraryData }) {
       </div>
       {operator && <div className="rounded-2xl border border-teal-200 bg-white p-5 shadow-sm">
         <h3 className="text-lg font-bold text-slate-900">📞 Contacto de excursiones: {operator.name}</h3>
-        <p className="mt-2 text-sm text-slate-700">{operator.notes}</p>
+        <p className="mt-2 text-sm text-slate-700">{formatPriceText(operator.notes)}</p>
         <div className="mt-3 flex flex-wrap gap-2">
           <a className={linkClass} href={operator.whatsappUrl} target="_blank" rel="noopener noreferrer">💬 WhatsApp {operator.phone}</a>
           <a className={linkClass} href={operator.sanRafaelUrl} target="_blank" rel="noopener noreferrer">Glaciar San Rafael ↗</a>
@@ -244,34 +241,34 @@ export function TripLogisticsOverview({ itineraryData }) {
       </div>}
       {budget && <div className="rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 to-white p-5 shadow-sm">
         <h3 className="text-lg font-bold text-slate-900">💰 Presupuesto estimado por persona</h3>
-        <p className="mt-2 text-sm text-slate-700">{budget.summary}</p>
+        <p className="mt-2 text-sm text-slate-700">{formatPriceText(budget.summary)}</p>
         {budget.dailyEstimatedTotals?.totalPerPersonCop && (
           <div className="mt-3 rounded-xl border border-emerald-200 bg-white p-4">
             <p className="text-xs font-bold uppercase tracking-wide text-emerald-700">Estimado total del viaje por persona</p>
-            <p className="mt-1 text-2xl font-extrabold text-slate-900">{cop(budget.dailyEstimatedTotals.totalPerPersonCop)}</p>
-            <p className="mt-1 text-xs text-slate-500">Total para 6: {cop(budget.dailyEstimatedTotals.totalCop)}</p>
+            <p className="mt-1 text-2xl font-extrabold text-slate-900">{formatMoney(budget.dailyEstimatedTotals.totalPerPersonCop)}</p>
+            <p className="mt-1 text-xs text-slate-500">Total para 6: {formatMoney(budget.dailyEstimatedTotals.totalCop)}</p>
           </div>
         )}
         <div className="mt-4 grid gap-4 lg:grid-cols-2">
           <div>
-            <p className="mb-2 text-xs font-bold uppercase tracking-wide text-emerald-800">Tours y gastos locales en COP</p>
+            <p className="mb-2 text-xs font-bold uppercase tracking-wide text-emerald-800">Tours y gastos locales en {currency}</p>
             <div className="space-y-2">
               {budget.knownClp?.map((item, i) => <div key={i} className="rounded-lg border border-emerald-100 bg-white p-3 text-sm">
                 <div className="flex items-start justify-between gap-3">
                   <span className="font-semibold text-slate-800">{item.label}</span>
-                  <span className="shrink-0 font-bold text-emerald-800">{item.groupMinCop ? `${cop(item.groupMinCop)}–${cop(item.groupMaxCop)}` : cop(item.groupCop || clpToCop(item.group, budget.fxClpToCop || DEFAULT_CLP_COP))}</span>
+                  <span className="shrink-0 font-bold text-emerald-800">{item.groupMinCop ? `${formatMoney(item.groupMinCop)}–${formatMoney(item.groupMaxCop)}` : (item.group != null ? formatMoney(item.group, 'CLP') : formatMoney(item.groupCop))}</span>
                 </div>
                 <p className="mt-1 text-xs text-slate-500">{item.status}</p>
               </div>)}
             </div>
           </div>
           <div>
-            <p className="mb-2 text-xs font-bold uppercase tracking-wide text-emerald-800">Vuelos y referencias en COP</p>
+            <p className="mb-2 text-xs font-bold uppercase tracking-wide text-emerald-800">Vuelos y referencias en {currency}</p>
             <div className="space-y-2">
               {budget.knownCop?.map((item, i) => <div key={i} className="rounded-lg border border-emerald-100 bg-white p-3 text-sm">
                 <div className="flex items-start justify-between gap-3">
                   <span className="font-semibold text-slate-800">{item.label}</span>
-                  <span className="shrink-0 font-bold text-emerald-800">{new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(item.group)}</span>
+                  <span className="shrink-0 font-bold text-emerald-800">{formatMoney(item.group)}</span>
                 </div>
                 <p className="mt-1 text-xs text-slate-500">{item.status}</p>
               </div>)}

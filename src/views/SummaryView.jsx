@@ -1,3 +1,4 @@
+import { useTripMoney } from '../hooks/useTripMoney';
 // Vista SummaryView - Vista de resumen general
 import { useMemo } from 'react';
 import { useItineraryStore } from '../store/store';
@@ -21,6 +22,7 @@ export function SummaryView() {
   const toggleCOPConversion = useItineraryStore((state) => state.toggleCOPConversion);
   const setCurrentView = useItineraryStore((state) => state.setCurrentView);
 
+  const { formatMoney, isChile, currency, clpRate } = useTripMoney();
   const { formatCost } = useCurrency();
   const { calculateDayDate } = useCalendar();
 
@@ -133,11 +135,13 @@ export function SummaryView() {
                 step="100"
               />
             </div>
-            <Toggle
+            {isChile ? (
+              <p className="text-sm text-emerald-800">Precios en {currency}. Cambio de referencia: 1 CLP ≈ {clpRate.toLocaleString('es-CO')} COP.</p>
+            ) : <Toggle
               checked={showCOPConversion}
               onChange={toggleCOPConversion}
               label="Mostrar conversión a pesos colombianos"
-            />
+            />}
           </div>
         </div>
       </div>
@@ -169,12 +173,12 @@ export function SummaryView() {
             <p className="text-white/80 text-sm mb-1">Presupuesto</p>
             <p className="text-white font-bold text-xl">
               {dailyBudgetTotal
-                ? new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(dailyBudgetTotal)
+                ? formatMoney(dailyBudgetTotal)
                 : (itineraryData.tripLogistics?.budget ? 'Ver detalle arriba' : formatCost(totalCost))}
             </p>
             {dailyBudgetPerPerson > 0 && (
               <p className="mt-1 text-xs text-white/75">
-                ≈ {new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(dailyBudgetPerPerson)} por persona
+                ≈ {formatMoney(dailyBudgetPerPerson)} por persona
               </p>
             )}
           </div>

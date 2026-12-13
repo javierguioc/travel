@@ -1,3 +1,4 @@
+import { useTripMoney } from '../../hooks/useTripMoney';
 // Componente DayCard - Tarjeta completa de un día
 import { useState } from 'react';
 import { useItineraryStore } from '../../store/store';
@@ -72,6 +73,7 @@ const countryGradients = {
 };
 
 export function DayCard({ day }) {
+  const { formatMoney, formatPriceText, currency } = useTripMoney();
   const { getFormattedDate } = useCalendar();
   const [imageError, setImageError] = useState(false);
   const editMode = useItineraryStore((state) => state.editMode);
@@ -146,7 +148,7 @@ export function DayCard({ day }) {
               {day.perks.map((perk, index) => (
                 <li key={index} className="flex items-start gap-2">
                   <span className="text-amber-500 mt-1">•</span>
-                  {perk}
+                  {formatPriceText(perk)}
                 </li>
               ))}
             </ul>
@@ -162,14 +164,14 @@ export function DayCard({ day }) {
               <div>
                 <p className="text-xs font-bold uppercase tracking-wide text-emerald-700">💰 Presupuesto estimado por persona</p>
                 <h3 className="mt-1 text-2xl font-extrabold text-slate-900">
-                  {new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(day.dailyBudget.totals.perPersonCop)}
+                  {formatMoney(day.dailyBudget.totals.perPersonCop)}
                 </h3>
                 <p className="text-sm font-semibold text-emerald-800">
-                  Total para 6: {new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(day.dailyBudget.totals.cop)}
+                  Total para 6: {formatMoney(day.dailyBudget.totals.cop)}
                 </p>
               </div>
               <span className="rounded-xl bg-white px-3 py-2 text-sm font-bold text-emerald-800 shadow-sm">
-                Todo expresado en COP
+                Precios en {currency}
               </span>
             </div>
             <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
@@ -186,17 +188,17 @@ export function DayCard({ day }) {
                 return (
                   <div key={label} className="rounded-xl border border-emerald-100 bg-white p-3">
                     <p className="text-xs font-semibold text-slate-500">{label}</p>
-                    <p className="mt-1 font-bold text-slate-900">{new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(Math.round(copValue / (day.dailyBudget.groupSize || 6)))} pp</p>
-                    <p className="text-[11px] text-slate-500">Grupo: {new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(copValue)}</p>
+                    <p className="mt-1 font-bold text-slate-900">{formatMoney(Math.round(copValue / (day.dailyBudget.groupSize || 6)))} pp</p>
+                    <p className="text-[11px] text-slate-500">Grupo: {formatMoney(copValue)}</p>
                     {value.clp > 0 && <p className="text-[11px] text-slate-500">Conversión incluida</p>}
                   </div>
                 );
               })}
             </div>
             <div className="mt-4 space-y-1">
-              {day.dailyBudget.notes?.map((note, i) => <p key={i} className="text-xs leading-relaxed text-slate-600">• {note}</p>)}
+              {day.dailyBudget.notes?.map((note, i) => <p key={i} className="text-xs leading-relaxed text-slate-600">• {formatPriceText(note)}</p>)}
             </div>
-            <p className="mt-3 text-[11px] font-medium text-emerald-800">Todo en pesos colombianos. Para valores originalmente en CLP: 1 CLP ≈ {day.dailyBudget.exchangeRateClpToCop.toLocaleString('es-CO')} COP. Presupuesto, no cotización final.</p>
+            <p className="mt-3 text-[11px] font-medium text-emerald-800">Cambio de referencia: 1 CLP ≈ {day.dailyBudget.exchangeRateClpToCop.toLocaleString('es-CO')} COP. Presupuesto, no cotización final.</p>
           </section>
         )}
 

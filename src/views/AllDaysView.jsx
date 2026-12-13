@@ -1,3 +1,4 @@
+import { useTripMoney } from '../hooks/useTripMoney';
 // Vista AllDaysView - Vista de todos los días
 import { useState, useMemo } from 'react';
 import { useItineraryStore } from '../store/store';
@@ -11,6 +12,7 @@ export function AllDaysView() {
   const itineraryData = useItineraryStore((state) => state.itineraryData);
   const useRealisticCosts = useItineraryStore((state) => state.useRealisticCosts);
   const { filteredDays } = useSearch();
+  const { formatMoney, isChile } = useTripMoney();
   const { formatCost } = useCurrency();
 
   const [selectedCity, setSelectedCity] = useState(null);
@@ -64,7 +66,7 @@ export function AllDaysView() {
           </div>
           <div className="text-center bg-white/10 rounded-xl p-3">
             <p className="text-white/80 text-sm">Costo Total</p>
-            <p className="text-white font-bold text-2xl">{formatCost(totalCost)}</p>
+            <p className="text-white font-bold text-2xl">{isChile ? formatMoney(itineraryData.days.reduce((sum, day) => sum + (day.dailyBudget?.totals?.cop || 0), 0)) : formatCost(totalCost)}</p>
           </div>
         </div>
       </div>

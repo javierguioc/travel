@@ -1,3 +1,4 @@
+import { useTripMoney } from '../../hooks/useTripMoney';
 // Componente DayCardCompact - Tarjeta compacta de un día
 import { useState } from 'react';
 import { useItineraryStore } from '../../store/store';
@@ -29,6 +30,7 @@ function ActivityImage({ activity, icon }) {
 }
 
 export function DayCardCompact({ day }) {
+  const { formatMoney } = useTripMoney();
   const [imageError, setImageError] = useState(false);
   const setCurrentDay = useItineraryStore((state) => state.setCurrentDay);
   const setCurrentView = useItineraryStore((state) => state.setCurrentView);
@@ -39,11 +41,6 @@ export function DayCardCompact({ day }) {
   const flag = getCountryFlag(day.country);
   const shortDate = getShortDate(day.day);
   const dailyBudget = day.dailyBudget?.totals;
-  const formatCompactCOP = (value) => {
-    if (!value) return '≈ $0';
-    if (value >= 1_000_000) return `≈ ${(value / 1_000_000).toFixed(2).replace('.', ',')} M`;
-    return `≈ ${Math.round(value / 1000)} mil`;
-  };
 
   // Fallback: usar primera actividad con imagen si no hay heroImageUrl
   const firstActivityWithImage = day.mainActivities?.find(a => a.imageUrl);
@@ -112,11 +109,11 @@ export function DayCardCompact({ day }) {
             ) : (
               <div className="text-right">
                 <span className="inline-block bg-emerald-600 text-white px-2 py-1 rounded-md text-xs font-bold shadow">
-                  {dailyBudget ? `${formatCompactCOP(dailyBudget.perPersonCop)} pp` : 'Por estimar'}
+                  {dailyBudget ? `${formatMoney(dailyBudget.perPersonCop)} pp` : 'Por estimar'}
                 </span>
                 {dailyBudget && (
                   <p className="mt-1 text-[10px] font-semibold text-white drop-shadow">
-                    Grupo: {formatCompactCOP(dailyBudget.cop)}
+                    Grupo: {formatMoney(dailyBudget.cop)}
                   </p>
                 )}
               </div>

@@ -29,6 +29,10 @@ export const useItineraryStore = create(
         tripStartDate: new Date(DEFAULT_START_DATE),
         dayIndexOffset: 0, // número de día del primer día del viaje (Europa=0, Chile=1)
         exchangeRate: DEFAULT_EXCHANGE_RATE,
+        displayCurrency: 'COP',
+        setDisplayCurrency: (currency) => {
+          if (currency === 'CLP' || currency === 'COP') set({ displayCurrency: currency });
+        },
         showCOPConversion: DEFAULT_SHOW_COP_CONVERSION,
 
         // Edit mode
@@ -215,6 +219,7 @@ export const useItineraryStore = create(
           tripStartDate: state.tripStartDate,
           dayIndexOffset: state.dayIndexOffset,
           exchangeRate: state.exchangeRate,
+          displayCurrency: state.displayCurrency,
           showCOPConversion: state.showCOPConversion,
           useRealisticCosts: state.useRealisticCosts,
         }),

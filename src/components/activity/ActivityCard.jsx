@@ -1,3 +1,4 @@
+import { useTripMoney } from '../../hooks/useTripMoney';
 // Componente ActivityCard - Tarjeta de actividad individual
 import { useState } from 'react';
 import { useItineraryStore } from '../../store/store';
@@ -79,6 +80,7 @@ const categoryStyles = {
 };
 
 export function ActivityCard({ activity, cityName, dayNum, activityIndex }) {
+  const { formatPriceText } = useTripMoney();
   const [imageError, setImageError] = useState(false);
   const editMode = useItineraryStore((state) => state.editMode);
   const updateActivity = useItineraryStore((state) => state.updateActivity);
@@ -116,7 +118,7 @@ export function ActivityCard({ activity, cityName, dayNum, activityIndex }) {
               </span>
             </div>
             {activity.notes && (
-              <p className="text-light-textSecondary text-sm leading-relaxed">{activity.notes}</p>
+              <p className="text-light-textSecondary text-sm leading-relaxed">{formatPriceText(activity.notes)}</p>
             )}
             {activity.link && (
               <a
@@ -243,7 +245,7 @@ export function ActivityCard({ activity, cityName, dayNum, activityIndex }) {
                   </span>
                 </div>
                 {activity.notes && (
-                  <p className="text-light-textSecondary text-sm leading-relaxed">{activity.notes}</p>
+                  <p className="text-light-textSecondary text-sm leading-relaxed">{formatPriceText(activity.notes)}</p>
                 )}
                 {activity.link && (
                   <a

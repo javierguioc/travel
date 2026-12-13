@@ -14,6 +14,8 @@ export function Header() {
   const loadJavierData = useItineraryStore((s) => s.loadJavierData);
   const setCurrentView = useItineraryStore((s) => s.setCurrentView);
   const currentTrip = useItineraryStore((s) => s.currentTrip);
+  const displayCurrency = useItineraryStore((s) => s.displayCurrency);
+  const setDisplayCurrency = useItineraryStore((s) => s.setDisplayCurrency);
   const setTrip = useItineraryStore((s) => s.setTrip);
 
   const trip = TRIPS[currentTrip] || TRIPS[DEFAULT_TRIP];
@@ -95,7 +97,16 @@ export function Header() {
             {trip.route}
           </p>
 
-          <div className="flex justify-center">
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            {currentTrip === 'chile' && (
+              <label className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-800">
+                Moneda
+                <select aria-label="Moneda de los precios" className="cursor-pointer rounded bg-white py-1" value={displayCurrency} onChange={(event) => setDisplayCurrency(event.target.value)}>
+                  <option value="CLP">CLP · Peso chileno</option>
+                  <option value="COP">COP · Peso colombiano</option>
+                </select>
+              </label>
+            )}
             <div className="bg-white/20 backdrop-blur-sm inline-flex items-center gap-3 px-5 py-2.5 rounded-full shadow-lg border border-white/10">
               <span className="text-white font-semibold text-sm sm:text-base">✏️ Modo Edición</span>
               <Toggle
