@@ -8,7 +8,7 @@
     ],
     "region": "Viña del Mar + Patagonia: Torres del Paine panorámico y Aysén",
     "return_local": "2027-01-16T06:07:00",
-    "flight_status": "Vuelo internacional confirmado para 2 pasajeros; vuelos internos pendientes",
+    "flight_status": "Internacional confirmado para 2 pasajeros. Reservas LATAM de ida y regreso registradas. Vuelo DAP emitido para 6 adultos.",
     "group_size_planned": 6,
     "pricing_note": "Vuelo internacional JetSMART confirmado para 2 pasajeros. Presupuesto general sigue calculado para 6 y proyecta provisionalmente el mismo precio por persona para los 4 restantes.",
     "route": "Medellín → Santiago → Viña del Mar → Santiago → Puerto Natales → Torres del Paine → Puerto Natales → Punta Arenas → Balmaceda → Puerto Río Tranquilo → Balmaceda → Santiago → Medellín",
@@ -73,13 +73,13 @@
     {
       "type": "Viña del Mar",
       "title": "Sábado 9 · Viña del Mar desde Santiago",
-      "description": "Ida y vuelta en el día. Dormir en Santiago cerca de SCL y confirmar el vuelo del domingo 10 antes de reservar hotel.",
+      "description": "Regresar a Santiago y dormir cerca de SCL para tomar el vuelo de las 06:47 del domingo.",
       "link": "https://www.flixbus.cl/rutas-bus/santiago-vina-del-mar"
     },
     {
       "type": "Vuelo regional",
       "title": "Martes 12 · Punta Arenas a Balmaceda",
-      "description": "DAP publica un vuelo directo a las 13:30 los martes y jueves en verano. El martes 12 salimos por carretera de Natales a Punta Arenas. Cotizar seis plazas y equipaje.",
+      "description": "Vuelo DAP confirmado para seis adultos. Salida a las 13:30 y llegada a Balmaceda a las 14:50.",
       "link": "https://dapairline.com/vuelos-punta-arenas-balmaceda/"
     },
     {
@@ -97,8 +97,8 @@
     {
       "type": "Regreso",
       "title": "Viernes 15 · Balmaceda a Santiago",
-      "description": "LA76 figura de 15:25 a 17:45. Noche en Santiago antes de regresar el sábado 16 a las 06:07.",
-      "link": "https://zbordirect.com/es/tools/schedule/BBA/SCL"
+      "description": "Vuelo directo reservado de 14:00 a 16:20. Noche en Santiago antes de regresar el sábado 16.",
+      "link": "https://chatgpt.com/library?file_id=libfile_3fbaf613005c8191a229c441fe616a30&account_id=personal"
     }
   ],
   "days": [
@@ -432,7 +432,7 @@
       ],
       "perks": [
         "El domingo 10 es el último día de operación regular en Puerto Natales antes de la primera restricción del 11 al 14.",
-        "Confirmar un vuelo directo para seis. Si hay una salida más tarde, deja más margen para descansar tras Viña."
+        "El vuelo directo llega a Puerto Natales a las 10:04."
       ],
       "accommodation": {
         "name": "Hostal / Airbnb para 6 — por reservar",
@@ -442,11 +442,11 @@
       },
       "mainActivities": [
         {
-          "name": "Santiago → Puerto Natales · vuelo por elegir",
-          "start": null,
-          "durationMin": 198,
-          "notes": "El directo LATAM de las 05:48 aparece publicado para el domingo 10 en un buscador. Horario, tarifa y seis cupos pendientes de confirmar con la aerolínea.",
-          "link": "https://www.latamairlines.com/co/es/destinos/chile/vuelos-desde-santiago-a-puerto-natales",
+          "name": "LATAM · Santiago → Puerto Natales",
+          "start": "06:47",
+          "durationMin": 197,
+          "notes": "Vuelo directo. Llegada a las 10:04, hora local.",
+          "link": "https://chatgpt.com/library?file_id=libfile_ec0a4fd5a0e881919111c07305765141&account_id=personal",
           "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
           "imageQuery": "Santiago Puerto Natales"
         },
@@ -506,12 +506,11 @@
           "from": "Santiago (SCL)",
           "to": "Puerto Natales (PNT)",
           "mode": "flight",
-          "duration": "3 h 18 min",
-          "operator": "LATAM · horario por confirmar",
-          "notes": "El directo LATAM de las 05:48 aparece publicado para el domingo 10 en un buscador. Horario, tarifa y seis cupos pendientes de confirmar con la aerolínea.",
-          "status": "por confirmar",
-          "departure": "05:48 como referencia; vuelo por elegir",
-          "bookingUrl": "https://www.latamairlines.com/co/es/destinos/chile/vuelos-desde-santiago-a-puerto-natales",
+          "duration": "3 h 17 min",
+          "operator": "LATAM",
+          "notes": "Vuelo directo. Llegada a las 10:04, hora local.",
+          "status": "Confirmado",
+          "departure": "06:47",
           "originCoords": [
             -33.393,
             -70.786
@@ -520,7 +519,13 @@
             -51.6715,
             -72.5284
           ],
-          "price": "Provisión COP $476.637 por persona, tomada de una búsqueda anterior para el día 9; no es tarifa del día 10."
+          "price": "Provisión COP $476.637 por persona, tomada de una búsqueda anterior para el día 9; no es tarifa del día 10.",
+          "attachment": {
+            "label": "Captura del vuelo de ida (PNG)",
+            "url": "https://chatgpt.com/library?file_id=libfile_ec0a4fd5a0e881919111c07305765141&account_id=personal"
+          },
+          "reservationCode": "FAKXBT",
+          "orderNumber": "LA0457578SPTZ"
         },
         {
           "from": "Aeródromo Puerto Natales (PNT)",
@@ -575,7 +580,7 @@
           "perPersonCop": 707604
         },
         "notes": [
-          "SCL → PNT: se conserva COP $476.637 por persona como provisión histórica. Horario, tarifa y seis cupos del domingo 10 por confirmar.",
+          "Reserva LATAM confirmada. El presupuesto usa una provisión de COP $476.637 por persona hasta registrar el importe pagado.",
           "Traslado PNT → centro estimado: CLP $20.000 para el grupo.",
           "Primera de dos noches en Natales; alojamiento estimado."
         ],
@@ -772,7 +777,7 @@
       ],
       "perks": [
         "Bus de las 07:00 propuesto desde Natales. Confirmar parada y llegada al aeropuerto PUQ.",
-        "Vuelo DAP de las 13:30, llegada estimada alrededor de las 15:00. Seis cupos por confirmar.",
+        "Vuelo DAP confirmado para seis adultos. Salida a las 13:30 y llegada a Balmaceda a las 14:50.",
         "Transfer compartido cotizado. Hora de llegada a Río Tranquilo pendiente del operador."
       ],
       "accommodation": {
@@ -792,11 +797,11 @@
           "imageQuery": "Bus Puerto Natales → Aeropuerto Punta Arenas"
         },
         {
-          "name": "DAP Punta Arenas → Balmaceda",
+          "name": "DAP · V5430 · Punta Arenas → Balmaceda",
           "start": "13:30",
-          "durationMin": 90,
-          "notes": "Frecuencia oficial de verano: martes y jueves, salida PUQ 13:30. Confirmar 6 cupos.",
-          "link": "https://dapairline.com/vuelos-punta-arenas-balmaceda/",
+          "durationMin": 80,
+          "notes": "Vuelo directo. Llegada a las 14:50, hora local.",
+          "link": "https://chatgpt.com/library?file_id=libfile_03e91805d3788191ac054e16730cd349&account_id=personal",
           "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
           "imageQuery": "DAP Punta Arenas → Balmaceda"
         },
@@ -804,7 +809,7 @@
           "name": "Transfer compartido Balmaceda → Puerto Río Tranquilo",
           "start": null,
           "durationMin": 240,
-          "notes": "Transfer compartido de otra empresa; Viajero Austral deriva la solicitud. Confirmar recogida tras la llegada estimada a BBA ~15:00.",
+          "notes": "Coordinar la recogida con el operador tras la llegada del vuelo DAP a las 14:50.",
           "link": "",
           "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1",
           "imageQuery": "Balmaceda → Puerto Río Tranquilo"
@@ -878,12 +883,11 @@
           "from": "Punta Arenas (PUQ)",
           "to": "Balmaceda (BBA)",
           "mode": "flight",
-          "duration": "~1 h 30 min",
-          "operator": "DAP Airlines",
-          "notes": "DAP publica salida PUQ 13:30 los martes y jueves entre diciembre 2026 y febrero 2027. Reservar 6 cupos antes de servicios no reembolsables.",
-          "status": "por confirmar",
-          "departure": "13:30 publicado",
-          "bookingUrl": "https://dapairline.com/vuelos-punta-arenas-balmaceda/",
+          "duration": "1 h 20 min",
+          "operator": "DAP · V5430",
+          "notes": "Vuelo directo. Llegada a las 14:50, hora local.",
+          "status": "Confirmado",
+          "departure": "13:30",
           "originCoords": [
             -53.003,
             -70.855
@@ -892,7 +896,11 @@
             -45.916,
             -71.69
           ],
-          "price": "Provisión histórica COP $179.942 pp · COP $1.079.652 para seis. Tarifa del 12 y disponibilidad por cotizar."
+          "price": "USD 159,84 por adulto · USD 959,04 pagados por los seis.",
+          "attachment": {
+            "label": "Confirmación y seis boletos DAP (PDF)",
+            "url": "https://chatgpt.com/library?file_id=libfile_03e91805d3788191ac054e16730cd349&account_id=personal"
+          }
         },
         {
           "from": "Aeropuerto Balmaceda",
@@ -900,7 +908,7 @@
           "mode": "transfer",
           "duration": "3 h 33 min en Google Maps · margen 4 h 20 min",
           "operator": "Operador externo · transfer compartido",
-          "notes": "Transfer compartido de otra empresa; Viajero Austral deriva la solicitud. Confirmar recogida tras la llegada estimada a BBA ~15:00.",
+          "notes": "Coordinar la recogida con el operador tras la llegada del vuelo DAP a las 14:50.",
           "status": "Cotizado; operador, cupos y horario pendientes",
           "departure": "Pendiente; coordinar después de la llegada de DAP",
           "originCoords": [
@@ -951,7 +959,7 @@
           "perPersonCop": 546672
         },
         "notes": [
-          "Bus-Sur desde CLP $11.000 pp. DAP: provisión histórica COP $179.942 pp, pendiente cotización del 12.",
+          "Bus-Sur desde CLP $11.000 por persona. DAP cobró USD 959,04 por los seis. El total en COP conserva la provisión hasta registrar el cargo convertido.",
           "Transfer compartido: CLP $210.000 para seis este tramo.",
           "Habitaciones JC cotizado, no reservado: CLP $195.000 esta noche."
         ],
@@ -1341,8 +1349,8 @@
         "Puerto Río Tranquilo → Balmaceda → Santiago"
       ],
       "perks": [
-        "Confirmar horario del transfer compartido; objetivo estar en Balmaceda antes de las 13:00.",
-        "Llegada prevista a Santiago a las 17:45. Entre el aterrizaje previsto y la salida internacional hay 12 h 22 min."
+        "Coordinar el traslado para llegar a Balmaceda hacia las 11:30.",
+        "El vuelo llega a Santiago a las 16:20. El vuelo internacional sale a las 06:07 del sábado."
       ],
       "accommodation": {
         "name": "Hotel / Airbnb en Santiago — por reservar",
@@ -1355,17 +1363,17 @@
           "name": "Transfer compartido Puerto Río Tranquilo → Balmaceda",
           "start": null,
           "durationMin": 260,
-          "notes": "Transfer compartido de otra empresa; Viajero Austral deriva la solicitud. Confirmar llegada a BBA antes de las 13:00 para el vuelo previsto de las 15:25.",
+          "notes": "Opción compartida cotizada: salida 06:45 y llegada aproximada 11:30. Confirmar los seis cupos con el operador para el vuelo de las 14:00.",
           "link": "",
           "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1",
           "imageQuery": "Salida temprano Puerto Río Tranquilo → Balmaceda"
         },
         {
-          "name": "LATAM LA76 Balmaceda → Santiago",
-          "start": "15:25",
+          "name": "LATAM · Balmaceda → Santiago",
+          "start": "14:00",
           "durationMin": 140,
-          "notes": "Horario publicado para viernes 15: 15:25–17:45. Confirmar disponibilidad para 6 y equipaje.",
-          "link": "https://zbordirect.com/es/tools/schedule/BBA/SCL",
+          "notes": "Vuelo directo. Llegada a las 16:20, hora local.",
+          "link": "https://chatgpt.com/library?file_id=libfile_3fbaf613005c8191a229c441fe616a30&account_id=personal",
           "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1000",
           "imageQuery": "LATAM LA76 Balmaceda → Santiago"
         },
@@ -1427,9 +1435,9 @@
           "mode": "transfer",
           "duration": "3 h 33 min en Google Maps · planificar 4 h 20 min",
           "operator": "Operador externo · transfer compartido",
-          "notes": "Transfer compartido de otra empresa; Viajero Austral deriva la solicitud. Confirmar llegada a BBA antes de las 13:00 para el vuelo previsto de las 15:25.",
-          "status": "Cotizado; operador, cupos y horario pendientes",
-          "departure": "Pendiente; objetivo 07:30",
+          "notes": "Opción compartida cotizada: salida 06:45 y llegada aproximada 11:30. Confirmar los seis cupos con el operador para el vuelo de las 14:00.",
+          "status": "Cotizado · por reservar",
+          "departure": "06:45 · horario cotizado",
           "originCoords": [
             -46.632,
             -72.673
@@ -1449,10 +1457,9 @@
           "mode": "flight",
           "duration": "2 h 20 min",
           "operator": "LATAM",
-          "notes": "Directo LA76 de 15:25 a 17:45 en el horario publicado para los viernes. Confirmar para seis.",
-          "status": "por confirmar",
-          "departure": "15:25 publicado",
-          "bookingUrl": "https://zbordirect.com/es/tools/schedule/BBA/SCL",
+          "notes": "Vuelo directo. Llegada a las 16:20, hora local.",
+          "status": "Confirmado",
+          "departure": "14:00",
           "originCoords": [
             -45.916,
             -71.69
@@ -1461,31 +1468,15 @@
             -33.393,
             -70.786
           ],
-          "price": "Precio exacto del 15 pendiente. Referencias de mercado BBA↔SCL enero ~COP $200.000–$330.000 por tramo/itinerario según buscador y tarifa."
+          "price": "Presupuesto de referencia: COP $200.000 por persona. Importe pagado pendiente de registrar.",
+          "attachment": {
+            "label": "Captura del vuelo de regreso (PNG)",
+            "url": "https://chatgpt.com/library?file_id=libfile_3fbaf613005c8191a229c441fe616a30&account_id=personal"
+          },
+          "reservationCode": "HTAXLK"
         }
       ],
       "toursToBook": [],
-      "flightPriceReferences": [
-        {
-          "title": "Balmaceda (BBA) → Santiago (SCL) · viernes 15 de enero",
-          "observedAt": "8 de noviembre de 2026",
-          "source": "Horario publicado · precio de planificación",
-          "link": "https://zbordirect.com/es/tools/schedule/BBA/SCL",
-          "note": "COP $200.000 pp es una estimación de presupuesto. El horario y la tarifa para seis deben confirmarse.",
-          "options": [
-            {
-              "airline": "LATAM LA76",
-              "departure": "15:25",
-              "arrival": "17:45",
-              "duration": "2 h 20 min",
-              "stops": "Directo",
-              "priceCop": 200000,
-              "recommended": true
-            }
-          ],
-          "monitoring": "Buscar el viernes 15 de enero, con margen para el regreso internacional a las 06:07 del sábado."
-        }
-      ],
       "dailyBudget": {
         "groupSize": 6,
         "exchangeRateClpToCop": 3.38,
@@ -1519,7 +1510,7 @@
           "perPersonCop": 523917
         },
         "notes": [
-          "BBA → SCL: COP $200.000 pp como provisión; verificar precio exacto para seis.",
+          "Regreso LATAM reservado. Se conserva COP $200.000 por persona como estimación hasta registrar el importe pagado.",
           "Transfer compartido: CLP $210.000 grupo. Se suma provisión de CLP $35.000 en Santiago."
         ],
         "sources": []
@@ -1729,7 +1720,7 @@
     "transportWarning": "Cada traslado muestra mapa, kilómetros y tiempo cuando hay datos disponibles. En trayectos por carretera, el recorrido se consulta con OSRM/OpenStreetMap al visualizar la tarjeta; si falla, se muestra línea orientativa y un enlace a Google Maps. Los vuelos, senderos y navegaciones no se representan como carreteras. El tramo Balmaceda–Río Tranquilo usa la captura compartida: 190 km y 3 h 33 min, con margen recomendado hasta 4 h 30 min.",
     "openItems": [
       "Vuelo internacional MDE↔SCL confirmado para 2; faltan los otros 4 si el grupo final sigue siendo de 6",
-      "Confirmar seis plazas y equipaje en SCL → PNT (10), DAP PUQ → BBA (12) y BBA → SCL (15).",
+      "Revisar equipaje y check-in de los vuelos internos ya reservados.",
       "Confirmar bus a Viña y hotel en Santiago el 9, dos noches en Natales y seis cupos para el panorámico del lunes 11.",
       "Reservar bus o van Natales → aeropuerto de Punta Arenas el martes 12.",
       "Confirmar seis cupos y horarios del transfer compartido BBA ↔ Río Tranquilo (12 y 15) y reservar Habitaciones JC.",
@@ -1809,16 +1800,15 @@
       ],
       "pending": [
         "Comprar/confirmar MDE↔SCL para los 4 pasajeros restantes, si siguen viajando los 6",
-        "Tarifa y seis cupos del vuelo Santiago → Puerto Natales del 10",
-        "Precio exacto DAP PUQ→BBA",
-        "Precio exacto BBA→SCL 15 enero",
+        "Registrar el importe pagado a LATAM por la ida.",
+        "Registrar el importe pagado a LATAM por el regreso.",
         "Hotel en Santiago el 9, bus a Viña y dos noches en Natales",
         "Horarios y cupos del transfer compartido BBA ↔ Río Tranquilo",
         "Entradas a Torres del Paine y, según el tour del 11, Cueva del Milodón",
         "Hotel Santiago noche del 15 antes del vuelo 06:07",
         "Rafting opcional: confirmar operador, traslados y tarifa de enero; no incluido en el total"
       ],
-      "summary": "Vuelo internacional confirmado para 2 pasajeros: COP $2.412.905 total, COP $1.206.453 por persona ida y vuelta. El presupuesto de 6 proyecta temporalmente el mismo precio por persona para los 4 restantes. DAP y el regreso desde Balmaceda usan provisiones históricas; el total no incluye entrada al parque ni extras de equipaje. El tramo cotizado de Aysén cuesta CLP $2.355.000 para seis, antes de rafting, vuelos y comidas adicionales; los servicios no están reservados. La visita a Viña y la noche del 9 en Santiago usan provisiones; no hay reservas nuevas.",
+      "summary": "Vuelo internacional confirmado para 2 pasajeros: COP $2.412.905 total, COP $1.206.453 por persona ida y vuelta. El presupuesto de 6 proyecta temporalmente el mismo precio por persona para los 4 restantes. DAP cobró USD 959,04 por seis pasajeros. Los totales en COP de los vuelos internos conservan las provisiones; el total no incluye entrada al parque ni extras de equipaje. El tramo cotizado de Aysén cuesta CLP $2.355.000 para seis, antes de rafting, vuelos y comidas adicionales; los servicios no están reservados. La visita a Viña y la noche del 9 en Santiago usan provisiones..",
       "dailyEstimatedTotals": {
         "totalCop": 29687172,
         "totalPerPersonCop": 4947862,
