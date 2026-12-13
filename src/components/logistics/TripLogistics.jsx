@@ -131,6 +131,11 @@ export function DayTransportCards({ legs }) {
                 {leg.departure && <p className="mt-1 text-sm text-slate-600">🕐 Salida: {leg.departure}</p>}
               </div>
             </div>
+            {leg.reservationCode && <p className="mt-3 text-sm text-slate-800">Código de reserva: <strong>{leg.reservationCode}</strong></p>}
+            {leg.orderNumber && <p className="text-sm text-slate-800">Número de orden: <strong>{leg.orderNumber}</strong></p>}
+            {leg.attachment && (
+              <a className={`${linkClass} mt-3`} href={leg.attachment.url} target="_blank" rel="noopener noreferrer">Abrir adjunto · {leg.attachment.label} ↗</a>
+            )}
             {leg.notes && <p className="mt-3 text-sm leading-relaxed text-slate-600">{leg.notes}</p>}
             {leg.price && <p className="mt-2 text-sm font-semibold text-slate-800">💰 {leg.price}</p>}
             <RoutePreview leg={leg} />
