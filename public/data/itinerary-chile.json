@@ -6,7 +6,7 @@
     "group_sizes": [
       6
     ],
-    "region": "Viña del Mar + Patagonia: Torres del Paine panorámico y Aysén",
+    "region": "Viña del Mar + Patagonia: Base Torres y Aysén",
     "return_local": "2027-01-16T06:07:00",
     "flight_status": "Internacional confirmado para 2 pasajeros. Reservas LATAM de ida y regreso registradas. Vuelo DAP emitido para 6 adultos.",
     "group_size_planned": 6,
@@ -91,7 +91,7 @@
     {
       "type": "Aysén",
       "title": "Miércoles 13 y jueves 14 · actividades desde Río Tranquilo",
-      "description": "Full Mármol y San Rafael están cotizados. Confirmar cupos, abonos y horarios. El rafting es opcional y va aparte.",
+      "description": "Kayak de Capillas de Mármol con anticipo pagado. Confirmar horario y saldo. Rafting opcional.",
       "link": "https://wa.me/56934341909?text=Hola%2C%20para%20seis%20personas%2C%20%C2%BFnos%20confirman%20el%20hospedaje%20y%20Full%20M%C3%A1rmol%2C%20los%20horarios%20del%20transfer%20compartido%20Balmaceda%E2%80%93R%C3%ADo%20Tranquilo%20(12%20y%2015%20de%20enero%20de%202027)%2C%20y%20si%20el%2014%20tiene%20seis%20cupos%20en%20la%20lancha%20Premium%20o%20en%20la%20R%C3%A1pida%3F%20%C2%BFCu%C3%A1les%20son%20los%20abonos%2C%20el%20check-in%20y%20las%20condiciones%20si%20no%20se%20confirma%20la%20salida%3F"
     },
     {
@@ -454,7 +454,7 @@
           "name": "Check-in, almuerzo y costanera de Puerto Natales",
           "start": "13:00",
           "durationMin": 180,
-          "notes": "Instalarse, pasear por la costanera y preparar el panorámico del lunes.",
+          "notes": "Instalarse, pasear por la costanera y preparar la caminata a Base Torres del lunes.",
           "link": "https://www.google.com/maps/search/Costanera+Puerto+Natales",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg/1280px-Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg",
           "imageQuery": "Check-in, almuerzo y costanera de Puerto Natales"
@@ -594,20 +594,19 @@
     {
       "day": 4,
       "date": "2027-01-11",
-      "city": "Torres del Paine — full day panorámico",
+      "city": "Torres del Paine · caminata a Base Torres",
       "country": "Chile",
       "cityCode": "PNT-TDP",
       "currencyLocal": "CLP",
       "stayArea": "Puerto Natales",
-      "heroImageQuery": "Torres del Paine — full day panorámico",
+      "heroImageQuery": "Torres del Paine · caminata a Base Torres",
       "heroImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg/1280px-Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg",
       "imageHints": [
-        "Torres del Paine — full day panorámico"
+        "Torres del Paine · caminata a Base Torres"
       ],
       "perks": [
-        "Día completo en el parque con regreso al mismo alojamiento en Puerto Natales.",
-        "Lago Pehoé, Salto Grande, Laguna Amarga y caminata al mirador Cuernos según accesos, clima y operador.",
-        "Ya no queda un día de respaldo por clima antes de salir a Aysén."
+        "Bus de ida y vuelta pagado para seis.",
+        "Llevar la entrada al parque y coordinar el traslado entre Laguna Amarga y el Centro de Bienvenida."
       ],
       "accommodation": {
         "name": "Mismo alojamiento en Puerto Natales",
@@ -617,13 +616,11 @@
       },
       "mainActivities": [
         {
-          "name": "Full Day Torres del Paine",
-          "start": "07:00",
-          "durationMin": 660,
-          "notes": "Salida temprana publicada, sujeta a seis cupos. Panorámico con regreso a Natales; paradas según accesos, clima y operador.",
-          "link": "https://www.nomades.com/puerto-natales/full-day-torres-del-paine-id273",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg/1280px-Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg",
-          "imageQuery": "Full Day Torres del Paine"
+          "name": "Caminata al Mirador Base Torres",
+          "start": null,
+          "durationMin": 480,
+          "notes": "Caminata por cuenta propia desde el Centro de Bienvenida. Duración estimada de ida y vuelta. Verificar apertura y coordinar el bus de conexión al regreso.",
+          "link": "https://www.pasesparques.cl/es/torres-del-paine-300/parque-nacional-torres-del-paine-3412"
         }
       ],
       "secondaryActivities": [],
@@ -641,9 +638,10 @@
         "totalReal": 0
       },
       "mapPoints": [
-        "Salto Grande Torres del Paine",
-        "Mirador Cuernos",
-        "Lago Pehoé"
+        "Terminal Rodoviario Puerto Natales",
+        "Portería Laguna Amarga",
+        "Centro de Bienvenida Reserva Las Torres",
+        "Mirador Base Torres"
       ],
       "notes": "Horarios locales orientativos, sujetos a reservas y condiciones meteorológicas.",
       "weather": {
@@ -669,15 +667,14 @@
       },
       "transportLegs": [
         {
-          "from": "Puerto Natales",
-          "to": "Torres del Paine / Laguna Amarga",
-          "mode": "transfer",
-          "duration": "~1 h 45 min–2 h 15 min",
-          "operator": "Tour compartido / van",
-          "notes": "Full day con recogida en alojamiento. La ruta exacta cambia por operador y paradas.",
-          "status": "por confirmar",
-          "departure": "07:00 preferido · por confirmar",
-          "bookingUrl": "https://www.nomades.com/puerto-natales/full-day-torres-del-paine-id273",
+          "from": "Terminal Rodoviario de Puerto Natales",
+          "to": "Laguna Amarga (Base Torres · Central)",
+          "mode": "bus",
+          "duration": "Llegada aprox. 09:00",
+          "operator": "Bus-Sur",
+          "notes": "Pasajes pagados para seis. Llevar la entrada del parque y el documento de identidad.",
+          "status": "confirmado",
+          "departure": "07:05 · presentarse a las 06:35",
           "originCoords": [
             -51.73,
             -72.506
@@ -686,17 +683,21 @@
             -51.068,
             -73.096
           ],
-          "price": "Referencia: CLP $55.000 pp en Nomades o CLP $65.000 pp en TorresdelPaine.com; para 6, CLP $330.000–$390.000, sin entradas."
+          "price": "CLP $35.000 por persona ida y vuelta · CLP $210.000 para seis.",
+          "attachment": {
+            "label": "Horarios y pago del bus (PDF para el grupo)",
+            "url": "https://javierguioc.github.io/travel/docs/bus-base-torres-11-enero.pdf"
+          }
         },
         {
-          "from": "Torres del Paine",
-          "to": "Puerto Natales",
-          "mode": "transfer",
-          "duration": "~2 h",
-          "operator": "Mismo tour",
-          "notes": "Regreso al alojamiento al final de la tarde.",
-          "status": "por confirmar",
-          "departure": "Regreso estimado 18:00 si el tour sale a las 07:00",
+          "from": "Laguna Amarga (Base Torres · Central)",
+          "to": "Terminal Rodoviario de Puerto Natales",
+          "mode": "bus",
+          "duration": "Llegada aprox. 21:40",
+          "operator": "Bus-Sur",
+          "notes": "Regreso incluido en los seis pasajes. El PDF original sirve para abordar.",
+          "status": "confirmado",
+          "departure": "20:05 · presentarse a las 19:35",
           "originCoords": [
             -51.068,
             -73.096
@@ -704,25 +705,14 @@
           "destinationCoords": [
             -51.73,
             -72.506
-          ]
+          ],
+          "attachment": {
+            "label": "Pasajes originales de Bus-Sur (acceso de Javier)",
+            "url": "https://chatgpt.com/library?file_id=libfile_120a992327d48191bba6d809a62cc40d&account_id=personal"
+          }
         }
       ],
-      "toursToBook": [
-        {
-          "name": "Full Day Torres del Paine",
-          "operator": "Nomades / alternativa TorresdelPaine.com",
-          "pricePerPerson": 55000,
-          "priceLabel": "COP $185.900 por persona",
-          "groupSize": 6,
-          "groupPriceLabel": "COP $1.115.400 para 6",
-          "details": "Panorámico compartido con guía y traslado ida y vuelta desde Natales. Cotizar seis plazas y confirmar paradas.",
-          "checkin": "Confirmar seis plazas. Si el operador incluye Cueva del Milodón en el recorrido, cotizar ambas entradas aparte: Torres del Paine y Cueva del Milodón.",
-          "url": "https://www.nomades.com/puerto-natales/full-day-torres-del-paine-id273",
-          "status": "por reservar",
-          "priceCopPerPerson": 185900,
-          "priceCopGroup": 1115400
-        }
-      ],
+      "toursToBook": [],
       "dailyBudget": {
         "groupSize": 6,
         "exchangeRateClpToCop": 3.38,
@@ -736,12 +726,12 @@
             "cop": 709800
           },
           "transport": {
-            "clp": 0,
-            "cop": 0
+            "clp": 210000,
+            "cop": 709800
           },
           "activities": {
-            "clp": 330000,
-            "cop": 1115400
+            "clp": 0,
+            "cop": 0
           },
           "flights": {
             "cop": 0
@@ -751,12 +741,12 @@
           }
         },
         "totals": {
-          "clp": 750000,
-          "cop": 2535000,
-          "perPersonCop": 422500
+          "clp": 630000,
+          "cop": 2129400,
+          "perPersonCop": 354900
         },
         "notes": [
-          "Se conserva CLP $55.000 por persona como provisión del panorámico; confirmar tarifa y seis cupos para el lunes 11. Entradas aparte.",
+          "Bus-Sur pagado para seis, ida y vuelta. Entrada y bus de conexión al sendero aparte.",
           "Hospedaje y comidas estimados para seis."
         ],
         "sources": []
@@ -981,7 +971,7 @@
         "Capillas de Mármol + rafting Río Baker"
       ],
       "perks": [
-        "Full Mármol cotizado por Viajero Austral a CLP $25.000 por persona.",
+        "Kayak de Capillas de Mármol con anticipo pagado.",
         "Rafting opcional: la agencia ya no ofrece su salida regular desde Río Tranquilo. No incluido en el presupuesto.",
         "Confirmar el check-in de San Rafael antes de programar otra actividad."
       ],
@@ -993,13 +983,11 @@
       },
       "mainActivities": [
         {
-          "name": "Navegación Full Mármol",
-          "start": "08:20",
-          "durationMin": 150,
-          "notes": "Salida de referencia 08:20, duración 2,5 h. Tarifa directa para seis sin depender de un combo de rafting.",
-          "link": "https://www.viajeroaustral.com/tours/navegacion-full-marmol",
-          "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1",
-          "imageQuery": "Navegación Full Mármol"
+          "name": "Kayak en las Capillas de Mármol",
+          "start": null,
+          "durationMin": 180,
+          "notes": "Salida desde Puerto Río Tranquilo. Anticipo pagado. Horario, monto abonado y saldo por registrar. Duración estimada.",
+          "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1"
         },
         {
           "name": "Check-in de San Rafael · hora pendiente",
@@ -1063,45 +1051,25 @@
       },
       "transportLegs": [
         {
-          "from": "Muelle Puerto Río Tranquilo",
-          "to": "Full Mármol y regreso",
+          "from": "Puerto Río Tranquilo",
+          "to": "Capillas de Mármol y regreso",
           "mode": "boat",
-          "duration": "2 h 30 min",
-          "operator": "Viajero Austral",
-          "notes": "Salida de referencia 08:20, duración 2,5 h. Tarifa directa para seis sin depender de un combo de rafting.",
-          "status": "por confirmar",
-          "departure": "08:20",
-          "bookingUrl": "https://www.viajeroaustral.com/tours/navegacion-full-marmol",
-          "price": "COP $84.500 pp · COP $507.000 para seis."
+          "operator": "Kayak",
+          "duration": "3 h estimadas",
+          "notes": "Salida desde Puerto Río Tranquilo. Anticipo pagado. Horario, monto abonado y saldo por registrar.",
+          "status": "Anticipo pagado"
         }
       ],
       "toursToBook": [
         {
-          "name": "Navegación Full Mármol",
-          "operator": "Viajero Austral",
-          "pricePerPerson": 25000,
-          "priceLabel": "COP $84.500 por persona",
+          "name": "Kayak en las Capillas de Mármol",
+          "status": "Anticipo pagado",
           "groupSize": 6,
-          "groupPriceLabel": "COP $507.000 para seis",
-          "details": "Tarifa directa de Viajero Austral para seis: CLP $25.000 pp. Full Mármol en bote, incluye Santuario y sector cercano a Puerto Sánchez.",
-          "checkin": "Confirmar el horario definitivo y el abono con el operador.",
-          "url": "https://www.viajeroaustral.com/tours/navegacion-full-marmol",
-          "whatsappUrl": "https://wa.me/56934341909?text=Hola%2C%20para%20seis%20personas%2C%20%C2%BFnos%20confirman%20el%20hospedaje%20y%20Full%20M%C3%A1rmol%2C%20los%20horarios%20del%20transfer%20compartido%20Balmaceda%E2%80%93R%C3%ADo%20Tranquilo%20(12%20y%2015%20de%20enero%20de%202027)%2C%20y%20si%20el%2014%20tiene%20seis%20cupos%20en%20la%20lancha%20Premium%20o%20en%20la%20R%C3%A1pida%3F%20%C2%BFCu%C3%A1les%20son%20los%20abonos%2C%20el%20check-in%20y%20las%20condiciones%20si%20no%20se%20confirma%20la%20salida%3F",
-          "status": "cotizado · no reservado",
-          "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1",
-          "alternatives": [
-            {
-              "name": "Kayak Capillas de Mármol",
-              "pricePerPerson": 55000,
-              "groupPrice": 330000,
-              "schedule": "08:00 o 12:00",
-              "duration": "3 h",
-              "priceCopPerPerson": 185900,
-              "groupPriceCop": 1115400
-            }
-          ],
-          "priceCopPerPerson": 84500,
-          "priceCopGroup": 507000
+          "priceLabel": "Referencia del plan: CLP $55.000 por persona",
+          "groupPriceLabel": "CLP $330.000 para seis (estimado)",
+          "details": "El presupuesto usa la tarifa de referencia previa del kayak. El importe final y el monto del anticipo están pendientes de registrar.",
+          "checkin": "Confirmar punto de encuentro y hora de salida.",
+          "imageUrl": "https://www.museoregionalaysen.gob.cl/sites/www.museoregionalaysen.gob.cl/files/styles/16x9_grande/public/2024-05/for44221_fot27393.jpg?h=f4e581a2&itok=ynMo1AD1"
         }
       ],
       "dailyBudget": {
@@ -1121,8 +1089,8 @@
             "cop": 0
           },
           "activities": {
-            "clp": 150000,
-            "cop": 507000
+            "clp": 330000,
+            "cop": 1115400
           },
           "flights": {
             "cop": 0
@@ -1132,12 +1100,12 @@
           }
         },
         "totals": {
-          "clp": 525000,
-          "cop": 1774500,
-          "perPersonCop": 295750
+          "clp": 705000,
+          "cop": 2382900,
+          "perPersonCop": 397150
         },
         "notes": [
-          "Full Mármol cotizado a CLP $25.000 pp. Rafting excluido; precio y traslado de enero pendientes.",
+          "Kayak con anticipo pagado. El total incluye una sola vez el precio estimado de la actividad. Rafting opcional aparte.",
           "Habitaciones JC: CLP $195.000 esta noche."
         ]
       },
@@ -1698,7 +1666,7 @@
       "whatsappUrl": "https://wa.me/56934341909?text=Hola%2C%20para%20seis%20personas%2C%20%C2%BFnos%20confirman%20el%20hospedaje%20y%20Full%20M%C3%A1rmol%2C%20los%20horarios%20del%20transfer%20compartido%20Balmaceda%E2%80%93R%C3%ADo%20Tranquilo%20(12%20y%2015%20de%20enero%20de%202027)%2C%20y%20si%20el%2014%20tiene%20seis%20cupos%20en%20la%20lancha%20Premium%20o%20en%20la%20R%C3%A1pida%3F%20%C2%BFCu%C3%A1les%20son%20los%20abonos%2C%20el%20check-in%20y%20las%20condiciones%20si%20no%20se%20confirma%20la%20salida%3F",
       "sanRafaelUrl": "https://viajeroaustral.vacationlabs.com/tour-laguna-san-rafael-lancha-rapida",
       "raftingUrl": "https://huenteco.com/excursiones/rafting-rio-baker/",
-      "notes": "Cotización del 4 de diciembre: Full Mármol, San Rafael en lancha rápida, tres noches en Habitaciones JC y dos tramos compartidos: CLP $2.355.000 para seis (aprox. COP $7.959.900). No son reservas. El traslado lo realiza otra empresa y el rafting no está incluido.",
+      "notes": "Cotización del 4 de diciembre para San Rafael, tres noches de alojamiento y traslados en Aysén. El rafting se cotiza por separado.",
       "marbleUrl": "https://www.viajeroaustral.com/tours/navegacion-full-marmol"
     },
     "airport": {
@@ -1714,17 +1682,17 @@
         "29–31"
       ],
       "explanation": "El domingo 10 de enero es el último día de operación comercial regular antes de la primera ventana de obras del 11 al 14. La restricción de la pista no impide visitar Torres del Paine por tierra.",
-      "plan": "Llegada a Puerto Natales el domingo 10. Panorámico el lunes 11. El martes 12 salimos por carretera hacia Punta Arenas para volar a Balmaceda.",
+      "plan": "Llegada a Puerto Natales el domingo 10. Base Torres el lunes 11. El martes 12 salimos por carretera hacia Punta Arenas para volar a Balmaceda.",
       "sourceUrl": "https://chile.travel/blog/aerodromo-de-natales-tendra-cierres-parciales-entre-enero-y-marzo-de-2027/"
     },
     "transportWarning": "Cada traslado muestra mapa, kilómetros y tiempo cuando hay datos disponibles. En trayectos por carretera, el recorrido se consulta con OSRM/OpenStreetMap al visualizar la tarjeta; si falla, se muestra línea orientativa y un enlace a Google Maps. Los vuelos, senderos y navegaciones no se representan como carreteras. El tramo Balmaceda–Río Tranquilo usa la captura compartida: 190 km y 3 h 33 min, con margen recomendado hasta 4 h 30 min.",
     "openItems": [
       "Vuelo internacional MDE↔SCL confirmado para 2; faltan los otros 4 si el grupo final sigue siendo de 6",
       "Revisar equipaje y check-in de los vuelos internos ya reservados.",
-      "Confirmar bus a Viña y hotel en Santiago el 9, dos noches en Natales y seis cupos para el panorámico del lunes 11.",
+      "Confirmar bus a Viña y hotel en Santiago el 9, dos noches en Natales, entrada al parque y conexión Laguna Amarga ↔ Centro de Bienvenida el 11.",
       "Reservar bus o van Natales → aeropuerto de Punta Arenas el martes 12.",
       "Confirmar seis cupos y horarios del transfer compartido BBA ↔ Río Tranquilo (12 y 15) y reservar Habitaciones JC.",
-      "Confirmar abono y horario de Full Mármol. Si se suma rafting, cotizar por separado y coordinar sin perder el check-in de San Rafael.",
+      "Kayak de las Capillas: confirmar horario, punto de encuentro y saldo. Coordinar el rafting opcional con el check-in de San Rafael.",
       "Confirmar salida y seis cupos de San Rafael (Rápida o Premium), abono y política de cancelación.",
       "Reservar hotel en Santiago el 15 y traslado a SCL en la madrugada del 16."
     ],
@@ -1740,20 +1708,20 @@
           "perPersonCop": 37180
         },
         {
-          "label": "Full Day Torres del Paine · 11 de enero",
-          "perPerson": 55000,
-          "group": 330000,
-          "status": "provisión; confirmar tarifa y cupos del lunes",
-          "groupCop": 1115400,
-          "perPersonCop": 185900
+          "label": "Bus-Sur · Base Torres ida y vuelta · 11 de enero",
+          "perPerson": 35000,
+          "group": 210000,
+          "status": "pagado para seis",
+          "groupCop": 709800,
+          "perPersonCop": 118300
         },
         {
-          "label": "Full Mármol · 13 de enero",
-          "group": 150000,
-          "perPerson": 25000,
-          "status": "cotización para seis · no reservado",
-          "groupCop": 507000,
-          "perPersonCop": 84500
+          "label": "Kayak en las Capillas de Mármol · 13 de enero",
+          "group": 330000,
+          "perPerson": 55000,
+          "status": "anticipo pagado · precio total estimado",
+          "groupCop": 1115400,
+          "perPersonCop": 185900
         },
         {
           "label": "San Rafael · lancha rápida",
@@ -1804,21 +1772,21 @@
         "Registrar el importe pagado a LATAM por el regreso.",
         "Hotel en Santiago el 9, bus a Viña y dos noches en Natales",
         "Horarios y cupos del transfer compartido BBA ↔ Río Tranquilo",
-        "Entradas a Torres del Paine y, según el tour del 11, Cueva del Milodón",
+        "Entradas a Torres del Paine y conexión Laguna Amarga ↔ Centro de Bienvenida",
         "Hotel Santiago noche del 15 antes del vuelo 06:07",
         "Rafting opcional: confirmar operador, traslados y tarifa de enero; no incluido en el total"
       ],
-      "summary": "Vuelo internacional confirmado para 2 pasajeros: COP $2.412.905 total, COP $1.206.453 por persona ida y vuelta. El presupuesto de 6 proyecta temporalmente el mismo precio por persona para los 4 restantes. DAP cobró USD 959,04 por seis pasajeros. Los totales en COP de los vuelos internos conservan las provisiones; el total no incluye entrada al parque ni extras de equipaje. El tramo cotizado de Aysén cuesta CLP $2.355.000 para seis, antes de rafting, vuelos y comidas adicionales; los servicios no están reservados. La visita a Viña y la noche del 9 en Santiago usan provisiones..",
+      "summary": "Vuelo internacional confirmado para 2 pasajeros: COP $2.412.905 total, COP $1.206.453 por persona ida y vuelta. El presupuesto de 6 proyecta temporalmente el mismo precio por persona para los 4 restantes. DAP cobró USD 959,04 por seis pasajeros. Los totales en COP de los vuelos internos conservan las provisiones; el total no incluye entrada al parque ni extras de equipaje. El kayak tiene anticipo pagado. Su precio en el presupuesto sigue siendo una estimación. La visita a Viña y la noche del 9 en Santiago usan provisiones.",
       "dailyEstimatedTotals": {
-        "totalCop": 29687172,
-        "totalPerPersonCop": 4947862,
+        "totalCop": 29889972,
+        "totalPerPersonCop": 4981662,
         "includes": [
           "tours y actividades",
           "comidas",
           "vuelos y traslados",
           "hospedaje"
         ],
-        "note": "Estimado para seis. Internacional confirmado solo para dos. No incluye rafting, entradas del panorámico, equipaje extra ni habitación disponible desde la madrugada del 9."
+        "note": "Estimado para seis. Internacional confirmado solo para dos. No incluye rafting, entrada al parque ni conexión al sendero, equipaje extra ni habitación disponible desde la madrugada del 9."
       },
       "fxClpToCop": 3.38
     }
