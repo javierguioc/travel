@@ -100,17 +100,7 @@
           "link": "",
           "notes": "Air Europa UX198: sale MDE 20:35 → llega Madrid Barajas T1 13:05 (23 May) · 9h30. Escala ~2h. Conexión UX7703 MAD→BCN: sale 15:10 → llega Barcelona T1 16:35 · 1h25.",
           "imageQuery": "Night flight airplane",
-          "imageUrl": "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?w=800",
-          "ticketUrls": [
-            {
-              "label": "Javier",
-              "url": "https://drive.google.com/file/d/18oKtuc14dJMRW0DMfh-61E9pQ-Au5Rx5/view?usp=drivesdk"
-            },
-            {
-              "label": "Diana",
-              "url": "https://drive.google.com/file/d/1MYHeV93RHiKUKmkN1HI-QPCb05G09iqI/view?usp=drivesdk"
-            }
-          ]
+          "imageUrl": "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?w=800"
         }
       ],
       "secondaryActivities": [],
@@ -123,17 +113,7 @@
         "durationMin": 570,
         "code": "UX198 + UX7703 (Air Europa)",
         "notes": "MDE→MAD UX198 (9h30) + escala ~2h en Madrid T1→T2 + MAD→BCN UX7703 (1h25). Llega BCN T1 16:35.",
-        "bookingLink": "",
-        "ticketUrls": [
-          {
-            "label": "Javier",
-            "url": "https://drive.google.com/file/d/18oKtuc14dJMRW0DMfh-61E9pQ-Au5Rx5/view?usp=drivesdk"
-          },
-          {
-            "label": "Diana",
-            "url": "https://drive.google.com/file/d/1MYHeV93RHiKUKmkN1HI-QPCb05G09iqI/view?usp=drivesdk"
-          }
-        ]
+        "bookingLink": ""
       },
       "costs": {
         "lodgingBase": 0,
@@ -197,11 +177,11 @@
           "imageUrl": "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800"
         },
         {
-          "name": "Llegada a dormir donde la tía de Diana",
+          "name": "Llegada al alojamiento en Barcelona",
           "start": "15:30",
           "durationMin": 60,
           "link": "",
-          "notes": "Llegada a casa de la tía de Diana para descanso y primera noche en Barcelona",
+          "notes": "Descanso y primera noche en Barcelona.",
           "imageQuery": "",
           "imageUrl": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800"
         }
@@ -468,14 +448,8 @@
         "arrive": "08:10",
         "durationMin": 120,
         "code": "TO4801 (Transavia)",
-        "notes": "⚠️ PENDIENTE DE CONFIRMACIÓN por parte de la aerolínea. Transavia TO4801. Ref Booking.com: 40-918711924.",
-        "bookingLink": "",
-        "ticketUrls": [
-          {
-            "label": "Booking (pendiente)",
-            "url": "https://drive.google.com/file/d/1X5fLdGuUddrTjYEgpI2z588rO_UZ2eXn/view?usp=drivesdk"
-          }
-        ]
+        "notes": "Vuelo Transavia TO4801.",
+        "bookingLink": ""
       },
       "transportOptions": {
         "recommended": "train",
@@ -878,20 +852,14 @@
           "durationMin": 60,
           "link": "https://www.ratp.fr",
           "notes": "RER A Gare du Nord → Marne-la-Vallée Chessy ~40min. Salir antes de las 08:50 para llegar a apertura 09:30.",
-          "imageQuery": "RER A Disneyland París",
-          "ticketUrls": [
-            {
-              "label": "Entradas (3 personas)",
-              "url": "https://drive.google.com/file/d/1zZKyE3JXJY-KwcDYKBNXK15XW1-L9gmT/view?usp=drivesdk"
-            }
-          ]
+          "imageQuery": "RER A Disneyland París"
         },
         {
           "name": "Disneyland Park + Walt Disney Studios (2 Parques)",
           "start": "09:30",
           "durationMin": 690,
           "link": "https://www.disneylandparis.com",
-          "notes": "Apertura 09:30 · Cierre 21:00 · 2 Parks Ticket · 3 adultos. Booking ID: 30851354 (Headout). CONFIRMADO.",
+          "notes": "Horario previsto de 09:30 a 21:00. Entrada para los dos parques.",
           "imageQuery": "Disneyland Park París",
           "imageUrl": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/0a/75/4e/62.jpg"
         },
@@ -921,15 +889,8 @@
         "arrive": "09:55",
         "durationMin": 218,
         "code": "Eurostar 9303",
-        "coach": "6",
-        "seats": "23, 27, 28",
-        "passengers": [
-          "Hernan Javier Guio Carrillo",
-          "Diana Marcela Chinchilla Caro",
-          "Maria Alejandra Guio Carrillo"
-        ],
         "cost": "€165.00 total (3 adultos)",
-        "notes": "CONFIRMADO - Comprado 4 abril 2026. Tarjeta terminada 3454.",
+        "notes": "Tren Eurostar entre París y Ámsterdam.",
         "bookingLink": "https://www.eurostar.com"
       },
       "costs": {
@@ -990,23 +951,9 @@
           "start": "06:17",
           "durationMin": 218,
           "link": "https://www.eurostar.com",
-          "notes": "Sale Paris Gare du Nord 06:17 · Llega Amsterdam Centraal 09:55 · Vagón 6 · Asientos Javier 23, Diana 27, Aleja 28 · CONFIRMADO (PNR C6VTTF).",
+          "notes": "Sale Paris Gare du Nord 06:17 · Llega Amsterdam Centraal 09:55.",
           "imageQuery": "Eurostar train Paris Amsterdam",
-          "imageUrl": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800",
-          "ticketUrls": [
-            {
-              "label": "Javier",
-              "url": "https://drive.google.com/file/d/1kiNY63D_Z1QV-V2pE2N3jq1ZyuVivfWP/view?usp=drivesdk"
-            },
-            {
-              "label": "Diana",
-              "url": "https://drive.google.com/file/d/1ukFDJn4vmPp6pN0vS3AHn3mu7M9tnl-3/view?usp=drivesdk"
-            },
-            {
-              "label": "Aleja",
-              "url": "https://drive.google.com/file/d/1Ug8XFmom5Q66EUJIWA7Z6-hS1GYcpiw_/view?usp=drivesdk"
-            }
-          ]
+          "imageUrl": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800"
         },
         {
           "name": "Check-in y descanso",
@@ -1061,21 +1008,7 @@
         "arrive": "",
         "durationMin": 0,
         "code": "",
-        "bookingLink": "",
-        "ticketUrls": [
-          {
-            "label": "Javier",
-            "url": "https://drive.google.com/file/d/1kiNY63D_Z1QV-V2pE2N3jq1ZyuVivfWP/view?usp=drivesdk"
-          },
-          {
-            "label": "Diana",
-            "url": "https://drive.google.com/file/d/1ukFDJn4vmPp6pN0vS3AHn3mu7M9tnl-3/view?usp=drivesdk"
-          },
-          {
-            "label": "Aleja",
-            "url": "https://drive.google.com/file/d/1Ug8XFmom5Q66EUJIWA7Z6-hS1GYcpiw_/view?usp=drivesdk"
-          }
-        ]
+        "bookingLink": ""
       },
       "costs": {
         "lodgingBase": 40,
@@ -1247,15 +1180,9 @@
           "start": "08:00",
           "durationMin": 235,
           "link": "https://global.flixbus.com",
-          "notes": "Sale Ámsterdam Sloterdijk 08:00 · Llega Brujas (Brugge Station) 11:55. Booking 3351390769 · Hernan 10B, Diana 14B, Aleja 14C. CONFIRMADO.",
+          "notes": "Sale Ámsterdam Sloterdijk 08:00 · Llega Brujas (Brugge Station) 11:55.",
           "imageQuery": "FlixBus Amsterdam bus station",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Amsterdam_Centraal_2019.jpg/960px-Amsterdam_Centraal_2019.jpg",
-          "ticketUrls": [
-            {
-              "label": "Hernan · Diana · Aleja",
-              "url": "https://drive.google.com/file/d/1sHnQzts83fopj_zvQuhkdmrf7QvZwg4S/view?usp=drivesdk"
-            }
-          ]
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Amsterdam_Centraal_2019.jpg/960px-Amsterdam_Centraal_2019.jpg"
         },
         {
           "name": "Markt de los Sábados (Zaterdag Markt)",
@@ -1298,15 +1225,9 @@
           "start": "20:25",
           "durationMin": 110,
           "link": "https://global.flixbus.com",
-          "notes": "Sale Brujas 20:25 · Llega Bruselas Midi 22:15. Booking 3351401449 · Diana 10C, Hernán 11C, Aleja 9C. CONFIRMADO. Estar en estación Brujas a las 20:10.",
+          "notes": "Sale Brujas 20:25 · Llega Bruselas Midi 22:15. Estar en la estación de Brujas a las 20:10.",
           "imageQuery": "FlixBus Bruges Brussels bus station",
-          "imageUrl": "",
-          "ticketUrls": [
-            {
-              "label": "Diana · Hernán · Aleja",
-              "url": "https://drive.google.com/file/d/1oD1y1VHfJoauayfECQ_SgKGezOyBlLqr/view?usp=drivesdk"
-            }
-          ]
+          "imageUrl": ""
         }
       ],
       "secondaryActivities": [],
@@ -1318,14 +1239,8 @@
         "arrive": "05:25 (02 Jun)",
         "durationMin": 525,
         "code": "BlaBlaCar Bus 4740",
-        "notes": "BlaBlaCar Bus 4740 (dir. Milan). Sale Bruselas Midi 20:40 el 1 Jun · llega Zürich 05:25 el 2 Jun · 8h45. Asientos: Diana 5A, Javier 5B, Aleja 5D. Booking 9C9N5B.",
-        "bookingLink": "",
-        "ticketUrls": [
-          {
-            "label": "Diana · Javier · Aleja",
-            "url": "https://drive.google.com/file/d/1YDElqbY90NM4ik6wF5mY_w35YR5ZJa1R/view?usp=drivesdk"
-          }
-        ]
+        "notes": "BlaBlaCar Bus 4740 (dir. Milan). Sale Bruselas Midi 20:40 el 1 Jun · llega Zürich 05:25 el 2 Jun · 8h45.",
+        "bookingLink": ""
       },
       "transportOptions": {
         "recommended": "flight",
@@ -1451,15 +1366,9 @@
           "start": "20:40",
           "durationMin": 525,
           "link": "https://www.blablacar.com",
-          "notes": "Sale Brussels Midi (87 Rue de France/Frankrijkstraat — strip de parking). Dirección Milan-Lampugnano. Llega Zürich Ausstellungsstrasse 15 a las 05:25 (02 Jun) · 8h45. Diana 5A · Javier 5B · Aleja 5D. Booking 9C9N5B.",
+          "notes": "Sale Brussels Midi (87 Rue de France/Frankrijkstraat — strip de parking). Dirección Milan-Lampugnano. Llega Zürich Ausstellungsstrasse 15 a las 05:25 (02 Jun) · 8h45.",
           "imageQuery": "BlaBlaCar bus overnight Europe",
-          "imageUrl": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800",
-          "ticketUrls": [
-            {
-              "label": "Diana · Javier · Aleja",
-              "url": "https://drive.google.com/file/d/1YDElqbY90NM4ik6wF5mY_w35YR5ZJa1R/view?usp=drivesdk"
-            }
-          ]
+          "imageUrl": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800"
         }
       ],
       "secondaryActivities": [],
@@ -1543,14 +1452,8 @@
           "start": "08:07",
           "durationMin": 120,
           "link": "https://www.sbb.ch",
-          "notes": "Salida Zürich HB 08:07 · Llegada Neuhausen Rheinfall 10:07. CHF 24.40/persona · 3 pax (Aleja, Diana, Javier). CONFIRMADO.",
-          "imageQuery": "Zurich HB train station SBB Switzerland",
-          "ticketUrls": [
-            {
-              "label": "Tickets SBB (Aleja · Diana · Javier)",
-              "url": "https://drive.google.com/file/d/1LP5OqUDDfops7OXYAKevtE_GmUUmRsNu/view?usp=drivesdk"
-            }
-          ]
+          "notes": "Salida Zürich HB 08:07 · Llegada Neuhausen Rheinfall 10:07. CHF 24.40/persona.",
+          "imageQuery": "Zurich HB train station SBB Switzerland"
         },
         {
           "name": "Cataratas del Rin (Rhine Falls)",
@@ -1575,13 +1478,7 @@
           "durationMin": 120,
           "link": "https://www.sbb.ch",
           "notes": "Salida Neuhausen Rheinfall 14:01 · Llegada Zürich HB 16:01. CHF 24.40/persona. CONFIRMADO.",
-          "imageQuery": "Neuhausen Rheinfall train station Switzerland",
-          "ticketUrls": [
-            {
-              "label": "Tickets SBB (Aleja · Diana · Javier)",
-              "url": "https://drive.google.com/file/d/1LP5OqUDDfops7OXYAKevtE_GmUUmRsNu/view?usp=drivesdk"
-            }
-          ]
+          "imageQuery": "Neuhausen Rheinfall train station Switzerland"
         },
         {
           "name": "Tarde libre en Zürich",
@@ -1603,13 +1500,7 @@
         "durationMin": 127,
         "code": "IR2110 + IR3080",
         "notes": "Zürich HB dep 08:35 → Luzern arr 09:25 → Luzern dep 09:36 → Engelberg arr 10:42. CHF 22.80/persona · 3 pax. CONFIRMADO Supersaver.",
-        "bookingLink": "https://www.sbb.ch",
-        "ticketUrls": [
-          {
-            "label": "Tickets SBB (Diana · Aleja · Javier)",
-            "url": "https://drive.google.com/file/d/1pLzPzU7lDffhxfmLScEPO7mdKH2GT5T6/view?usp=drivesdk"
-          }
-        ]
+        "bookingLink": "https://www.sbb.ch"
       },
       "costs": {
         "lodgingBase": 40,
@@ -1665,15 +1556,9 @@
           "start": "08:35",
           "durationMin": 127,
           "link": "https://www.sbb.ch",
-          "notes": "IR2110: Zürich HB 08:35 → Luzern 09:25. IR3080: Luzern 09:36 → Engelberg 10:42. CHF 22.80/persona · 3 pax (Diana, Aleja, Javier). Supersaver — no reembolsable. CONFIRMADO.",
+          "notes": "IR2110: Zürich HB 08:35 → Luzern 09:25. IR3080: Luzern 09:36 → Engelberg 10:42. CHF 22.80/persona. Supersaver — no reembolsable.",
           "imageQuery": "Zurich Engelberg train SBB Lucerne Switzerland",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Zurich_main_station_2010.jpg/1200px-Zurich_main_station_2010.jpg",
-          "ticketUrls": [
-            {
-              "label": "Tickets SBB (Diana · Aleja · Javier)",
-              "url": "https://drive.google.com/file/d/1pLzPzU7lDffhxfmLScEPO7mdKH2GT5T6/view?usp=drivesdk"
-            }
-          ]
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Zurich_main_station_2010.jpg/1200px-Zurich_main_station_2010.jpg"
         },
         {
           "name": "Mount Titlis (3238m)",
@@ -2517,19 +2402,9 @@
         "depart": "17:05",
         "arrive": "22:45",
         "durationMin": 340,
-        "code": "FR4049 + IB1016 (Kiwi #787432294)",
-        "bookingLink": "https://www.ryanair.com/es/es/trip/manage/dcc93dbb-676f-443c-a0db-f8183e58ed6c",
-        "notes": "FR4049 Ryanair BRI→ALC 17:05-19:45 | Escala 1h45m Alicante (auto-transfer Kiwi) | IB1016 ALC→MAD 21:30-22:45 | PNR: N62UQN",
-        "ticketUrls": [
-          {
-            "label": "Ver ticket Ryanair FR4049",
-            "url": "https://www.ryanair.com/es/es/trip/manage/dcc93dbb-676f-443c-a0db-f8183e58ed6c"
-          },
-          {
-            "label": "E-ticket Kiwi #787432294",
-            "url": "https://drive.google.com/file/d/1MA3KdbJ6F_2nPx6VB-70eX-pNADDGCrc/view?usp=drivesdk"
-          }
-        ]
+        "code": "FR4049 + IB1016",
+        "bookingLink": "https://www.ryanair.com/",
+        "notes": "FR4049 Ryanair BRI→ALC 17:05-19:45 | Escala 1h45m Alicante (auto-transfer Kiwi) | IB1016 ALC→MAD 21:30-22:45"
       },
       "costs": {
         "lodgingBase": 30,
@@ -2585,19 +2460,9 @@
           "name": "Vuelo Bari → Madrid vía Alicante",
           "start": "17:05",
           "durationMin": 340,
-          "link": "https://www.ryanair.com/es/es/trip/manage/dcc93dbb-676f-443c-a0db-f8183e58ed6c",
-          "notes": "FR4049 Ryanair BRI→ALC 17:05-19:45 | Escala 1h45m en Alicante (auto-transfer Kiwi, Connection Protection incluido) | IB1016 Air Nostrum ALC→MAD 21:30-22:45 | Booking Kiwi #787432294 · PNR N62UQN",
-          "imageQuery": "Ryanair flight Bari Madrid",
-          "ticketUrls": [
-            {
-              "label": "Ver ticket Ryanair FR4049",
-              "url": "https://www.ryanair.com/es/es/trip/manage/dcc93dbb-676f-443c-a0db-f8183e58ed6c"
-            },
-            {
-              "label": "E-ticket Kiwi #787432294",
-              "url": "https://drive.google.com/file/d/1MA3KdbJ6F_2nPx6VB-70eX-pNADDGCrc/view?usp=drivesdk"
-            }
-          ]
+          "link": "https://www.ryanair.com/",
+          "notes": "FR4049 Ryanair BRI→ALC 17:05-19:45 | Escala 1h45m en Alicante (auto-transfer Kiwi, Connection Protection incluido) | IB1016 Air Nostrum ALC→MAD 21:30-22:45",
+          "imageQuery": "Ryanair flight Bari Madrid"
         },
         {
           "name": "Check-in Madrid",
@@ -2933,18 +2798,8 @@
           "start": "15:15",
           "durationMin": 600,
           "link": "",
-          "notes": "Air Europa UX193. Sale Madrid Barajas T1 15:15 → llega Bogotá El Dorado T1 18:15 · 10h. Ref UX/7PYA8Y.",
-          "imageQuery": "airplane flight Madrid",
-          "ticketUrls": [
-            {
-              "label": "Javier",
-              "url": "https://drive.google.com/file/d/1ngzmpJr_AiUs_rQUshkgAmG_wqb00-AW/view?usp=drivesdk"
-            },
-            {
-              "label": "Diana",
-              "url": "https://drive.google.com/file/d/1SNvBu8Id40XbqB2p_y6NLS2PWzscZz4N/view?usp=drivesdk"
-            }
-          ]
+          "notes": "Air Europa UX193. Sale Madrid Barajas T1 15:15 → llega Bogotá El Dorado T1 18:15 · 10h.",
+          "imageQuery": "airplane flight Madrid"
         },
         {
           "name": "Llegada a Bogotá",
@@ -2959,18 +2814,8 @@
           "start": "21:25",
           "durationMin": 60,
           "link": "",
-          "notes": "Avianca AV9242. Sale Bogotá El Dorado T1 21:25 → llega Medellín José María Córdova 22:25 · 1h. Ref CBM9R3.",
-          "imageQuery": "Bogota Medellin flight",
-          "ticketUrls": [
-            {
-              "label": "Javier",
-              "url": "https://drive.google.com/file/d/1X2P8YTh5jAHtiFyHcTXYDZf1ofJD3ebt/view?usp=drivesdk"
-            },
-            {
-              "label": "Diana",
-              "url": "https://drive.google.com/file/d/1-jevntx-oe2sFNjKbj4qXyxm3xxMzrHn/view?usp=drivesdk"
-            }
-          ]
+          "notes": "Avianca AV9242. Sale Bogotá El Dorado T1 21:25 → llega Medellín José María Córdova 22:25 · 1h.",
+          "imageQuery": "Bogota Medellin flight"
         },
         {
           "name": "Llegada a Medellín",
@@ -2991,25 +2836,7 @@
         "durationMin": 670,
         "code": "UX193 (MAD→BOG) + AV9242 (BOG→MDE)",
         "notes": "MAD→BOG UX193 15:15-18:15 (10h) + BOG→MDE AV9242 21:25-22:25 (1h). Escala BOG.",
-        "bookingLink": "",
-        "ticketUrls": [
-          {
-            "label": "Javier MAD→BOG",
-            "url": "https://drive.google.com/file/d/1ngzmpJr_AiUs_rQUshkgAmG_wqb00-AW/view?usp=drivesdk"
-          },
-          {
-            "label": "Diana MAD→BOG",
-            "url": "https://drive.google.com/file/d/1SNvBu8Id40XbqB2p_y6NLS2PWzscZz4N/view?usp=drivesdk"
-          },
-          {
-            "label": "Javier BOG→MDE",
-            "url": "https://drive.google.com/file/d/1X2P8YTh5jAHtiFyHcTXYDZf1ofJD3ebt/view?usp=drivesdk"
-          },
-          {
-            "label": "Diana BOG→MDE",
-            "url": "https://drive.google.com/file/d/1-jevntx-oe2sFNjKbj4qXyxm3xxMzrHn/view?usp=drivesdk"
-          }
-        ]
+        "bookingLink": ""
       },
       "costs": {
         "lodgingBase": 0,

@@ -16,7 +16,6 @@ export function Header() {
   const currentTrip = useItineraryStore((s) => s.currentTrip);
   const displayCurrency = useItineraryStore((s) => s.displayCurrency);
   const setDisplayCurrency = useItineraryStore((s) => s.setDisplayCurrency);
-  const setTrip = useItineraryStore((s) => s.setTrip);
 
   const trip = TRIPS[currentTrip] || TRIPS[DEFAULT_TRIP];
 
@@ -63,9 +62,10 @@ export function Header() {
             {Object.values(TRIPS).map((t) => {
               const active = t.id === currentTrip;
               return (
-                <button
+                <a
                   key={t.id}
-                  onClick={() => setTrip(t.id)}
+                  href={`${import.meta.env.BASE_URL}${t.id}/`}
+                  aria-current={active ? 'page' : undefined}
                   className={`inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-semibold transition-all duration-200 ${
                     active
                       ? 'bg-white text-gray-800 shadow'
@@ -74,7 +74,7 @@ export function Header() {
                 >
                   <span>{t.emoji}</span>
                   <span>{t.label}</span>
-                </button>
+                </a>
               );
             })}
           </div>
@@ -119,13 +119,13 @@ export function Header() {
       </div>
 
       {/* Secret entry — subtle dot in corner, click 4x to unlock */}
-      <button
+      {currentTrip === 'chile' && <button
         onClick={handleSecretClick}
         aria-hidden="true"
         className={`absolute bottom-3 right-4 w-3 h-3 rounded-full transition-all duration-300 ${
           glowing ? 'bg-white/60 shadow-[0_0_8px_3px_rgba(255,255,255,0.4)]' : 'bg-white/10 hover:bg-white/20'
         }`}
-      />
+      />}
     </header>
   );
 }

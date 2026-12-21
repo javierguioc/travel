@@ -33,16 +33,17 @@ function App() {
     const restoreFromUrl = () => {
       const params = new URLSearchParams(window.location.search);
       const view = params.get('view');
-      const day = Number(params.get('day'));
+      const rawDay = params.get('day');
+      const day = rawDay !== null && /^\d+$/.test(rawDay) ? Number(rawDay) : NaN;
       const store = useItineraryStore.getState();
 
-      if (view === 'day' && Number.isInteger(day) && day > 0) {
+      if (view === 'day' && Number.isInteger(day) && day >= (store.currentTrip === 'europa' ? 0 : 1)) {
         if (store.currentView !== 'day' || store.currentDay !== day) {
           store.setCurrentDay(day);
         }
       } else {
         // La vista privada solo puede restaurarse si se desbloqueó en esta sesión.
-        const nextView = view === 'all' || (view === 'javier' && store.javierUnlocked)
+        const nextView = view === 'all' || (view === 'javier' && store.currentTrip === 'chile' && store.javierUnlocked)
           ? view
           : 'summary';
         if (store.currentView !== nextView) store.setCurrentView(nextView);

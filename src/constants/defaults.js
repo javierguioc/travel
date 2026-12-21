@@ -7,8 +7,6 @@ export const DEFAULT_USE_REALISTIC_COSTS = true;
 
 // Viajes disponibles. Cada uno apunta a su propio JSON en /public/data.
 // Chile enero 2027: Viña del Mar, Torres del Paine y Aysén.
-// (El JSON de Europa se conserva en /public/data/itinerary-data.json, solo
-//  se quitó del selector.)
 export const TRIPS = {
   chile: {
     id: 'chile',
@@ -20,6 +18,17 @@ export const TRIPS = {
     daysLabel: '9 días',
     gradient: 'from-amber-600 via-rose-600 to-teal-700',
     dataPath: `${import.meta.env.BASE_URL}data/itinerary-chile.json`,
+  },
+  europa: {
+    id: 'europa',
+    label: 'Europa',
+    emoji: '🇪🇺',
+    title: 'Europa 2026 — De Barcelona a Madrid',
+    route: 'Barcelona y Costa Brava → París → Ámsterdam → Brujas y Bruselas → Suiza → Italia → Madrid',
+    dateLabel: '22 mayo – 14 junio 2026',
+    daysLabel: '24 días',
+    gradient: 'from-blue-600 via-indigo-600 to-purple-700',
+    dataPath: `${import.meta.env.BASE_URL}data/itinerary-data.json`,
   },
 };
 

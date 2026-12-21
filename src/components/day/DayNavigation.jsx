@@ -14,7 +14,8 @@ export function DayNavigation() {
   const prevDay = itineraryData.days?.find((d) => d.day === currentDay - 1);
   const nextDay = itineraryData.days?.find((d) => d.day === currentDay + 1);
 
-  const progress = (currentDay / totalDays) * 100;
+  const position = itineraryData.days.findIndex((day) => day.day === currentDay) + 1;
+  const progress = totalDays ? (position / totalDays) * 100 : 0;
 
   return (
     <div className="bg-white rounded-2xl p-4 shadow-card border border-light-border mb-6">
@@ -36,9 +37,9 @@ export function DayNavigation() {
       <div className="flex items-center justify-between gap-4">
         <button
           onClick={() => setCurrentDay(currentDay - 1)}
-          disabled={currentDay <= 1}
+          disabled={!prevDay}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm transition-all duration-200 ${
-            currentDay <= 1
+            !prevDay
               ? 'bg-light-bgTertiary text-light-textMuted cursor-not-allowed'
               : 'bg-gradient-to-r from-slate-100 to-gray-100 text-light-text hover:shadow-md hover:scale-105'
           }`}
@@ -55,7 +56,7 @@ export function DayNavigation() {
             <div className="text-left">
               <p className="text-light-textMuted text-xs font-medium uppercase tracking-wide">Día actual</p>
               <p className="text-light-text font-bold">
-                {currentDay} de {totalDays}
+                {position} de {totalDays}
               </p>
             </div>
           </div>
@@ -70,9 +71,9 @@ export function DayNavigation() {
 
         <button
           onClick={() => setCurrentDay(currentDay + 1)}
-          disabled={currentDay >= totalDays}
+          disabled={!nextDay}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm transition-all duration-200 ${
-            currentDay >= totalDays
+            !nextDay
               ? 'bg-light-bgTertiary text-light-textMuted cursor-not-allowed'
               : 'bg-gradient-to-r from-blue-500 to-indigo-600 text-white hover:shadow-md hover:scale-105'
           }`}

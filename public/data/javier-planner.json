@@ -1,12 +1,10 @@
 {
   "meta": {
-    "traveler": "Javier",
     "totalDays": 24,
     "totalInstagramPosts": 8,
     "itineraryRef": "/data/itinerary-data.json",
     "description": "Travel Visual Planner — outfits, Instagram groups, photo ideas, captions & music per group"
   },
-
   "inventory": {
     "airplaneOutfit": [
       "Camiseta morada",
@@ -57,31 +55,30 @@
       "Tenis azules"
     ],
     "colors": {
-      "Camiseta morada":             "92, 74, 170",
-      "Chaqueta azul":               "35, 48, 78",
-      "Pantalón navy":               "52, 67, 94",
-      "Tenis negros":                "20, 20, 20",
-      "Pantalón beige":              "196, 180, 150",
-      "Pantaloneta negra":           "25, 25, 25",
-      "Pantaloneta crema":           "210, 195, 165",
-      "Pantaloneta verde":           "106, 124, 82",
-      "Camiseta gris oscuro ⭐":     "68, 68, 72",
-      "Camiseta verde claro ⭐":     "167, 184, 145",
-      "Camiseta verde oscuro ⭐":    "37, 68, 58",
-      "Camiseta negra ⭐":           "18, 18, 18",
-      "Camisa lino beige ⭐":        "222, 214, 194",
-      "Camiseta blanca":             "240, 240, 235",
-      "Camiseta gris clara":         "170, 170, 170",
-      "Amarilla Mickey":             "228, 210, 122",
-      "Camiseta roja Flash":         "142, 42, 52",
+      "Camiseta morada": "92, 74, 170",
+      "Chaqueta azul": "35, 48, 78",
+      "Pantalón navy": "52, 67, 94",
+      "Tenis negros": "20, 20, 20",
+      "Pantalón beige": "196, 180, 150",
+      "Pantaloneta negra": "25, 25, 25",
+      "Pantaloneta crema": "210, 195, 165",
+      "Pantaloneta verde": "106, 124, 82",
+      "Camiseta gris oscuro ⭐": "68, 68, 72",
+      "Camiseta verde claro ⭐": "167, 184, 145",
+      "Camiseta verde oscuro ⭐": "37, 68, 58",
+      "Camiseta negra ⭐": "18, 18, 18",
+      "Camisa lino beige ⭐": "222, 214, 194",
+      "Camiseta blanca": "240, 240, 235",
+      "Camiseta gris clara": "170, 170, 170",
+      "Amarilla Mickey": "228, 210, 122",
+      "Camiseta roja Flash": "142, 42, 52",
       "Primera capa superior térmica": "20, 20, 20",
       "Primera capa inferior térmica": "20, 20, 20",
-      "Gorro frío":                  "40, 40, 40",
-      "Tenis grises":                "120, 120, 120",
-      "Tenis azules":                "40, 70, 120"
+      "Gorro frío": "40, 40, 40",
+      "Tenis grises": "120, 120, 120",
+      "Tenis azules": "40, 70, 120"
     }
   },
-
   "flights": [
     {
       "day": 0,
@@ -93,8 +90,7 @@
       "departureTime": "20:35",
       "checkInOpens": "2026-05-20",
       "checkInOpensTime": "20:35",
-      "checkInNote": "Abre 48h antes. Cierra 45 min antes del vuelo.",
-      "ticketUrl": "https://drive.google.com/file/d/18oKtuc14dJMRW0DMfh-61E9pQ-Au5Rx5/view?usp=drivesdk"
+      "checkInNote": "Abre 48h antes. Cierra 45 min antes del vuelo."
     },
     {
       "day": 19,
@@ -106,8 +102,7 @@
       "departureTime": "17:05",
       "checkInOpens": "2026-06-09",
       "checkInOpensTime": "17:05",
-      "checkInNote": "Abre 24h antes. Cierra 2h antes. Solo equipaje de mano incluido.",
-      "ticketUrl": "https://www.ryanair.com/es/es/trip/manage/dcc93dbb-676f-443c-a0db-f8183e58ed6c"
+      "checkInNote": "Abre 24h antes. Cierra 2h antes. Solo equipaje de mano incluido."
     },
     {
       "day": 19,
@@ -119,17 +114,17 @@
       "departureTime": "21:30",
       "checkInOpens": "2026-06-08",
       "checkInOpensTime": "21:30",
-      "checkInNote": "Abre 48h antes. Kiwi auto-transfer incluido (Connection Protection).",
-      "ticketUrl": "https://drive.google.com/file/d/1MA3KdbJ6F_2nPx6VB-70eX-pNADDGCrc/view?usp=drivesdk"
+      "checkInNote": "Abre 48h antes. Kiwi auto-transfer incluido (Connection Protection)."
     }
   ],
-
   "instagramGroups": [
     {
       "id": "stories-inicio",
       "name": "Stories — Salida",
       "emoji": "✈️",
-      "days": [0],
+      "days": [
+        0
+      ],
       "theme": "El inicio del viaje. Aeropuerto, avión, expectativa.",
       "aesthetic": "POV travel, cinematic, behind the scenes",
       "tier": "stories",
@@ -154,7 +149,11 @@
       "id": "grupo1",
       "name": "Grupo 1 — Barcelona & Costa",
       "emoji": "🇪🇸",
-      "days": [1, 2, 3],
+      "days": [
+        1,
+        2,
+        3
+      ],
       "theme": "Mediterranean mode. Playa, arquitectura, verano europeo.",
       "aesthetic": "Warm tones, golden hour, coastal vibes",
       "tier": "post",
@@ -184,7 +183,10 @@
       "id": "grupo2",
       "name": "Grupo 2 — París",
       "emoji": "🗼",
-      "days": [4, 5],
+      "days": [
+        4,
+        5
+      ],
       "theme": "La ciudad más cinematic del viaje. Elegancia, quiet luxury.",
       "aesthetic": "Muted tones, golden light, architectural shots",
       "tier": "post",
@@ -214,7 +216,9 @@
       "id": "grupo3",
       "name": "Grupo 3 — Disneyland",
       "emoji": "✨",
-      "days": [6],
+      "days": [
+        6
+      ],
       "theme": "Inner child unlocked. Fun, espontáneo, colorido.",
       "aesthetic": "Bright, playful, candid",
       "tier": "post",
@@ -240,7 +244,11 @@
       "id": "grupo4",
       "name": "Grupo 4 — Amsterdam & Norte",
       "emoji": "🌧️",
-      "days": [7, 8, 9],
+      "days": [
+        7,
+        8,
+        9
+      ],
       "theme": "Urban cinematic. Lluvia, canales, frío europeo.",
       "aesthetic": "Cool tones, rainy aesthetic, moody streets",
       "tier": "post",
@@ -270,7 +278,9 @@
       "id": "stories-transito1",
       "name": "Stories — Tránsito Norte → Suiza",
       "emoji": "🚆",
-      "days": [10],
+      "days": [
+        10
+      ],
       "theme": "Moving again. Estaciones, trenes, ventana.",
       "aesthetic": "POV travel, transit mood",
       "tier": "stories",
@@ -291,7 +301,11 @@
       "id": "grupo5",
       "name": "Grupo 5 — Suiza",
       "emoji": "🏔️",
-      "days": [11, 12, 13],
+      "days": [
+        11,
+        12,
+        13
+      ],
       "theme": "Peak human experience. Naturaleza extrema, cinematográfico.",
       "aesthetic": "Wide shots, cold air, dramatic landscapes",
       "tier": "post",
@@ -321,7 +335,9 @@
       "id": "stories-transito2",
       "name": "Stories — Tránsito Suiza → Italia",
       "emoji": "🚆",
-      "days": [14],
+      "days": [
+        14
+      ],
       "theme": "Cinema starts now. Italian mode activado.",
       "aesthetic": "POV tren, espresso, ventana",
       "tier": "stories",
@@ -340,7 +356,11 @@
       "id": "grupo6",
       "name": "Grupo 6 — Italia",
       "emoji": "🇮🇹",
-      "days": [15, 16, 17],
+      "days": [
+        15,
+        16,
+        17
+      ],
       "theme": "Dolce far niente. Mediterranean luxury, historia, golden hour.",
       "aesthetic": "Warm golden tones, cobblestone streets, ancient architecture",
       "tier": "post",
@@ -370,7 +390,9 @@
       "id": "stories-vaticano",
       "name": "Stories — Vaticano",
       "emoji": "🕊️",
-      "days": [18],
+      "days": [
+        18
+      ],
       "theme": "Quiet day. Arte, historia, energía diferente.",
       "aesthetic": "Art, calm, light stories",
       "tier": "stories",
@@ -389,7 +411,9 @@
       "id": "grupo7",
       "name": "Grupo 7 — Polignano a Mare",
       "emoji": "🌊",
-      "days": [19],
+      "days": [
+        19
+      ],
       "theme": "Hidden gem del sur de Italia. Cliff shots, agua azul.",
       "aesthetic": "Deep blue, cliffs, Mediterranean paradise",
       "tier": "post",
@@ -417,7 +441,10 @@
       "id": "grupo8",
       "name": "Grupo 8 — Madrid Final",
       "emoji": "🇪🇸",
-      "days": [20, 21],
+      "days": [
+        20,
+        21
+      ],
       "theme": "Cierre del viaje. Lifestyle, ciudad, relaxed luxury.",
       "aesthetic": "Urban European, warm night shots",
       "tier": "post",
@@ -447,7 +474,10 @@
       "id": "stories-cierre",
       "name": "Stories — Últimos días y regreso",
       "emoji": "🏠",
-      "days": [22, 23],
+      "days": [
+        22,
+        23
+      ],
       "theme": "Últimos días. Regreso. Cinematic ending.",
       "aesthetic": "Nostalgic, candid, airport vibes",
       "tier": "stories",
@@ -466,7 +496,6 @@
       ]
     }
   ],
-
   "days": [
     {
       "day": 0,
@@ -480,7 +509,12 @@
         "accessories": "Gorra normal",
         "tier": "stories"
       },
-      "photoTypes": ["Ventana avión POV", "Aeropuerto — reloj, maleta", "Boarding gate", "Primera vista desde el avión"]
+      "photoTypes": [
+        "Ventana avión POV",
+        "Aeropuerto — reloj, maleta",
+        "Boarding gate",
+        "Primera vista desde el avión"
+      ]
     },
     {
       "day": 1,
@@ -494,7 +528,13 @@
         "accessories": null,
         "tier": "secundaria"
       },
-      "photoTypes": ["Café europeo primera mañana", "Callecitas arrival shot", "Copa de vino", "Candid walking", "Primera impresión de la ciudad"]
+      "photoTypes": [
+        "Café europeo primera mañana",
+        "Callecitas arrival shot",
+        "Copa de vino",
+        "Candid walking",
+        "Primera impresión de la ciudad"
+      ]
     },
     {
       "day": 2,
@@ -508,7 +548,12 @@
         "accessories": null,
         "tier": "top"
       },
-      "photoTypes": ["Sagrada Familia hero shot", "Casa Batlló detalle arquitectónico", "Walking shot calle ancha", "Perspectiva urbana hacia arriba"]
+      "photoTypes": [
+        "Sagrada Familia hero shot",
+        "Casa Batlló detalle arquitectónico",
+        "Walking shot calle ancha",
+        "Perspectiva urbana hacia arriba"
+      ]
     },
     {
       "day": 3,
@@ -523,7 +568,13 @@
         "tier": "top",
         "note": "Mismo outfit día 2 — el entorno de playa lo hace ver diferente"
       },
-      "photoTypes": ["Playa + roca landscape", "Agua mediterránea azul", "Cliff desde arriba", "Pareja shot atardecer", "Pueblo costero desde el mar"]
+      "photoTypes": [
+        "Playa + roca landscape",
+        "Agua mediterránea azul",
+        "Cliff desde arriba",
+        "Pareja shot atardecer",
+        "Pueblo costero desde el mar"
+      ]
     },
     {
       "day": 4,
@@ -538,7 +589,13 @@
         "tier": "top",
         "note": "Outfit más elegante del viaje — reservado para París"
       },
-      "photoTypes": ["Eiffel hero shot desde lejos", "Montmartre calles empedradas", "Golden hour café terraza", "Boulevard ancho — walking shot", "Portrait con la ciudad de fondo"]
+      "photoTypes": [
+        "Eiffel hero shot desde lejos",
+        "Montmartre calles empedradas",
+        "Golden hour café terraza",
+        "Boulevard ancho — walking shot",
+        "Portrait con la ciudad de fondo"
+      ]
     },
     {
       "day": 5,
@@ -553,7 +610,13 @@
         "tier": "top",
         "note": "All-dark para estética de Louvre — contraste blanco/negro"
       },
-      "photoTypes": ["Louvre pirámide reflejo", "Notre Dame perspectiva simétrica", "Rue de Rivoli — galería", "Callejón parisino blanco y negro", "Cinematic solo portrait"]
+      "photoTypes": [
+        "Louvre pirámide reflejo",
+        "Notre Dame perspectiva simétrica",
+        "Rue de Rivoli — galería",
+        "Callejón parisino blanco y negro",
+        "Cinematic solo portrait"
+      ]
     },
     {
       "day": 6,
@@ -572,7 +635,13 @@
           "when": "Tarde — para las fotos de noche y fuegos artificiales"
         }
       },
-      "photoTypes": ["Castillo hero shot al amanecer", "Fuegos artificiales larga exposición", "Rides — candid reacción", "Detalle del parque — luces", "Shot divertido espontáneo"]
+      "photoTypes": [
+        "Castillo hero shot al amanecer",
+        "Fuegos artificiales larga exposición",
+        "Rides — candid reacción",
+        "Detalle del parque — luces",
+        "Shot divertido espontáneo"
+      ]
     },
     {
       "day": 7,
@@ -587,7 +656,13 @@
         "tier": "top",
         "note": "Urban dark — contraste con los canales"
       },
-      "photoTypes": ["Canal ancho con puente", "Bici apoyada — lifestyle shot", "Lluvia reflejo en calle adoquín", "Café interior desde afuera", "Street shot cinematic"]
+      "photoTypes": [
+        "Canal ancho con puente",
+        "Bici apoyada — lifestyle shot",
+        "Lluvia reflejo en calle adoquín",
+        "Café interior desde afuera",
+        "Street shot cinematic"
+      ]
     },
     {
       "day": 8,
@@ -602,7 +677,12 @@
         "tier": "secundaria",
         "note": "Chaqueta para el frío — combo limpio para shots nocturnos"
       },
-      "photoTypes": ["Skyline desde A'DAM lookout", "Noche en el canal — reflexión", "Heineken Experience candid", "Shot desde el puente mirando el agua"]
+      "photoTypes": [
+        "Skyline desde A'DAM lookout",
+        "Noche en el canal — reflexión",
+        "Heineken Experience candid",
+        "Shot desde el puente mirando el agua"
+      ]
     },
     {
       "day": 9,
@@ -617,7 +697,13 @@
         "tier": "secundaria",
         "note": "Pop de color en medieval — contraste rojo vs. gris del pueblo"
       },
-      "photoTypes": ["Canal Brujas medieval", "Arquitectura gótica detalle", "Lluvia aesthetic — paraguas o mojado", "Comida belga flat lay", "Postal del pueblo desde el puente"]
+      "photoTypes": [
+        "Canal Brujas medieval",
+        "Arquitectura gótica detalle",
+        "Lluvia aesthetic — paraguas o mojado",
+        "Comida belga flat lay",
+        "Postal del pueblo desde el puente"
+      ]
     },
     {
       "day": 10,
@@ -631,7 +717,12 @@
         "accessories": null,
         "tier": "secundaria"
       },
-      "photoTypes": ["Ventana del tren — paisaje cambiando", "Estación europea vacía", "Café en vaso de plástico — tren", "Paisaje suizo primero aparece"]
+      "photoTypes": [
+        "Ventana del tren — paisaje cambiando",
+        "Estación europea vacía",
+        "Café en vaso de plástico — tren",
+        "Paisaje suizo primero aparece"
+      ]
     },
     {
       "day": 11,
@@ -646,7 +737,13 @@
         "tier": "top",
         "note": "Verde oscuro en naturaleza — cinematic nature outfit"
       },
-      "photoTypes": ["Cataratas wide shot completo", "Potencia del agua close up", "Persona pequeña vs. cascada enorme", "Roca en medio del río", "Niebla de agua — atmosférico"]
+      "photoTypes": [
+        "Cataratas wide shot completo",
+        "Potencia del agua close up",
+        "Persona pequeña vs. cascada enorme",
+        "Roca en medio del río",
+        "Niebla de agua — atmosférico"
+      ]
     },
     {
       "day": 12,
@@ -661,7 +758,13 @@
         "tier": "top",
         "note": "Capas para -5°C en la cima — gorro + chaqueta imprescindibles"
       },
-      "photoTypes": ["Snow shot gran angular con cielo", "Cable car POV desde adentro", "Portrait en la cima — nieve de fondo", "Above the clouds — looking down", "Huella en la nieve"]
+      "photoTypes": [
+        "Snow shot gran angular con cielo",
+        "Cable car POV desde adentro",
+        "Portrait en la cima — nieve de fondo",
+        "Above the clouds — looking down",
+        "Huella en la nieve"
+      ]
     },
     {
       "day": 13,
@@ -676,7 +779,13 @@
         "tier": "top",
         "note": "Colores naturales para el valle — combina con cascadas y verde suizo"
       },
-      "photoTypes": ["Cascadas verticales desde abajo", "Tren suizo en el valle", "Valle panorámico — landscape king", "Candid caminando por el pueblo", "Cielo azul entre montañas"]
+      "photoTypes": [
+        "Cascadas verticales desde abajo",
+        "Tren suizo en el valle",
+        "Valle panorámico — landscape king",
+        "Candid caminando por el pueblo",
+        "Cielo azul entre montañas"
+      ]
     },
     {
       "day": 14,
@@ -690,7 +799,12 @@
         "accessories": null,
         "tier": "secundaria"
       },
-      "photoTypes": ["Ventana del tren — Alpes nevados", "Primer espresso italiano", "Canal veneciano — primera vista", "Llegada a la estación Santa Lucía"]
+      "photoTypes": [
+        "Ventana del tren — Alpes nevados",
+        "Primer espresso italiano",
+        "Canal veneciano — primera vista",
+        "Llegada a la estación Santa Lucía"
+      ]
     },
     {
       "day": 15,
@@ -705,7 +819,13 @@
         "tier": "top",
         "note": "Neutrales totales — elegancia mediterránea sin esfuerzo"
       },
-      "photoTypes": ["Góndola — portrait desde el agua", "Calle italiana angosta", "Espresso en barra — lifestyle", "Pareja en el canal", "Puente Rialto al amanecer"]
+      "photoTypes": [
+        "Góndola — portrait desde el agua",
+        "Calle italiana angosta",
+        "Espresso en barra — lifestyle",
+        "Pareja en el canal",
+        "Puente Rialto al amanecer"
+      ]
     },
     {
       "day": 16,
@@ -719,7 +839,12 @@
         "accessories": null,
         "tier": "top"
       },
-      "photoTypes": ["Torre Pisa — foto clásica creativa", "Tren italiano ventana", "Roma llegando de noche", "Coliseo primera vista nocturna"]
+      "photoTypes": [
+        "Torre Pisa — foto clásica creativa",
+        "Tren italiano ventana",
+        "Roma llegando de noche",
+        "Coliseo primera vista nocturna"
+      ]
     },
     {
       "day": 17,
@@ -734,7 +859,13 @@
         "tier": "top",
         "note": "Grises + beige para golden hour en Roma"
       },
-      "photoTypes": ["Coliseo golden hour", "Trastevere calles empedradas", "Portrait con luz dorada", "Terraza romana al atardecer", "Fuente di Trevi desde arriba"]
+      "photoTypes": [
+        "Coliseo golden hour",
+        "Trastevere calles empedradas",
+        "Portrait con luz dorada",
+        "Terraza romana al atardecer",
+        "Fuente di Trevi desde arriba"
+      ]
     },
     {
       "day": 18,
@@ -748,7 +879,12 @@
         "accessories": null,
         "tier": "secundaria"
       },
-      "photoTypes": ["Cúpula San Pedro desde abajo", "Plaza del Vaticano wide", "Calles romanas tranquilas", "Detalle de arte o mosaico"]
+      "photoTypes": [
+        "Cúpula San Pedro desde abajo",
+        "Plaza del Vaticano wide",
+        "Calles romanas tranquilas",
+        "Detalle de arte o mosaico"
+      ]
     },
     {
       "day": 19,
@@ -763,7 +899,13 @@
         "tier": "top",
         "note": "Colores claros contra el azul intenso del Adriático"
       },
-      "photoTypes": ["Cliff shot desde lo alto al mar", "Agua azul Adriático — saturación natural", "Cueva del mar desde adentro", "Pueblo blanco sobre el acantilado", "Sunset sobre el Adriático"]
+      "photoTypes": [
+        "Cliff shot desde lo alto al mar",
+        "Agua azul Adriático — saturación natural",
+        "Cueva del mar desde adentro",
+        "Pueblo blanco sobre el acantilado",
+        "Sunset sobre el Adriático"
+      ]
     },
     {
       "day": 20,
@@ -778,7 +920,12 @@
         "tier": "top",
         "note": "Outfit elegante para Gran Vía noche y rooftop de cierre"
       },
-      "photoTypes": ["Gran Vía de noche — larga exposición", "Rooftop Madrid skyline", "Outfit clean lifestyle shot", "Calle iluminada — walking shot"]
+      "photoTypes": [
+        "Gran Vía de noche — larga exposición",
+        "Rooftop Madrid skyline",
+        "Outfit clean lifestyle shot",
+        "Calle iluminada — walking shot"
+      ]
     },
     {
       "day": 21,
@@ -793,7 +940,12 @@
         "tier": "top",
         "note": "All-black relaxed para Retiro — elevado pero cómodo"
       },
-      "photoTypes": ["Parque El Retiro lago reflexión", "Café lifestyle último día", "Candid caminando solo", "Atardecer desde el parque"]
+      "photoTypes": [
+        "Parque El Retiro lago reflexión",
+        "Café lifestyle último día",
+        "Candid caminando solo",
+        "Atardecer desde el parque"
+      ]
     },
     {
       "day": 22,
@@ -808,7 +960,12 @@
         "tier": "stories",
         "note": "Día libre — espontáneo, sin presión de outfit"
       },
-      "photoTypes": ["Mercado o tienda local", "Último café europeo", "Espontáneas en la calle", "Compras o souvenirs candid"]
+      "photoTypes": [
+        "Mercado o tienda local",
+        "Último café europeo",
+        "Espontáneas en la calle",
+        "Compras o souvenirs candid"
+      ]
     },
     {
       "day": 23,
@@ -823,7 +980,12 @@
         "tier": "stories",
         "note": "Mismo outfit día 0 — cierre narrativo perfecto"
       },
-      "photoTypes": ["Aeropuerto — closing shot", "Ventana avión de regreso", "Última vista de Madrid desde el aire", "Cinematic ending — solo en la terminal"]
+      "photoTypes": [
+        "Aeropuerto — closing shot",
+        "Ventana avión de regreso",
+        "Última vista de Madrid desde el aire",
+        "Cinematic ending — solo en la terminal"
+      ]
     }
   ]
 }

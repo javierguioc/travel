@@ -7,7 +7,9 @@ export function useKeyboardNav() {
   const setCurrentDay = useItineraryStore((state) => state.setCurrentDay);
   const itineraryData = useItineraryStore((state) => state.itineraryData);
 
-  const totalDays = itineraryData?.days?.length || 0;
+  const days = itineraryData?.days;
+  const firstDay = days?.[0]?.day;
+  const lastDay = days?.[days.length - 1]?.day;
 
   useEffect(() => {
     const handleKeyDown = (e) => {
@@ -20,10 +22,10 @@ export function useKeyboardNav() {
         return;
       }
 
-      if (e.key === 'ArrowLeft' && currentDay > 1) {
+      if (e.key === 'ArrowLeft' && currentDay > firstDay) {
         e.preventDefault();
         setCurrentDay(currentDay - 1);
-      } else if (e.key === 'ArrowRight' && currentDay < totalDays) {
+      } else if (e.key === 'ArrowRight' && currentDay < lastDay) {
         e.preventDefault();
         setCurrentDay(currentDay + 1);
       }
@@ -31,7 +33,7 @@ export function useKeyboardNav() {
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [currentView, currentDay, totalDays, setCurrentDay]);
+  }, [currentView, currentDay, firstDay, lastDay, setCurrentDay]);
 }
 
 export default useKeyboardNav;

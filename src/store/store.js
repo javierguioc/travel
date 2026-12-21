@@ -3,17 +3,19 @@ import { create } from 'zustand';
 import { persist, devtools } from 'zustand/middleware';
 import { DEFAULT_START_DATE, DEFAULT_EXCHANGE_RATE, DEFAULT_SHOW_COP_CONVERSION, DEFAULT_USE_REALISTIC_COSTS, DATA_FILE_PATH, JAVIER_PLANNER_PATH, TRIPS, DEFAULT_TRIP } from '../constants/defaults';
 
+const pageTrip = document.documentElement.dataset.trip === 'europa' ? 'europa' : DEFAULT_TRIP;
+
 export const useItineraryStore = create(
   devtools(
     persist(
       (set, get) => ({
         // Data state
         itineraryData: null,
-        isLoading: false,
+        isLoading: true,
         error: null,
 
         // Trip selection
-        currentTrip: DEFAULT_TRIP, // 'chile' | 'europa'
+        currentTrip: pageTrip,
 
         // View state
         currentView: 'summary', // 'summary' | 'all' | 'day'
@@ -72,13 +74,6 @@ export const useItineraryStore = create(
           } catch (error) {
             set({ error: error.message, isLoading: false });
           }
-        },
-
-        // Cambiar de viaje: fija el viaje, vuelve al resumen y recarga su JSON.
-        setTrip: (tripId) => {
-          if (!TRIPS[tripId] || tripId === get().currentTrip) return;
-          set({ currentTrip: tripId, currentView: 'summary', searchTerm: '' });
-          get().loadItinerary();
         },
 
         // Actions - Views
@@ -211,9 +206,9 @@ export const useItineraryStore = create(
         },
       }),
       {
-        name: 'itinerary-storage',
+        name: pageTrip === 'chile' ? 'itinerary-storage' : 'itinerary-storage-europa',
+        merge: (saved, initial) => ({ ...initial, ...saved, currentTrip: pageTrip }),
         partialize: (state) => ({
-          currentTrip: state.currentTrip,
           itineraryData: state.itineraryData,
           currentDay: state.currentDay,
           tripStartDate: state.tripStartDate,

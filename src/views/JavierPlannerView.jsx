@@ -228,14 +228,14 @@ function FlightCheckInCard({ flight, now }) {
           )}
           <p className="text-zinc-600 text-xs mt-1 italic">{flight.checkInNote}</p>
         </div>
-        <a
+        {flight.ticketUrl && <a
           href={flight.ticketUrl}
           target="_blank"
           rel="noreferrer"
           className="shrink-0 text-xs bg-zinc-800 hover:bg-zinc-700 text-zinc-300 px-3 py-1.5 rounded-lg border border-zinc-700 transition-colors"
         >
           🎫 Ticket
-        </a>
+        </a>}
       </div>
     </div>
   );
@@ -446,7 +446,7 @@ export function JavierPlannerView() {
         <div className="min-w-0">
           <h1 className="text-white font-bold text-base sm:text-lg truncate">Travel Visual Planner</h1>
           <p className="text-zinc-500 text-xs">
-            {javierData.meta?.traveler} · {javierData.meta?.totalDays} días · {javierData.meta?.totalInstagramPosts} posts
+            {javierData.meta?.totalDays} días · {javierData.meta?.totalInstagramPosts} posts
           </p>
         </div>
         <div className="flex items-center gap-2 shrink-0">

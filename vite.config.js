@@ -15,6 +15,11 @@ export default defineConfig({
     outDir: 'dist',
     sourcemap: false,
     rollupOptions: {
+      input: {
+        inicio: path.resolve(__dirname, 'index.html'),
+        chile: path.resolve(__dirname, 'chile/index.html'),
+        europa: path.resolve(__dirname, 'europa/index.html'),
+      },
       output: {
         manualChunks: {
           vendor: ['react', 'react-dom'],
