@@ -1,12 +1,71 @@
 <!doctype html>
-<html lang="es" data-trip="chile">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chile 2027 · Itinerario</title>
+    <meta name="theme-color" content="#102c32" />
+    <title>Viajes · Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #f4f2eb; color: #183235; font-family: "DM Sans", sans-serif; }
+      .page { max-width: 1150px; padding: 0 32px 50px; margin: 0 auto; }
+      header { display: flex; align-items: center; justify-content: space-between; padding: 31px 0; border-bottom: 1px solid #d5ddd4; }
+      .brand { font-size: 15px; letter-spacing: .11em; font-weight: 700; text-transform: uppercase; }
+      .brand span { color: #bb744b; }
+      .header-note { font-size: 13px; color: #73847e; }
+      .intro { padding: 76px 0 45px; max-width: 680px; }
+      .intro p { font-size: 15px; color: #75877d; letter-spacing: .09em; text-transform: uppercase; margin: 0 0 18px; }
+      h1 { margin: 0; font-family: "Instrument Serif", Georgia, serif; font-size: clamp(50px,7vw,83px); font-weight: 400; letter-spacing: -.025em; line-height: .98; }
+      h1 em { font-weight: 400; color: #a96541; }
+      .intro .subtitle { max-width: 490px; margin: 20px 0 0; color: #62756f; font-size: 16px; letter-spacing: normal; text-transform: none; line-height: 1.65; }
+      .destinations { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+      .destination { position: relative; display: flex; min-height: 390px; flex-direction: column; justify-content: flex-end; overflow: hidden; width: 100%; padding: 31px; border: 0; border-radius: 18px; color: white; background-color: #29484a; background-size: cover; background-position: center; cursor: pointer; text-align: left; box-shadow: 0 10px 26px #1b383017; transition: transform .2s, box-shadow .2s; font: inherit; }
+      .destination:hover { transform: translateY(-4px); box-shadow: 0 16px 32px #1b38302a; }
+      .destination:focus-visible { outline: 3px solid #b97047; outline-offset: 4px; }
+      .destination::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg,rgba(10,31,33,.05) 20%,rgba(10,31,33,.83) 100%); }
+      .chile { background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg/1280px-Cuernos_del_Paine_from_Lake_Peho%C3%A9.jpg"); }
+      .europa { background-image: url("https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=1200"); }
+      .destination-content { position: relative; }
+      .destination small { display: block; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #fff; opacity: .85; }
+      .destination strong { display: block; margin: 9px 0 5px; font-family: "Instrument Serif", Georgia, serif; font-size: 54px; font-weight: 400; line-height: 1; }
+      .destination .detail { display: block; color: rgba(255,255,255,.85); font-size: 14px; }
+      footer { margin-top: 42px; padding-top: 20px; border-top: 1px solid #d5ddd4; color: #8b9990; font-size: 12px; }
+      @media (max-width: 650px) { .page { padding: 0 20px 35px; } header { padding: 24px 0; } .intro { padding: 55px 0 32px; } .destinations { grid-template-columns: 1fr; gap: 16px; } .destination { min-height: 280px; padding: 25px; } .destination strong { font-size: 47px; } }
+      @media (prefers-reduced-motion: reduce) { .destination { transition: none; } }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <main class="page">
+      <header>
+        <div class="brand"><span>✳</span> Viajes</div>
+        <span class="header-note">Nuestros destinos</span>
+      </header>
+      <section class="intro">
+        <p>Explora nuestros viajes</p>
+        <h1>Historias por <em>descubrir.</em></h1>
+        <p class="subtitle">Dos destinos, muchas rutas y recuerdos por compartir.</p>
+      </section>
+      <section class="destinations" aria-label="Destinos">
+        <button type="button" class="destination chile" data-destination="chile">
+          <span class="destination-content">
+            <small>🇨🇱 Patagonia y Aysén</small>
+            <strong>Chile</strong>
+            <span class="detail">Enero 2027 · 9 días</span>
+          </span>
+        </button>
+        <button type="button" class="destination europa" data-destination="europa">
+          <span class="destination-content">
+            <small>🇪🇺 De Barcelona a Madrid</small>
+            <strong>Europa</strong>
+            <span class="detail">Mayo – junio 2026 · 24 días</span>
+          </span>
+        </button>
+      </section>
+      <footer>Viajes · Chile y Europa</footer>
+    </main>
+    <script type="module" src="/src/home.js"></script>
   </body>
 </html>

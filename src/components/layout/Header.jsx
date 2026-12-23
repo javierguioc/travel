@@ -56,28 +56,10 @@ export function Header() {
       </div>
 
       <div className="relative">
-        {/* Selector de viaje (solo si hay más de uno) */}
-        <div className={`flex justify-center mb-5 ${Object.keys(TRIPS).length > 1 ? '' : 'hidden'}`}>
-          <div className="bg-black/15 backdrop-blur-sm inline-flex items-center gap-1 p-1 rounded-full border border-white/10">
-            {Object.values(TRIPS).map((t) => {
-              const active = t.id === currentTrip;
-              return (
-                <a
-                  key={t.id}
-                  href={`${import.meta.env.BASE_URL}${t.id}/`}
-                  aria-current={active ? 'page' : undefined}
-                  className={`inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-semibold transition-all duration-200 ${
-                    active
-                      ? 'bg-white text-gray-800 shadow'
-                      : 'text-white/80 hover:text-white hover:bg-white/10'
-                  }`}
-                >
-                  <span>{t.emoji}</span>
-                  <span>{t.label}</span>
-                </a>
-              );
-            })}
-          </div>
+        <div className="mb-5">
+          <a href={import.meta.env.BASE_URL} className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/15 px-4 py-2 text-sm font-semibold text-white transition hover:bg-black/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white">
+            <span aria-hidden="true">←</span> Inicio
+          </a>
         </div>
 
         <div className="text-center">
