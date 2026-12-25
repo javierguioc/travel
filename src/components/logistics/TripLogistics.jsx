@@ -74,7 +74,7 @@ export function NightStayCard({ stay }) {
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h3 className="flex items-center gap-2 text-lg font-bold text-slate-900">🏠 ¿Dónde dormimos esta noche?</h3>
         <span className={`rounded-full px-3 py-1 text-xs font-bold ${noNight ? 'bg-slate-100 text-slate-700' : tag(stay.status || 'por confirmar')}`}>
-          {noNight ? 'En tránsito' : 'Alojamiento por reservar'}
+          {noNight ? 'En tránsito' : (stay.status === 'confirmado' ? 'Reserva confirmada' : 'Alojamiento por reservar')}
         </span>
       </div>
       <div className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -84,7 +84,7 @@ export function NightStayCard({ stay }) {
           <p className="text-sm text-slate-600">{stay.dateLabel || ''}</p>
         </div>
         <div>
-          <p className="text-xs font-bold uppercase tracking-wide text-indigo-700">{noNight ? 'Plan' : 'Hospedaje propuesto'}</p>
+          <p className="text-xs font-bold uppercase tracking-wide text-indigo-700">{noNight ? 'Plan' : (stay.status === 'confirmado' ? 'Hospedaje reservado' : 'Hospedaje propuesto')}</p>
           <p className="mt-1 font-semibold text-slate-900">{stay.name || 'Sin reservar — elegir Airbnb, hostal o cabaña'}</p>
           {stay.referencePrice && <p className="text-sm text-slate-600">{formatPriceText(stay.referencePrice)}</p>}
         </div>
@@ -92,12 +92,13 @@ export function NightStayCard({ stay }) {
       {stay.notes && <p className="mt-3 text-sm leading-relaxed text-slate-700">{formatPriceText(stay.notes)}</p>}
       {!noNight && (
         <div className="mt-4 flex flex-wrap gap-2">
+          {stay.attachment && <a className={linkClass} href={stay.attachment.url} target="_blank" rel="noopener noreferrer">📄 {stay.attachment.label} ↗</a>}
           {stay.airbnbUrl && <a className={linkClass} href={stay.airbnbUrl} target="_blank" rel="noopener noreferrer">🏡 Buscar Airbnb</a>}
           {stay.hotelUrl && <a className={linkClass} href={stay.hotelUrl} target="_blank" rel="noopener noreferrer">🛏️ Ver hospedajes</a>}
           {stay.contactUrl && <a className={linkClass} href={stay.contactUrl} target="_blank" rel="noopener noreferrer">💬 Consultar alojamiento</a>}
         </div>
       )}
-      <p className="mt-3 text-xs text-slate-500">Ninguna propiedad aparece como reservada hasta que se confirme un enlace específico.</p>
+      {!noNight && stay.status !== 'confirmado' && <p className="mt-3 text-xs text-slate-500">Alojamiento pendiente de confirmar.</p>}
     </section>
   );
 }
@@ -191,6 +192,7 @@ export function TourOperatorCard({ tours }) {
           {tour.details && <p className="mt-2 text-sm leading-relaxed text-slate-700">{formatPriceText(tour.details)}</p>}
           {tour.checkin && <p className="mt-2 rounded-lg bg-white/70 p-3 text-sm font-semibold text-teal-900">⚠️ {formatPriceText(tour.checkin)}</p>}
           <div className="mt-3 flex flex-wrap gap-2">
+            {tour.attachment && <a className={linkClass} href={tour.attachment.url} target="_blank" rel="noopener noreferrer">📄 {tour.attachment.label} ↗</a>}
             {tour.url && <a className={linkClass} href={tour.url} target="_blank" rel="noopener noreferrer">Ver tour oficial ↗</a>}
             {tour.whatsappUrl && <a className={linkClass} href={tour.whatsappUrl} target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>}
           </div>
@@ -226,7 +228,7 @@ export function TripLogisticsOverview({ itineraryData }) {
           {stays?.map((s, i) => <div key={i} className="rounded-xl border border-sky-100 bg-white p-3">
             <p className="text-xs font-bold text-sky-800">{s.dates}</p>
             <p className="mt-1 font-bold text-slate-900">{s.city}</p>
-            <p className="mt-1 text-xs text-slate-600">{s.nights} noche{s.nights === 1 ? '' : 's'} · por reservar</p>
+            <p className="mt-1 text-xs text-slate-600">{s.nights} noche{s.nights === 1 ? '' : 's'} · {s.status === 'confirmado' ? 'reserva confirmada' : 'por reservar'}</p>
           </div>)}
         </div>
       </div>

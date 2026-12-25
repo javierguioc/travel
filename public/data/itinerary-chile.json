@@ -435,10 +435,10 @@
         "El vuelo directo llega a Puerto Natales a las 10:04."
       ],
       "accommodation": {
-        "name": "Hostal / Airbnb para 6 — por reservar",
+        "name": "Cabañas Última Esperanza",
         "neighborhood": "Puerto Natales",
-        "link": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-10&checkout=2027-01-12&group_adults=6",
-        "notes": "Primera de dos noches en Puerto Natales (10 y 11)."
+        "link": "",
+        "notes": "Bungalow de tres dormitorios para seis, reservado del 10 al 12 de enero. Pago al alojamiento."
       },
       "mainActivities": [
         {
@@ -494,12 +494,15 @@
       "nightStay": {
         "city": "Puerto Natales",
         "dateLabel": "Noche domingo 10 → lunes 11",
-        "name": "Hostal / Airbnb para 6 — por reservar",
-        "status": "por confirmar",
-        "notes": "Primera de dos noches en Puerto Natales (10 y 11).",
-        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Natales--Chile/homes?checkin=2027-01-10&checkout=2027-01-12&adults=6",
-        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-10&checkout=2027-01-12&group_adults=6",
-        "referencePrice": "≈ COP $84.500–COP $169.000 por persona · total grupo COP $507.000–COP $1.014.000."
+        "name": "Cabañas Última Esperanza",
+        "status": "confirmado",
+        "notes": "Primera noche de la reserva del 10 al 12 de enero. Bungalow de 3 dormitorios para seis. Dirección: O'Higgins 481, Puerto Natales. Entrada el 10 de 14:00 a 22:00; salida el 12 hasta las 10:00. No requiere pago anticipado; pagar al alojamiento. Confirmar con el establecimiento si aplica IVA adicional.",
+        "referencePrice": "Reserva completa: USD 235,56 · COP $812.120 aproximados para las dos noches.",
+        "contactUrl": "tel:+56612411574",
+        "attachment": {
+          "label": "Confirmación de la reserva (PDF)",
+          "url": "https://chatgpt.com/library?file_id=libfile_6286f86f5dac8191ba9a2d4ed5403747&account_id=personal"
+        }
       },
       "transportLegs": [
         {
@@ -552,8 +555,7 @@
         "exchangeRateClpToCop": 3.38,
         "categories": {
           "lodging": {
-            "clp": 210000,
-            "cop": 709800
+            "cop": 406060
           },
           "food": {
             "clp": 180000,
@@ -575,14 +577,14 @@
           }
         },
         "totals": {
-          "clp": 410000,
-          "cop": 4245622,
-          "perPersonCop": 707604
+          "clp": 200000,
+          "cop": 3941882,
+          "perPersonCop": 656980
         },
         "notes": [
           "Reserva LATAM confirmada. El presupuesto usa una provisión de COP $476.637 por persona hasta registrar el importe pagado.",
           "Traslado PNT → centro estimado: CLP $20.000 para el grupo.",
-          "Primera de dos noches en Natales; alojamiento estimado."
+          "Hospedaje reservado: COP $812.120 estimados para dos noches, seis personas. Pago al alojamiento; verificar IVA."
         ],
         "sources": [
           "https://www.latamairlines.com/co/es/destinos/chile/vuelos-desde-santiago-a-puerto-natales",
@@ -605,14 +607,15 @@
         "Torres del Paine · caminata a Base Torres"
       ],
       "perks": [
-        "Bus de ida y vuelta pagado para seis.",
-        "Llevar la entrada al parque y coordinar el traslado entre Laguna Amarga y el Centro de Bienvenida."
+        "Bus de ida y vuelta y seis entradas al parque comprados.",
+        "Una entrada es de tarifa nacional. Verificar que corresponda al titular.",
+        "Coordinar el traslado entre Laguna Amarga y el Centro de Bienvenida."
       ],
       "accommodation": {
-        "name": "Mismo alojamiento en Puerto Natales",
+        "name": "Cabañas Última Esperanza",
         "neighborhood": "Puerto Natales",
-        "link": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-10&checkout=2027-01-12&group_adults=6",
-        "notes": "Segunda y última noche en Puerto Natales; salida temprano el martes."
+        "link": "",
+        "notes": "Bungalow de tres dormitorios para seis, reservado del 10 al 12 de enero. Pago al alojamiento."
       },
       "mainActivities": [
         {
@@ -658,12 +661,15 @@
       "nightStay": {
         "city": "Puerto Natales",
         "dateLabel": "Noche lunes 11 → martes 12",
-        "name": "Mismo alojamiento en Puerto Natales",
-        "status": "por confirmar",
-        "notes": "Segunda y última noche en Puerto Natales; salida temprano el martes.",
-        "airbnbUrl": "https://www.airbnb.com/s/Puerto-Natales--Chile/homes?checkin=2027-01-10&checkout=2027-01-12&adults=6",
-        "hotelUrl": "https://www.booking.com/searchresults.es.html?ss=Puerto+Natales+Chile&checkin=2027-01-10&checkout=2027-01-12&group_adults=6",
-        "referencePrice": "Estimación para 6: CLP $150.000–$300.000 por noche según apartamento/3 dobles. No reservado."
+        "name": "Cabañas Última Esperanza",
+        "status": "confirmado",
+        "notes": "Segunda noche de la reserva del 10 al 12 de enero. Bungalow de 3 dormitorios para seis. Dirección: O'Higgins 481, Puerto Natales. Entrada el 10 de 14:00 a 22:00; salida el 12 hasta las 10:00. No requiere pago anticipado; pagar al alojamiento. Confirmar con el establecimiento si aplica IVA adicional.",
+        "referencePrice": "Reserva completa: USD 235,56 · COP $812.120 aproximados para las dos noches.",
+        "contactUrl": "tel:+56612411574",
+        "attachment": {
+          "label": "Confirmación de la reserva (PDF)",
+          "url": "https://chatgpt.com/library?file_id=libfile_6286f86f5dac8191ba9a2d4ed5403747&account_id=personal"
+        }
       },
       "transportLegs": [
         {
@@ -685,8 +691,8 @@
           ],
           "price": "CLP $35.000 por persona ida y vuelta · CLP $210.000 para seis.",
           "attachment": {
-            "label": "Horarios y pago del bus (PDF para el grupo)",
-            "url": "https://javierguioc.github.io/travel/docs/bus-base-torres-11-enero.pdf"
+            "label": "Pasajes de Bus-Sur para seis (PDF)",
+            "url": "https://chatgpt.com/library?file_id=libfile_2704a611486c8191b2ab6b6aa590ab0a&account_id=personal"
           }
         },
         {
@@ -707,19 +713,31 @@
             -72.506
           ],
           "attachment": {
-            "label": "Pasajes originales de Bus-Sur (acceso de Javier)",
-            "url": "https://chatgpt.com/library?file_id=libfile_120a992327d48191bba6d809a62cc40d&account_id=personal"
+            "label": "Pasajes de Bus-Sur para seis (PDF)",
+            "url": "https://chatgpt.com/library?file_id=libfile_2704a611486c8191b2ab6b6aa590ab0a&account_id=personal"
           }
         }
       ],
-      "toursToBook": [],
+      "toursToBook": [
+        {
+          "name": "Entradas al Parque Nacional Torres del Paine",
+          "operator": "Pases Parques",
+          "status": "confirmado",
+          "priceLabel": "5 entradas extranjeras CLP $33.400 c/u y 1 nacional CLP $9.700",
+          "groupPriceLabel": "CLP $176.700 para seis",
+          "details": "Seis entradas para el lunes 11 de enero. La entrada nacional pertenece a Óscar; confirmar que cumple las condiciones de esa tarifa. El parque y el sendero pueden tener horarios distintos.",
+          "attachment": {
+            "label": "Seis entradas al parque (PDF)",
+            "url": "https://chatgpt.com/library?file_id=libfile_8cec39f693c08191872ebd6ab14abcad&account_id=personal"
+          }
+        }
+      ],
       "dailyBudget": {
         "groupSize": 6,
         "exchangeRateClpToCop": 3.38,
         "categories": {
           "lodging": {
-            "clp": 210000,
-            "cop": 709800
+            "cop": 406060
           },
           "food": {
             "clp": 210000,
@@ -730,8 +748,8 @@
             "cop": 709800
           },
           "activities": {
-            "clp": 0,
-            "cop": 0
+            "clp": 176700,
+            "cop": 597246
           },
           "flights": {
             "cop": 0
@@ -741,13 +759,14 @@
           }
         },
         "totals": {
-          "clp": 630000,
-          "cop": 2129400,
-          "perPersonCop": 354900
+          "clp": 596700,
+          "cop": 2422906,
+          "perPersonCop": 403818
         },
         "notes": [
-          "Bus-Sur pagado para seis, ida y vuelta. Entrada y bus de conexión al sendero aparte.",
-          "Hospedaje y comidas estimados para seis."
+          "Bus-Sur y seis entradas al parque comprados. Falta coordinar el bus de conexión al sendero.",
+          "Cinco entradas extranjeras y una entrada nacional. Verificar la elegibilidad de la tarifa nacional.",
+          "Hospedaje reservado; pago al alojamiento. Comidas estimadas para seis."
         ],
         "sources": []
       }
@@ -1647,7 +1666,9 @@
       {
         "dates": "10–11 ene",
         "city": "Puerto Natales",
-        "nights": 2
+        "nights": 2,
+        "status": "confirmado",
+        "name": "Cabañas Última Esperanza"
       },
       {
         "dates": "12–14 ene",
@@ -1689,12 +1710,13 @@
     "openItems": [
       "Vuelo internacional MDE↔SCL confirmado para 2; faltan los otros 4 si el grupo final sigue siendo de 6",
       "Revisar equipaje y check-in de los vuelos internos ya reservados.",
-      "Confirmar bus a Viña y hotel en Santiago el 9, dos noches en Natales, entrada al parque y conexión Laguna Amarga ↔ Centro de Bienvenida el 11.",
+      "Confirmar bus a Viña y hotel en Santiago el 9. Coordinar conexión Laguna Amarga ↔ Centro de Bienvenida el 11 y verificar elegibilidad de una entrada nacional.",
       "Reservar bus o van Natales → aeropuerto de Punta Arenas el martes 12.",
       "Confirmar seis cupos y horarios del transfer compartido BBA ↔ Río Tranquilo (12 y 15) y reservar Habitaciones JC.",
       "Kayak de las Capillas: confirmar horario, punto de encuentro y saldo. Coordinar el rafting opcional con el check-in de San Rafael.",
       "Confirmar salida y seis cupos de San Rafael (Rápida o Premium), abono y política de cancelación.",
-      "Reservar hotel en Santiago el 15 y traslado a SCL en la madrugada del 16."
+      "Reservar hotel en Santiago el 15 y traslado a SCL en la madrugada del 16.",
+      "Cabañas Última Esperanza: avisar hora de llegada; confirmar impuesto y pagar al alojamiento. Cancelación gratuita hasta el 4 de enero a las 23:59, hora local."
     ],
     "budget": {
       "groupSize": 6,
@@ -1746,6 +1768,12 @@
           "status": "cotizado por tramo · horarios y cupos pendientes",
           "groupCop": 1419600,
           "perPersonCop": 236600
+        },
+        {
+          "label": "Entradas Torres del Paine · 11 de enero",
+          "group": 176700,
+          "groupCop": 597246,
+          "status": "seis entradas compradas · confirmar elegibilidad de una tarifa nacional"
         }
       ],
       "knownCop": [
@@ -1764,29 +1792,34 @@
           "perPerson": 476637,
           "group": 2859822,
           "status": "referencia de otra fecha; no es tarifa confirmada para el 10"
+        },
+        {
+          "label": "Cabañas Última Esperanza · 2 noches",
+          "group": 812120,
+          "status": "reserva confirmada · pago al alojamiento · estimación en COP, confirmar IVA"
         }
       ],
       "pending": [
         "Comprar/confirmar MDE↔SCL para los 4 pasajeros restantes, si siguen viajando los 6",
         "Registrar el importe pagado a LATAM por la ida.",
         "Registrar el importe pagado a LATAM por el regreso.",
-        "Hotel en Santiago el 9, bus a Viña y dos noches en Natales",
+        "Hotel en Santiago el 9 y bus a Viña",
         "Horarios y cupos del transfer compartido BBA ↔ Río Tranquilo",
-        "Entradas a Torres del Paine y conexión Laguna Amarga ↔ Centro de Bienvenida",
+        "Conexión Laguna Amarga ↔ Centro de Bienvenida y verificar tarifa nacional de una entrada",
         "Hotel Santiago noche del 15 antes del vuelo 06:07",
         "Rafting opcional: confirmar operador, traslados y tarifa de enero; no incluido en el total"
       ],
-      "summary": "Vuelo internacional confirmado para 2 pasajeros: COP $2.412.905 total, COP $1.206.453 por persona ida y vuelta. El presupuesto de 6 proyecta temporalmente el mismo precio por persona para los 4 restantes. DAP cobró USD 959,04 por seis pasajeros. Los totales en COP de los vuelos internos conservan las provisiones; el total no incluye entrada al parque ni extras de equipaje. El kayak tiene anticipo pagado. Su precio en el presupuesto sigue siendo una estimación. La visita a Viña y la noche del 9 en Santiago usan provisiones.",
+      "summary": "Vuelo internacional confirmado para 2 pasajeros: COP $2.412.905 total, COP $1.206.453 por persona ida y vuelta. El presupuesto de 6 proyecta temporalmente el mismo precio por persona para los 4 restantes. DAP cobró USD 959,04 por seis pasajeros. Los totales en COP de los vuelos internos conservan las provisiones; el total incluye las entradas al parque y excluye extras de equipaje. El kayak tiene anticipo pagado. Su precio en el presupuesto sigue siendo una estimación. La visita a Viña y la noche del 9 en Santiago usan provisiones.",
       "dailyEstimatedTotals": {
-        "totalCop": 29889972,
-        "totalPerPersonCop": 4981662,
+        "totalCop": 29879738,
+        "totalPerPersonCop": 4979956,
         "includes": [
           "tours y actividades",
           "comidas",
           "vuelos y traslados",
           "hospedaje"
         ],
-        "note": "Estimado para seis. Internacional confirmado solo para dos. No incluye rafting, entrada al parque ni conexión al sendero, equipaje extra ni habitación disponible desde la madrugada del 9."
+        "note": "Estimado para seis. Internacional confirmado solo para dos. No incluye rafting, conexión al sendero, equipaje extra ni habitación disponible desde la madrugada del 9."
       },
       "fxClpToCop": 3.38
     }

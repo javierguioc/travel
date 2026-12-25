@@ -173,7 +173,7 @@ export function DayCardCompact({ day }) {
         {day.nightStay && (
           <div className="mt-3 flex items-center justify-between gap-2 rounded-lg bg-indigo-50 px-3 py-2">
             <span className="min-w-0 truncate text-xs font-semibold text-indigo-900">🏠 Noche: {day.nightStay.city}</span>
-            <span className="shrink-0 text-[11px] font-medium text-indigo-700">{day.nightStay.noNight ? 'En tránsito' : 'Por reservar'}</span>
+            <span className="shrink-0 text-[11px] font-medium text-indigo-700">{day.nightStay.noNight ? 'En tránsito' : (day.nightStay.status === 'confirmado' ? 'Reservado' : 'Por reservar')}</span>
           </div>
         )}
         {day.transportLegs?.length > 0 && (
