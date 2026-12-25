@@ -497,7 +497,7 @@
         "name": "Cabañas Última Esperanza",
         "status": "confirmado",
         "notes": "Primera noche de la reserva del 10 al 12 de enero. Bungalow de 3 dormitorios para seis. Dirección: O'Higgins 481, Puerto Natales. Entrada el 10 de 14:00 a 22:00; salida el 12 hasta las 10:00. No requiere pago anticipado; pagar al alojamiento. Confirmar con el establecimiento si aplica IVA adicional.",
-        "referencePrice": "Reserva completa: USD 235,56 · COP $812.120 aproximados para las dos noches.",
+        "referencePrice": "Total de la reserva: 235,56 USD · referencia COP $812.120 para dos noches.",
         "contactUrl": "tel:+56612411574",
         "attachment": {
           "label": "Confirmación de la reserva (PDF)",
@@ -664,7 +664,7 @@
         "name": "Cabañas Última Esperanza",
         "status": "confirmado",
         "notes": "Segunda noche de la reserva del 10 al 12 de enero. Bungalow de 3 dormitorios para seis. Dirección: O'Higgins 481, Puerto Natales. Entrada el 10 de 14:00 a 22:00; salida el 12 hasta las 10:00. No requiere pago anticipado; pagar al alojamiento. Confirmar con el establecimiento si aplica IVA adicional.",
-        "referencePrice": "Reserva completa: USD 235,56 · COP $812.120 aproximados para las dos noches.",
+        "referencePrice": "Total de la reserva: 235,56 USD · referencia COP $812.120 para dos noches.",
         "contactUrl": "tel:+56612411574",
         "attachment": {
           "label": "Confirmación de la reserva (PDF)",
@@ -1715,8 +1715,7 @@
       "Confirmar seis cupos y horarios del transfer compartido BBA ↔ Río Tranquilo (12 y 15) y reservar Habitaciones JC.",
       "Kayak de las Capillas: confirmar horario, punto de encuentro y saldo. Coordinar el rafting opcional con el check-in de San Rafael.",
       "Confirmar salida y seis cupos de San Rafael (Rápida o Premium), abono y política de cancelación.",
-      "Reservar hotel en Santiago el 15 y traslado a SCL en la madrugada del 16.",
-      "Cabañas Última Esperanza: avisar hora de llegada; confirmar impuesto y pagar al alojamiento. Cancelación gratuita hasta el 4 de enero a las 23:59, hora local."
+      "Reservar hotel en Santiago el 15 y traslado a SCL en la madrugada del 16."
     ],
     "budget": {
       "groupSize": 6,
