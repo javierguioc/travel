@@ -7,6 +7,34 @@ import RoutePreview from './RoutePreview';
 const linkClass = 'inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-blue-700 hover:bg-blue-50 focus-visible:ring-2 focus-visible:ring-blue-500';
 const tag = (kind) => kind === 'confirmado' ? 'bg-emerald-100 text-emerald-800' : kind === 'por confirmar' ? 'bg-amber-100 text-amber-800' : 'bg-slate-100 text-slate-700';
 const icons = { car: '🚗', bus: '🚌', flight: '✈️', boat: '🛥️', walk: '🥾', transfer: '🚐', tour: '🧭' };
+
+// Los archivos personales permanecen en la cuenta de ChatGPT del propietario.
+function AttachmentLinks({ attachment }) {
+  if (!attachment?.url) return null;
+
+  let downloadUrl = attachment.url;
+  try {
+    const url = new URL(attachment.url);
+    const libraryId = url.searchParams.get('file_id');
+    if (url.hostname === 'chatgpt.com' && url.pathname === '/library' && libraryId) {
+      downloadUrl = `https://chatgpt.com/api/library/files/${encodeURIComponent(libraryId)}/download`;
+    }
+  } catch {
+    // Un enlace relativo conserva su destino original.
+  }
+
+  return (
+    <div className="flex flex-wrap gap-2">
+      <a className={linkClass} href={attachment.url} target="_blank" rel="noopener noreferrer">
+        📄 Abrir {attachment.label} ↗
+      </a>
+      <a className={linkClass} href={downloadUrl} target="_blank" rel="noopener noreferrer">
+        ⬇️ Descargar
+      </a>
+    </div>
+  );
+}
+
 export function FlightPriceReferenceCard({ references }) {
   const { formatMoney, formatPriceText } = useTripMoney();
   if (!references?.length) return null;
@@ -92,7 +120,7 @@ export function NightStayCard({ stay }) {
       {stay.notes && <p className="mt-3 text-sm leading-relaxed text-slate-700">{formatPriceText(stay.notes)}</p>}
       {!noNight && (
         <div className="mt-4 flex flex-wrap gap-2">
-          {stay.attachment && <a className={linkClass} href={stay.attachment.url} target="_blank" rel="noopener noreferrer">📄 {stay.attachment.label} ↗</a>}
+          {stay.attachment && <AttachmentLinks attachment={stay.attachment} />}
           {stay.airbnbUrl && <a className={linkClass} href={stay.airbnbUrl} target="_blank" rel="noopener noreferrer">🏡 Buscar Airbnb</a>}
           {stay.hotelUrl && <a className={linkClass} href={stay.hotelUrl} target="_blank" rel="noopener noreferrer">🛏️ Ver hospedajes</a>}
           {stay.contactUrl && <a className={linkClass} href={stay.contactUrl} target="_blank" rel="noopener noreferrer">💬 Consultar alojamiento</a>}
@@ -129,9 +157,7 @@ export function DayTransportCards({ legs }) {
             </div>
             {leg.reservationCode && <p className="mt-3 text-sm text-slate-800">Código de reserva: <strong>{leg.reservationCode}</strong></p>}
             {leg.orderNumber && <p className="text-sm text-slate-800">Número de orden: <strong>{leg.orderNumber}</strong></p>}
-            {leg.attachment && (
-              <a className={`${linkClass} mt-3`} href={leg.attachment.url} target="_blank" rel="noopener noreferrer">Abrir adjunto · {leg.attachment.label} ↗</a>
-            )}
+            {leg.attachment && <div className="mt-3"><AttachmentLinks attachment={leg.attachment} /></div>}
             {leg.notes && <p className="mt-3 text-sm leading-relaxed text-slate-600">{formatPriceText(leg.notes)}</p>}
             {leg.price && <p className="mt-2 text-sm font-semibold text-slate-800">💰 {formatPriceText(leg.price)}</p>}
             <RoutePreview leg={leg} />
@@ -192,7 +218,7 @@ export function TourOperatorCard({ tours }) {
           {tour.details && <p className="mt-2 text-sm leading-relaxed text-slate-700">{formatPriceText(tour.details)}</p>}
           {tour.checkin && <p className="mt-2 rounded-lg bg-white/70 p-3 text-sm font-semibold text-teal-900">⚠️ {formatPriceText(tour.checkin)}</p>}
           <div className="mt-3 flex flex-wrap gap-2">
-            {tour.attachment && <a className={linkClass} href={tour.attachment.url} target="_blank" rel="noopener noreferrer">📄 {tour.attachment.label} ↗</a>}
+            {tour.attachment && <AttachmentLinks attachment={tour.attachment} />}
             {tour.url && <a className={linkClass} href={tour.url} target="_blank" rel="noopener noreferrer">Ver tour oficial ↗</a>}
             {tour.whatsappUrl && <a className={linkClass} href={tour.whatsappUrl} target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>}
           </div>
@@ -214,12 +240,51 @@ export function DayLogistics({ day }) {
   );
 }
 
+export function TripDocuments({ itineraryData }) {
+  if (!itineraryData?.tripLogistics) return null;
+
+  const documents = [];
+  const seen = new Set();
+  for (const day of itineraryData.days || []) {
+    const attachments = [
+      day.nightStay?.attachment,
+      ...(day.transportLegs || []).map((leg) => leg.attachment),
+      ...(day.toursToBook || []).map((tour) => tour.attachment),
+    ];
+    for (const attachment of attachments) {
+      if (attachment?.url && !seen.has(attachment.url)) {
+        seen.add(attachment.url);
+        documents.push(attachment);
+      }
+    }
+  }
+
+  if (!documents.length) return null;
+  return (
+    <section className="rounded-2xl border border-indigo-200 bg-indigo-50 p-5 shadow-sm">
+      <h2 className="text-xl font-bold text-slate-900">📁 Documentos del viaje</h2>
+      <p className="mt-2 text-sm text-slate-700">
+        Abre o descarga los documentos desde tu celular. Los archivos de ChatGPT requieren acceso a la cuenta propietaria o a una cuenta autorizada.
+      </p>
+      <div className="mt-4 grid gap-3 sm:grid-cols-2">
+        {documents.map((attachment) => (
+          <div key={attachment.url} className="rounded-xl border border-indigo-100 bg-white p-3">
+            <p className="mb-2 font-semibold text-slate-800">{attachment.label}</p>
+            <AttachmentLinks attachment={attachment} />
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 export function TripLogisticsOverview({ itineraryData }) {
   const { currency, formatMoney, formatPriceText } = useTripMoney();
   if (!itineraryData?.tripLogistics) return null;
   const { groupSize, operator, airport, stays, openItems, transportWarning, budget } = itineraryData.tripLogistics;
   return (
     <section className="space-y-4">
+      <TripDocuments itineraryData={itineraryData} />
       <div className="rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 to-white p-5 shadow-sm">
         <h2 className="text-xl font-bold text-slate-900">🧳 Logística de las {groupSize} personas</h2>
         <p className="mt-2 text-sm text-slate-700">Hospedajes, transporte, vuelos y actividades están en cada día. Los precios se muestran en {currency} con la tasa de referencia del itinerario.</p>
